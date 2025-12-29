@@ -73,7 +73,7 @@ const finalData = {
  * Écriture du fichier final
  */
 fs.writeFileSync(
-  "data.json",
+  "help-center.final.json",
   JSON.stringify(finalData, null, 2),
   "utf-8"
 );
