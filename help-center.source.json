@@ -1,0 +1,466 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Compte & Facturation",
+      "slug": "account",
+      "articles": [
+        {
+          "id": 1,
+          "title": "Mot de passe oublié",
+          "displayTitle": "Impossible de me connecter à mon espace client",
+          "cause": "Le client a perdu ses identifiants.",
+          "steps": ["Réinitialiser le mot de passe via le portail", "Vérifier l'email de réinitialisation", "Se reconnecter"]
+        },
+        {
+          "id": 2,
+          "title": "Facture non reçue",
+          "displayTitle": "Mot de passe oublié : comment le réinitialiser",
+          "cause": "Problème d'envoi automatique.",
+          "steps": ["Vérifier l'adresse email", "Consulter le portail client", "Contacter le support si nécessaire"]
+        },
+        {
+          "id": 3,
+          "title": "Problème de paiement",
+          "displayTitle": "Comment consulter mes factures TDS CLOUD",
+          "cause": "Le paiement a été refusé.",
+          "steps": ["Vérifier les informations de la carte", "Vérifier le solde", "Réessayer le paiement"]
+        },
+        {
+          "id": 4,
+          "title": "Changement de plan",
+          "displayTitle": "Paiement échoué : que faire ?",
+          "cause": "L'utilisateur souhaite changer d'abonnement.",
+          "steps": ["Aller dans l'espace client", "Sélectionner le plan souhaité", "Confirmer le changement"]
+        },
+        {
+          "id": 5,
+          "title": "Suspension du compte",
+          "displayTitle": "Moyens de paiement acceptés par TDS CLOUD",
+          "cause": "Facture impayée ou violation des CGU.",
+          "steps": ["Vérifier les notifications", "Régulariser la situation", "Contacter le support si nécessaire"]
+        },
+        {
+          "id": 6,
+          "title": "Erreur de facturation",
+          "displayTitle": "Comment mettre à jour mes informations de facturation",
+          "cause": "Erreur système ou saisie incorrecte.",
+          "steps": ["Vérifier les informations saisies", "Télécharger la facture PDF", "Contacter le support si nécessaire"]
+        },
+        {
+          "id": 7,
+          "title": "Annulation d'abonnement",
+          "displayTitle": "Facture payée mais service suspendu",
+          "cause": "Le client souhaite arrêter le service.",
+          "steps": ["Aller dans l'espace client", "Cliquer sur 'Annuler le service'", "Confirmer l'annulation"]
+        },
+        {
+          "id": 8,
+          "title": "Modification des informations personnelles",
+          "displayTitle": "Comprendre une facture TDS CLOUD (détails et taxes)",
+          "cause": "Le client a changé d'email ou de nom.",
+          "steps": ["Aller dans profil client", "Modifier les informations", "Sauvegarder les modifications"]
+        },
+        {
+          "id": 9,
+          "title": "Historique des transactions",
+          "displayTitle": "Renouvellement automatique : fonctionnement",
+          "cause": "Le client veut consulter ses paiements.",
+          "steps": ["Se connecter à l'espace client", "Aller à 'Mes transactions'", "Télécharger les reçus"]
+        },
+        {
+          "id": 10,
+          "title": "Problème de remboursement",
+          "displayTitle": "Comment résilier un service en toute sécurité",
+          "cause": "Demande de remboursement non traitée.",
+          "steps": ["Vérifier l'état du remboursement", "Contacter le support si retard", "Suivre via espace client"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Hébergement & Site Web",
+      "slug": "hosting",
+      "articles": [
+        {
+          "id": 11,
+          "title": "Erreur 404 sur le site",
+          "displayTitle": "Mon site ne s'affiche pas : premières vérifications",
+          "cause": "Page non trouvée.",
+          "steps": ["Vérifier le lien URL", "Vérifier la configuration du site", "Contacter le support"]
+        },
+        {
+          "id": 12,
+          "title": "Site lent",
+          "displayTitle": "Comment accéder à mon espace d'hébergement (cPanel / Plesk)",
+          "cause": "Problème de serveur ou plugin.",
+          "steps": ["Vérifier les plugins actifs", "Optimiser les images", "Activer cache serveur"]
+        },
+        {
+          "id": 13,
+          "title": "Problème de sauvegarde",
+          "displayTitle": "Erreur 500 : causes et solutions",
+          "cause": "Backup automatique échoue.",
+          "steps": ["Vérifier l'espace disque", "Vérifier la configuration de backup", "Contacter le support"]
+        },
+        {
+          "id": 14,
+          "title": "Migration de site",
+          "displayTitle": "Comment créer une base de données MySQL",
+          "cause": "Le client veut transférer son site.",
+          "steps": ["Préparer les fichiers", "Configurer le nouveau serveur", "Tester le site sur nouveau serveur"]
+        },
+        {
+          "id": 15,
+          "title": "Erreur SSL",
+          "displayTitle": "Importer un site via FTP (FileZilla)",
+          "cause": "Certificat invalide.",
+          "steps": ["Vérifier certificat SSL", "Renouveler si nécessaire", "Vérifier configuration HTTPS"]
+        },
+        {
+          "id": 16,
+          "title": "Erreur base de données",
+          "displayTitle": "Problème de permissions de fichiers",
+          "cause": "Connexion à la DB impossible.",
+          "steps": ["Vérifier identifiants DB", "Tester connexion via PhpMyAdmin", "Contacter support"]
+        },
+        {
+          "id": 17,
+          "title": "Problème FTP",
+          "displayTitle": "Comment changer la version PHP de mon site",
+          "cause": "Accès FTP refusé.",
+          "steps": ["Vérifier identifiants FTP", "Vérifier IP autorisée", "Contacter support"]
+        },
+        {
+          "id": 18,
+          "title": "Pages blanches",
+          "displayTitle": "Site lent : optimisations de base recommandées",
+          "cause": "Erreur PHP ou plugin.",
+          "steps": ["Activer debug PHP", "Désactiver plugins", "Vérifier logs erreurs"]
+        },
+        {
+          "id": 19,
+          "title": "Problème de DNS",
+          "displayTitle": "Restaurer une sauvegarde de site web",
+          "cause": "Le domaine ne pointe pas correctement.",
+          "steps": ["Vérifier zone DNS", "Vérifier propagation", "Contacter support"]
+        },
+        {
+          "id": 20,
+          "title": "Erreur de redirection",
+          "displayTitle": "Activer HTTPS sur mon site hébergé",
+          "cause": "Mauvaise configuration serveur.",
+          "steps": ["Vérifier .htaccess", "Tester redirection", "Corriger configuration"]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Domaine & DNS",
+      "slug": "dns",
+      "articles": [
+        {
+          "id": 21,
+          "title": "Domaine non actif",
+          "displayTitle": "Mon nom de domaine ne fonctionne pas",
+          "cause": "Domaine non enregistré ou expiré.",
+          "steps": ["Vérifier état domaine", "Renouveler si expiré", "Vérifier DNS"]
+        },
+        {
+          "id": 22,
+          "title": "Propagation DNS lente",
+          "displayTitle": "Comprendre les enregistrements DNS (A, CNAME, MX, TXT)",
+          "cause": "Mise à jour DNS récente.",
+          "steps": ["Vérifier propagation", "Attendre 24-48h", "Contacter support si retard"]
+        },
+        {
+          "id": 23,
+          "title": "Changement de registrar",
+          "displayTitle": "Comment modifier les DNS de mon domaine",
+          "cause": "Le client change de registrar.",
+          "steps": ["Transférer domaine", "Vérifier DNS", "Tester site"]
+        },
+        {
+          "id": 24,
+          "title": "Erreur MX",
+          "displayTitle": "Délai de propagation DNS : explications",
+          "cause": "Problème avec serveur mail.",
+          "steps": ["Vérifier enregistrements MX", "Tester envoi/reception", "Contacter support"]
+        },
+        {
+          "id": 25,
+          "title": "Sous-domaine non actif",
+          "displayTitle": "Domaine expiré : que faire ?",
+          "cause": "Mauvaise configuration DNS.",
+          "steps": ["Vérifier sous-domaine", "Modifier zone DNS", "Tester sous-domaine"]
+        },
+        {
+          "id": 26,
+          "title": "Redirection de domaine",
+          "displayTitle": "Transférer un domaine vers TDS CLOUD",
+          "cause": "Besoin de rediriger vers un autre domaine.",
+          "steps": ["Configurer redirection DNS", "Tester redirection", "Vérifier cache navigateur"]
+        },
+        {
+          "id": 27,
+          "title": "Problème CNAME",
+          "displayTitle": "Ajouter un sous-domaine",
+          "cause": "CNAME mal configuré.",
+          "steps": ["Vérifier entrée CNAME", "Corriger enregistrement", "Tester résolution"]
+        },
+        {
+          "id": 28,
+          "title": "SPF/DKIM non configuré",
+          "displayTitle": "Configurer les DNS pour un hébergement externe",
+          "cause": "Problème de délivrabilité mail.",
+          "steps": ["Ajouter SPF/DKIM", "Vérifier propagation", "Tester envoi mail"]
+        },
+        {
+          "id": 29,
+          "title": "SSL domaine",
+          "displayTitle": "Vérifier la configuration DNS de mon domaine",
+          "cause": "Certificat non actif pour le domaine.",
+          "steps": ["Installer certificat", "Vérifier HTTPS", "Tester site sécurisé"]
+        },
+        {
+          "id": 30,
+          "title": "Erreur de Whois",
+          "displayTitle": "Domaine actif mais site inaccessible",
+          "cause": "Informations WHOIS incorrectes.",
+          "steps": ["Vérifier données WHOIS", "Corriger si nécessaire", "Contacter support"]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "E-mails professionnels",
+      "slug": "email",
+      "articles": [
+        {
+          "id": 31,
+          "title": "Mail bloqué",
+          "displayTitle": "Mail bloqué : débloquer un e-mail sortant",
+          "cause": "Restriction SMTP ou IP bloquée.",
+          "steps": ["Vérifier quota envoi", "Contrôler identifiants SMTP", "Tester via Webmail"]
+        },
+        {
+          "id": 32,
+          "title": "Mail non reçu",
+          "displayTitle": "Mail non reçu : vérifications essentielles",
+          "cause": "Problème DNS ou SPAM.",
+          "steps": ["Vérifier MX/SPF/DKIM", "Tester sur Webmail", "Contacter support"]
+        },
+        {
+          "id": 33,
+          "title": "Quota e-mail plein",
+          "displayTitle": "Quota e-mail plein : libérer de l'espace",
+          "cause": "Boîte mail saturée.",
+          "steps": ["Supprimer mails inutiles", "Augmenter quota", "Tester envoi"]
+        },
+        {
+          "id": 34,
+          "title": "Erreur envoi mail",
+          "displayTitle": "Paramètres SMTP / IMAP / POP3",
+          "cause": "SMTP mal configuré.",
+          "steps": ["Vérifier serveur SMTP", "Tester identifiants", "Contacter support"]
+        },
+        {
+          "id": 35,
+          "title": "Problème réception mail",
+          "displayTitle": "Ajouter un compte e-mail professionnel",
+          "cause": "Serveur mail indisponible.",
+          "steps": ["Vérifier service mail", "Tester envoi/recep", "Contacter support"]
+        },
+        {
+          "id": 36,
+          "title": "Configuration Outlook",
+          "displayTitle": "Mot de passe e-mail oublié",
+          "cause": "Paramètres incorrects.",
+          "steps": ["Vérifier serveur/port", "Vérifier identifiants", "Tester envoi/recep"]
+        },
+        {
+          "id": 37,
+          "title": "Mail redirigé",
+          "displayTitle": "Configurer un e-mail sur Outlook",
+          "cause": "Filtre ou règle mal configurée.",
+          "steps": ["Vérifier règles mail", "Supprimer filtre", "Tester"]
+        },
+        {
+          "id": 38,
+          "title": "Problème IMAP/POP",
+          "displayTitle": "Configurer un e-mail sur Android / iPhone",
+          "cause": "Paramètres incorrects.",
+          "steps": ["Vérifier serveur IMAP/POP", "Tester connexion", "Contacter support"]
+        },
+        {
+          "id": 39,
+          "title": "Erreur spam",
+          "displayTitle": "Mes e-mails arrivent en spam : pourquoi ?",
+          "cause": "Mail classé SPAM.",
+          "steps": ["Vérifier SPF/DKIM/DMARC", "Vérifier contenu mail", "Contacter support"]
+        },
+        {
+          "id": 40,
+          "title": "Suppression accidentelle",
+          "displayTitle": "Sécuriser mes e-mails contre le piratage",
+          "cause": "Mail supprimé par erreur.",
+          "steps": ["Vérifier corbeille", "Restaurer mail", "Contacter support"]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "VPS & Cloud",
+      "slug": "vps",
+      "articles": [
+        {
+          "id": 41,
+          "title": "VPS inaccessible",
+          "displayTitle": "Accéder à mon VPS (SSH)",
+          "cause": "Problème de connexion SSH.",
+          "steps": ["Vérifier IP", "Tester connexion SSH", "Redémarrer VPS"]
+        },
+        {
+          "id": 42,
+          "title": "Erreur installation",
+          "displayTitle": "Identifiants VPS perdus : procédure de récupération",
+          "cause": "Paquet ou dépendance manquant.",
+          "steps": ["Vérifier logs", "Installer dépendances", "Tester service"]
+        },
+        {
+          "id": 43,
+          "title": "Problème CPU/RAM",
+          "displayTitle": "VPS inaccessible : premières vérifications",
+          "cause": "Ressources saturées.",
+          "steps": ["Vérifier usage serveur", "Redémarrer services", "Contacter support"]
+        },
+        {
+          "id": 44,
+          "title": "Problème disque plein",
+          "displayTitle": "Redémarrer un VPS en toute sécurité",
+          "cause": "Espace disque saturé.",
+          "steps": ["Vérifier partition", "Supprimer fichiers inutiles", "Redémarrer VPS"]
+        },
+        {
+          "id": 45,
+          "title": "Erreur réseau",
+          "displayTitle": "Utilisation CPU / RAM élevée : que faire ?",
+          "cause": "VPS isolé ou IP bloquée.",
+          "steps": ["Tester ping", "Vérifier firewall", "Redémarrer VPS"]
+        },
+        {
+          "id": 46,
+          "title": "Backup échoué",
+          "displayTitle": "Sauvegarde VPS : fonctionnement",
+          "cause": "Erreur de script ou espace disque.",
+          "steps": ["Vérifier logs backup", "Libérer espace", "Relancer backup"]
+        },
+        {
+          "id": 47,
+          "title": "Snapshot impossible",
+          "displayTitle": "Installer un service sur mon VPS",
+          "cause": "Erreur serveur ou permissions.",
+          "steps": ["Vérifier espace VPS", "Vérifier permissions", "Reprendre snapshot"]
+        },
+        {
+          "id": 48,
+          "title": "Migration VPS",
+          "displayTitle": "Mettre à jour mon système Linux",
+          "cause": "Transfert d'un VPS vers un autre.",
+          "steps": ["Préparer VPS source", "Configurer VPS destination", "Tester migration"]
+        },
+        {
+          "id": 49,
+          "title": "Erreur certificat SSL VPS",
+          "displayTitle": "Sécuriser un VPS fraîchement installé",
+          "cause": "SSL non actif.",
+          "steps": ["Installer certificat", "Vérifier HTTPS", "Tester VPS"]
+        },
+        {
+          "id": 50,
+          "title": "Problème IP publique",
+          "displayTitle": "Quand upgrader mon VPS ?",
+          "cause": "IP bloquée ou mal configurée.",
+          "steps": ["Vérifier configuration IP", "Redémarrer VPS", "Contacter support"]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sécurité & SSL",
+      "slug": "security",
+      "articles": [
+        {
+          "id": 51,
+          "title": "SSL non valide",
+          "displayTitle": "Activer un certificat SSL sur mon domaine",
+          "cause": "Certificat expiré ou absent.",
+          "steps": ["Vérifier certificat", "Renouveler", "Tester HTTPS"]
+        },
+        {
+          "id": 52,
+          "title": "Problème HTTPS",
+          "displayTitle": "Site non sécurisé : résoudre l'erreur HTTPS",
+          "cause": "Redirection incorrecte.",
+          "steps": ["Vérifier configuration serveur", "Tester site HTTPS", "Contacter support"]
+        },
+        {
+          "id": 53,
+          "title": "Erreur firewall",
+          "displayTitle": "Comprendre les certificats SSL",
+          "cause": "Règles bloquantes.",
+          "steps": ["Vérifier firewall", "Modifier règles", "Tester accès"]
+        },
+        {
+          "id": 54,
+          "title": "Problème antivirus",
+          "displayTitle": "Forcer HTTPS sur mon site",
+          "cause": "Logiciel bloque le site.",
+          "steps": ["Vérifier antivirus", "Ajouter exception", "Tester site"]
+        },
+        {
+          "id": 55,
+          "title": "Injection SQL",
+          "displayTitle": "Protéger mon site contre les attaques courantes",
+          "cause": "Tentative d'attaque bloquée.",
+          "steps": ["Vérifier logs", "Sécuriser DB", "Contacter support"]
+        },
+        {
+          "id": 56,
+          "title": "Problème DDoS",
+          "displayTitle": "Sécuriser l'accès à mon espace client",
+          "cause": "Attaque détectée.",
+          "steps": ["Activer mitigation", "Vérifier logs", "Contacter support"]
+        },
+        {
+          "id": 57,
+          "title": "Certificat intermédiaire manquant",
+          "displayTitle": "Mon site est piraté : que faire immédiatement",
+          "cause": "Chaîne SSL incomplète.",
+          "steps": ["Installer certificat complet", "Tester HTTPS", "Contacter support"]
+        },
+        {
+          "id": 58,
+          "title": "Erreur TLS",
+          "displayTitle": "Bonnes pratiques de sécurité web",
+          "cause": "Configuration TLS incorrecte.",
+          "steps": ["Vérifier configuration", "Redémarrer services", "Tester site"]
+        },
+        {
+          "id": 59,
+          "title": "Problème sécurité email",
+          "displayTitle": "Problème de certificat SSL expiré",
+          "cause": "SPF/DKIM/DMARC manquant.",
+          "steps": ["Configurer SPF/DKIM/DMARC", "Tester email", "Contacter support"]
+        },
+        {
+          "id": 60,
+          "title": "Problème authentification forte",
+          "displayTitle": "Sécurité e-mail : SPF, DKIM, DMARC expliqués",
+          "cause": "2FA non configurée.",
+          "steps": ["Activer 2FA", "Tester connexion", "Informer utilisateur"]
+        }
+      ]
+    }
+  ]
+}

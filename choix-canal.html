@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Choisir un canal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: "Times New Roman", serif; }
+  </style>
+</head>
+<body class="bg-[#F5F7FA] min-h-screen">
+
+<main class="max-w-xl mx-auto p-6 bg-white mt-10 md:mt-20 rounded-lg shadow">
+  <!-- En-tête avec navigation -->
+  <div class="mb-6">
+    <a href="javascript:history.back()" class="inline-flex items-center text-blue-600 hover:text-blue-800 mb-4">
+      <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+      </svg>
+      Retour à l'article
+    </a>
+    <h1 class="text-xl font-bold text-gray-800">Choisissez votre canal d'assistance</h1>
+    <p class="text-gray-600 mt-2">Sélectionnez le moyen de contact qui vous convient le mieux</p>
+  </div>
+
+  <!-- Information sur l'article (si disponible) -->
+  <div id="article-info" class="hidden mb-6 p-4 bg-blue-50 rounded-lg">
+    <p class="text-sm text-gray-700">
+      <strong>Article concerné :</strong> 
+      <span id="article-title">Chargement...</span>
+    </p>
+    <p class="text-sm text-gray-600 mt-1">
+      <strong>Catégorie :</strong> 
+      <span id="article-category">Chargement...</span>
+    </p>
+  </div>
+
+  <!-- Options de contact -->
+  <div class="space-y-4">
+    <!-- Portail client -->
+    <a href="https://tdscloud.cloud" 
+       target="_blank"
+       class="block bg-[#0A3D62] text-white p-5 rounded-lg hover:bg-[#0A4D7A] transition duration-300 shadow">
+      <div class="flex items-center">
+        <div class="mr-4">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+          </svg>
+        </div>
+        <div class="text-left">
+          <h3 class="font-semibold">Portail client (WHMCS)</h3>
+          <p class="text-sm opacity-90 mt-1">Ouvrez un ticket de support détaillé</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- WhatsApp -->
+    <a id="whatsapp-link"
+       href="#" 
+       target="_blank"
+       class="block border border-green-500 p-5 rounded-lg hover:bg-green-50 transition duration-300 shadow">
+      <div class="flex items-center">
+        <div class="mr-4">
+          <!-- Logo WhatsApp -->
+          <svg class="w-8 h-8 text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-5.46-4.45-9.91-9.91-9.91zm5.26 13.79c-.25.73-1.31 1.39-2.02 1.51-.57.1-1.31.18-3.04-.37-2.34-.73-4.02-2.73-4.14-2.86-.12-.13-.96-1.25-.96-2.39 0-1.14.57-1.68.78-1.9.2-.22.44-.28.61-.28h.57c.2 0 .37.03.53.38.25.73.84 2.51.91 2.69.07.18.12.39 0 .61l-.26.41c-.13.19-.25.27-.46.43-.2.16-.41.24-.57.37-.13.11-.28.25-.12.5.16.25.73 1.08 1.57 1.74 1.1.86 2.03 1.14 2.55 1.27.25.07.49.06.67-.04.23-.13.51-.46.64-.63.13-.18.28-.21.46-.13.19.08 1.21.57 1.42.67.21.1.35.16.4.25.05.09.05.51-.2 1.04z"/>
+          </svg>
+        </div>
+        <div class="text-left">
+          <h3 class="font-semibold text-gray-800">WhatsApp – Assistance rapide</h3>
+          <p class="text-sm text-gray-600 mt-1">Réponse par un technicien en direct</p>
+          <p class="text-xs text-gray-500 mt-2">
+            <span class="inline-flex items-center">
+              <svg class="w-4 h-4 mr-1 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              Temps de réponse : 5-15 minutes
+            </span>
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Email -->
+    <a id="email-link" 
+       href="mailto:support@tdscloud.cloud?subject=Support%20TDS%20CLOUD" 
+       class="block border border-gray-300 p-5 rounded-lg hover:bg-gray-50 transition duration-300">
+      <div class="flex items-center">
+        <div class="mr-4">
+          <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+          </svg>
+        </div>
+        <div class="text-left">
+          <h3 class="font-semibold text-gray-800">Email</h3>
+          <p class="text-sm text-gray-600 mt-1">support@tdscloud.cloud</p>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Note informative -->
+  <div class="mt-8 p-4 bg-gray-50 rounded-lg">
+    <p class="text-sm text-gray-600">
+      <strong>Note :</strong> Pour une assistance plus rapide, préparez les informations suivantes :
+    </p>
+    <ul class="text-sm text-gray-600 mt-2 ml-5 list-disc">
+      <li>Votre nom d'utilisateur ou numéro de client</li>
+      <li>Une description détaillée du problème</li>
+      <li>Les éventuels messages d'erreur</li>
+      <li>Les actions déjà tentées</li>
+    </ul>
+  </div>
+</main>
+
+<script>
+// Récupérer les paramètres de l'URL
+const urlParams = new URLSearchParams(window.location.search);
+const categorySlug = urlParams.get('cat');
+const articleId = urlParams.get('id');
+const articleTitle = urlParams.get('title') ? decodeURIComponent(urlParams.get('title')) : null;
+const categoryName = urlParams.get('categoryName') ? decodeURIComponent(urlParams.get('categoryName')) : null;
+
+// Fonction pour formater le message WhatsApp
+function getWhatsAppMessage() {
+  let message = "Bonjour, j'ai besoin d'assistance technique.\n\n";
+  
+  // Ajouter les détails de l'article si disponibles
+  if (articleTitle && categoryName) {
+    message += `📋 *Article concerné* : ${articleTitle}\n`;
+    message += `📂 *Catégorie* : ${categoryName}\n`;
+    message += `🔢 *Référence* : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
+    
+    // Construire l'URL de l'article
+    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?cat=${categorySlug}&id=${articleId}`;
+    message += `🔗 *URL de l'article* : ${articleUrl}\n\n`;
+  } else {
+    message += "\n";
+  }
+  
+  message += "Le problème persiste après avoir suivi les étapes de résolution.\n\n";
+  message += "Pouvez-vous m'aider s'il vous plaît ?";
+  
+  return encodeURIComponent(message);
+}
+
+// Fonction pour formater le sujet et le corps de l'email
+function getEmailContent() {
+  const subject = `Support TDS CLOUD - Article ${articleId ? `ART-${articleId.padStart(3, '0')}` : 'N/A'}`;
+  
+  let body = "Bonjour,\n\n";
+  body += "J'ai besoin d'assistance technique concernant l'article suivant :\n\n";
+  
+  if (articleTitle && categoryName) {
+    body += `📋 Article : ${articleTitle}\n`;
+    body += `📂 Catégorie : ${categoryName}\n`;
+    body += `🔢 Référence : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
+    
+    // Construire l'URL de l'article
+    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?cat=${categorySlug}&id=${articleId}`;
+    body += `🔗 URL : ${articleUrl}\n\n`;
+  }
+  
+  body += "Le problème persiste après avoir suivi les étapes de résolution.\n\n";
+  body += "Voici plus de détails sur mon problème : \n\n";
+  body += "[Décrivez votre problème ici]\n\n";
+  body += "Cordialement,\n";
+  body += "[Votre nom]\n";
+  body += "[Votre numéro client]\n";
+  
+  return {
+    subject: encodeURIComponent(subject),
+    body: encodeURIComponent(body)
+  };
+}
+
+// Mettre à jour l'interface si on a des informations sur l'article
+if (articleTitle && categoryName) {
+  document.getElementById('article-info').classList.remove('hidden');
+  document.getElementById('article-title').textContent = articleTitle;
+  document.getElementById('article-category').textContent = categoryName;
+}
+
+// Configurer le lien WhatsApp
+const whatsappLink = document.getElementById('whatsapp-link');
+const whatsappNumber = "22991435555"; // Votre numéro WhatsApp
+const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${getWhatsAppMessage()}`;
+whatsappLink.href = whatsappUrl;
+
+// Configurer le lien email
+const emailContent = getEmailContent();
+const emailLink = document.getElementById('email-link');
+emailLink.href = `mailto:support@tdscloud.cloud?subject=${emailContent.subject}&body=${emailContent.body}`;
+
+// Ajouter un événement pour suivre les clics sur WhatsApp
+whatsappLink.addEventListener('click', function() {
+  console.log('WhatsApp contact initiated', {
+    category: categorySlug,
+    articleId: articleId,
+    articleTitle: articleTitle
+  });
+});
+
+// Ajouter un événement pour suivre les clics sur email
+emailLink.addEventListener('click', function() {
+  console.log('Email contact initiated', {
+    category: categorySlug,
+    articleId: articleId,
+    articleTitle: articleTitle
+  });
+});
+
+// Ajouter un message d'avertissement si pas de paramètres
+if (!categorySlug || !articleId) {
+  document.getElementById('article-info').classList.remove('hidden');
+  document.getElementById('article-info').innerHTML = `
+    <p class="text-sm text-yellow-700 bg-yellow-50 p-3 rounded">
+      <strong>⚠️ Information :</strong> Aucun article spécifique n'a été référencé. 
+      Veuillez indiquer manuellement le problème au support.
+    </p>
+  `;
+  
+  // Redéfinir le message WhatsApp pour le cas général
+  whatsappLink.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Bonjour, j'ai besoin d'assistance technique. Pouvez-vous m'aider s'il vous plaît ?")}`;
+}
+</script>
+
+</body>
+</html>
