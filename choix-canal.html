@@ -35,8 +35,21 @@
     </p>
   </div>
 
+    <!-- Note informative -->
+  <div class="my-8 p-4 bg-gray-50 rounded-lg">
+    <p class="text-sm text-gray-600">
+      <strong>Note :</strong> Pour une assistance plus rapide, préparez les informations suivantes :
+    </p>
+    <ul class="text-sm text-gray-600 mt-2 ml-5 list-disc">
+      <li>Votre nom d'utilisateur ou numéro de client</li>
+      <li>Une description détaillée du problème</li>
+      <li>Les éventuels messages d'erreur</li>
+      <li>Les actions déjà tentées</li>
+    </ul>
+  </div>
+
   <!-- Options de contact -->
-  <div class="space-y-4">
+  <div class="space-y-4 my-8 grid grid-cols-1 md:grid-cols-2 gap-4">
     <!-- Portail client -->
     <a href="https://tdscloud.cloud" 
        target="_blank"
@@ -48,7 +61,7 @@
           </svg>
         </div>
         <div class="text-left">
-          <h3 class="font-semibold">Portail client (WHMCS)</h3>
+          <h3 class="font-semibold">Service client</h3>
           <p class="text-sm opacity-90 mt-1">Ouvrez un ticket de support détaillé</p>
         </div>
       </div>
@@ -81,36 +94,9 @@
       </div>
     </a>
 
-    <!-- Email -->
-    <a id="email-link" 
-       href="mailto:support@tdscloud.cloud?subject=Support%20TDS%20CLOUD" 
-       class="block border border-gray-300 p-5 rounded-lg hover:bg-gray-50 transition duration-300">
-      <div class="flex items-center">
-        <div class="mr-4">
-          <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-          </svg>
-        </div>
-        <div class="text-left">
-          <h3 class="font-semibold text-gray-800">Email</h3>
-          <p class="text-sm text-gray-600 mt-1">support@tdscloud.cloud</p>
-        </div>
-      </div>
-    </a>
   </div>
 
-  <!-- Note informative -->
-  <div class="mt-8 p-4 bg-gray-50 rounded-lg">
-    <p class="text-sm text-gray-600">
-      <strong>Note :</strong> Pour une assistance plus rapide, préparez les informations suivantes :
-    </p>
-    <ul class="text-sm text-gray-600 mt-2 ml-5 list-disc">
-      <li>Votre nom d'utilisateur ou numéro de client</li>
-      <li>Une description détaillée du problème</li>
-      <li>Les éventuels messages d'erreur</li>
-      <li>Les actions déjà tentées</li>
-    </ul>
-  </div>
+
 </main>
 
 <script>
@@ -132,7 +118,7 @@ function getWhatsAppMessage() {
     message += `🔢 *Référence* : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
     
     // Construire l'URL de l'article
-    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?cat=${categorySlug}&id=${articleId}`;
+    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?category=${categorySlug}&id=${articleId}`;
     message += `🔗 *URL de l'article* : ${articleUrl}\n\n`;
   } else {
     message += "\n";
@@ -157,7 +143,7 @@ function getEmailContent() {
     body += `🔢 Référence : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
     
     // Construire l'URL de l'article
-    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?cat=${categorySlug}&id=${articleId}`;
+    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?category=${categorySlug}&id=${articleId}`;
     body += `🔗 URL : ${articleUrl}\n\n`;
   }
   

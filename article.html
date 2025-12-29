@@ -58,24 +58,24 @@
         <svg class="w-4 h-4 md:w-5 md:h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
         </svg>
-        Accueil
+        <span class="home-text">Accueil</span>
       </a>
       
-      <!-- Séparateur -->
-      <span class="text-gray-300 hidden sm:inline">|</span>
-      
-      <!-- Bouton retour à la catégorie -->
-      <a id="back-to-category" href="category.html" class="flex items-center text-white hover:text-gray-200 transition text-sm md:text-base">
-        <svg class="w-4 h-4 md:w-5 md:h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
-        </svg>
-        <span id="category-link-text">Retour</span>
-      </a>
+      <!-- Sélecteur de langue -->
+      <div class="relative">
+        <select id="language-selector" class="bg-blue-800 text-white text-sm px-3 py-1 rounded-md border border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+          <option value="fr" selected>🇫🇷 FR</option>
+          <option value="en">🇬🇧 EN</option>
+        </select>
+      </div>
     </div>
     
-    <!-- Navigation FAQ -->
-    <a href="category.html" class="text-white hover:text-gray-200 transition text-sm md:text-base">
-      Toute la FAQ
+    <!-- Bouton retour à la catégorie -->
+    <a id="back-to-category" href="category.html" class="flex items-center text-white hover:text-gray-200 transition text-sm md:text-base">
+      <svg class="w-4 h-4 md:w-5 md:h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+      </svg>
+      <span id="category-link-text" class="back-category-text">Retour</span>
     </a>
   </div>
   
@@ -90,12 +90,16 @@
 <main class="max-w-3xl mx-auto p-4 md:p-6 bg-white mt-4 md:mt-6 rounded-lg shadow">
   <!-- Section informations -->
   <div class="mb-6 p-4 bg-blue-50 rounded-lg">
-    <p id="article-cause" class="mb-2"><strong>Cause probable :</strong> <span id="cause-text">Chargement...</span></p>
+    <p id="article-cause" class="mb-2">
+      <strong class="cause-label">Cause probable :</strong> 
+      <span id="cause-text">Chargement...</span>
+    </p>
     <div class="flex items-center mt-2 text-sm text-gray-600">
       <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
       </svg>
-      <span id="article-category"></span>
+      <span class="category-label">Catégorie :</span>
+      <span id="article-category-name"></span>
     </div>
   </div>
 
@@ -105,7 +109,7 @@
       <svg class="w-5 h-5 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
       </svg>
-      Procédure de résolution :
+      <span class="procedure-label">Procédure de résolution :</span>
     </h2>
     
     <div id="article-steps" class="space-y-4">
@@ -115,12 +119,12 @@
 
   <!-- Section feedback -->
   <div class="mt-8 border-t pt-6">
-    <p class="font-semibold mb-4 text-gray-700">Ce problème est-il résolu ?</p>
+    <p class="font-semibold mb-4 text-gray-700 feedback-label">Ce problème est-il résolu ?</p>
     <div class="flex flex-col sm:flex-row gap-3">
-      <a href="https://tdscloud.cloud/services" target="_blank" class="flex-1 bg-[#0A3D62] text-white px-4 py-3 hover:bg-[#0A4D7A] transition rounded-lg text-center">
+      <a href="https://tdscloud.cloud/services" target="_blank" class="flex-1 bg-[#0A3D62] text-white px-4 py-3 hover:bg-[#0A4D7A] transition rounded-lg text-center yes-button">
         Oui, je suis satisfait
       </a>
-      <a id="contact-support-link" href="choix-canal.html" class="flex-1 border border-gray-300 px-4 py-3 hover:bg-gray-50 transition rounded-lg text-center">
+      <a id="contact-support-link" href="choix-canal.html" class="flex-1 border border-gray-300 px-4 py-3 hover:bg-gray-50 transition rounded-lg text-center no-button">
         Non – Contacter le support
       </a>
     </div>
@@ -134,12 +138,13 @@
       </svg>
       <div>
         <p class="text-sm text-gray-600">
-          <strong>Conseil :</strong> Si ces étapes ne résolvent pas votre problème, 
-          contactez notre support technique avec la référence : 
+          <strong class="tip-label">Conseil :</strong> 
+          <span class="tip-text">Si ces étapes ne résolvent pas votre problème, contactez notre support technique avec la référence :</span> 
           <span id="article-id" class="font-mono bg-gray-200 px-2 py-1 rounded">ART-000</span>
         </p>
         <p class="text-xs text-gray-500 mt-2">
-          <strong>Note :</strong> Gardez cette référence à portée de main lorsque vous contactez le support.
+          <strong class="note-label">Note :</strong> 
+          <span class="note-text">Gardez cette référence à portée de main lorsque vous contactez le support.</span>
         </p>
       </div>
     </div>
@@ -147,13 +152,13 @@
   
   <!-- Navigation entre articles -->
   <div id="article-navigation" class="mt-8 flex justify-between border-t pt-6 hidden">
-    <a id="prev-article" href="#" class="flex items-center text-blue-600 hover:text-blue-800 text-sm">
+    <a id="prev-article" href="#" class="flex items-center text-blue-600 hover:text-blue-800 text-sm prev-article-text">
       <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
       </svg>
       Article précédent
     </a>
-    <a id="next-article" href="#" class="flex items-center text-blue-600 hover:text-blue-800 text-sm">
+    <a id="next-article" href="#" class="flex items-center text-blue-600 hover:text-blue-800 text-sm next-article-text">
       Article suivant
       <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
@@ -167,88 +172,193 @@
 let currentCategory = null;
 let currentArticle = null;
 let categoryArticles = [];
+let currentLanguage = 'fr';
+let multilingualData = null;
 
-// Charger les données depuis data.json
-fetch('data.json')
-  .then(response => {
-    if (!response.ok) {
-      throw new Error(`Erreur HTTP: ${response.status}`);
-    }
-    return response.json();
-  })
-  .then(data => {
-    // Récupération des paramètres depuis l'URL
-    const params = new URLSearchParams(window.location.search);
-    const categorySlug = params.get("cat");
-    const articleId = parseInt(params.get("id"));
-
-    if (!categorySlug || !articleId) {
-      showError("Paramètres manquants", "L'URL doit contenir les paramètres 'cat' et 'id'");
-      return;
-    }
-
-    // Trouver la catégorie par son slug
-    const category = data.categories.find(cat => cat.slug === categorySlug);
+// Traductions de l'interface
+const interfaceTranslations = {
+  fr: {
+    // Navigation
+    'home': 'Accueil',
+    'back': 'Retour',
     
-    if (!category) {
-      showError("Catégorie introuvable", `La catégorie "${categorySlug}" n'existe pas.`);
-      return;
-    }
-
-    // Trouver l'article dans la catégorie
-    const article = category.articles.find(art => art.id === articleId);
-
-    if (!article) {
-      showError("Article introuvable", 
-        `L'article avec l'ID ${articleId} n'existe pas dans la catégorie ${category.name}.`);
-      return;
-    }
-
-    // Stocker les données pour la navigation
-    currentCategory = category;
-    currentArticle = article;
-    categoryArticles = category.articles;
-
-    // Afficher l'article
-    displayArticle(article, category);
+    // Labels
+    'cause_label': 'Cause probable :',
+    'category_label': 'Catégorie :',
+    'procedure_label': 'Procédure de résolution :',
+    'feedback_label': 'Ce problème est-il résolu ?',
     
-    // Configurer la navigation
-    setupNavigation(articleId);
+    // Boutons
+    'yes_button': 'Oui, je suis satisfait',
+    'no_button': 'Non – Contacter le support',
     
-  })
-  .catch(error => {
-    console.error('Erreur de chargement des données:', error);
-    showError("Erreur technique", "Impossible de charger les données. Veuillez réessayer.");
+    // Conseils
+    'tip_label': 'Conseil :',
+    'tip_text': 'Si ces étapes ne résolvent pas votre problème, contactez notre support technique avec la référence :',
+    'note_label': 'Note :',
+    'note_text': 'Gardez cette référence à portée de main lorsque vous contactez le support.',
+    
+    // Navigation articles
+    'prev_article': 'Article précédent',
+    'next_article': 'Article suivant',
+    
+    // Messages d'erreur
+    'loading': 'Chargement...',
+    'no_procedure': 'Aucune procédure disponible pour cet article.',
+    'article_not_found': 'Article introuvable',
+    'category_not_found': 'Catégorie introuvable',
+    'error_loading': 'Erreur de chargement des données'
+  },
+  en: {
+    // Navigation
+    'home': 'Home',
+    'back': 'Back',
+    
+    // Labels
+    'cause_label': 'Probable cause:',
+    'category_label': 'Category:',
+    'procedure_label': 'Resolution procedure:',
+    'feedback_label': 'Is this problem resolved?',
+    
+    // Boutons
+    'yes_button': 'Yes, I am satisfied',
+    'no_button': 'No – Contact support',
+    
+    // Conseils
+    'tip_label': 'Tip:',
+    'tip_text': 'If these steps do not resolve your problem, contact our technical support with the reference:',
+    'note_label': 'Note:',
+    'note_text': 'Keep this reference handy when contacting support.',
+    
+    // Navigation articles
+    'prev_article': 'Previous article',
+    'next_article': 'Next article',
+    
+    // Messages d'erreur
+    'loading': 'Loading...',
+    'no_procedure': 'No procedure available for this article.',
+    'article_not_found': 'Article not found',
+    'category_not_found': 'Category not found',
+    'error_loading': 'Error loading data'
+  }
+};
+
+// Charger la langue sauvegardée
+function loadLanguagePreference() {
+  const savedLang = localStorage.getItem('tdscloud_language');
+  if (savedLang && (savedLang === 'fr' || savedLang === 'en')) {
+    currentLanguage = savedLang;
+    document.getElementById('language-selector').value = savedLang;
+  }
+}
+
+// Sauvegarder la langue
+function saveLanguagePreference(lang) {
+  localStorage.setItem('tdscloud_language', lang);
+}
+
+// Mettre à jour l'interface avec la langue sélectionnée
+function updateInterfaceLanguage() {
+  const translations = interfaceTranslations[currentLanguage];
+  
+  // Mettre à jour tous les éléments avec des classes spécifiques
+  document.querySelectorAll('.home-text').forEach(el => {
+    el.textContent = translations['home'];
   });
+  
+  document.querySelectorAll('.back-category-text').forEach(el => {
+    el.textContent = translations['back'];
+  });
+  
+  document.querySelectorAll('.cause-label').forEach(el => {
+    el.textContent = translations['cause_label'];
+  });
+  
+  document.querySelectorAll('.category-label').forEach(el => {
+    el.textContent = translations['category_label'];
+  });
+  
+  document.querySelectorAll('.procedure-label').forEach(el => {
+    el.textContent = translations['procedure_label'];
+  });
+  
+  document.querySelectorAll('.feedback-label').forEach(el => {
+    el.textContent = translations['feedback_label'];
+  });
+  
+  document.querySelectorAll('.yes-button').forEach(el => {
+    el.textContent = translations['yes_button'];
+  });
+  
+  document.querySelectorAll('.no-button').forEach(el => {
+    el.textContent = translations['no_button'];
+  });
+  
+  document.querySelectorAll('.tip-label').forEach(el => {
+    el.textContent = translations['tip_label'];
+  });
+  
+  document.querySelectorAll('.tip-text').forEach(el => {
+    el.textContent = translations['tip_text'];
+  });
+  
+  document.querySelectorAll('.note-label').forEach(el => {
+    el.textContent = translations['note_label'];
+  });
+  
+  document.querySelectorAll('.note-text').forEach(el => {
+    el.textContent = translations['note_text'];
+  });
+  
+  document.querySelectorAll('.prev-article-text').forEach(el => {
+    el.textContent = translations['prev_article'];
+  });
+  
+  document.querySelectorAll('.next-article-text').forEach(el => {
+    el.textContent = translations['next_article'];
+  });
+}
 
-// Fonction pour afficher du contenu enrichi
-function renderEnrichedContent(content) {
+// Fonction pour obtenir le texte traduit depuis les données
+function getTranslatedText(textObj) {
+  if (!textObj) return '';
+  
+  if (typeof textObj === 'string') {
+    return textObj;
+  }
+  
+  if (typeof textObj === 'object') {
+    return textObj[currentLanguage] || textObj['fr'] || '';
+  }
+  
+  return '';
+}
+
+// Fonction pour afficher du contenu enrichi avec traduction
+function renderEnrichedContent(content, stepIndex) {
   if (!content) return '';
   
-  // Si c'est une chaîne simple, la retourner telle quelle
-  if (typeof content === 'string') {
-    return `<div class="step-content">${content}</div>`;
-  }
-  
-  // Si c'est un objet avec différentes propriétés
   let html = '<div class="step-content">';
   
+  // Texte principal
   if (content.text) {
-    html += `<p class="mb-3">${content.text}</p>`;
+    html += `<p class="mb-3">${getTranslatedText(content.text)}</p>`;
   }
   
+  // Image
   if (content.image) {
     html += `
       <div class="my-3">
         <img src="${content.image.url || content.image}" 
-             alt="${content.image.alt || 'Illustration'}" 
+             alt="${getTranslatedText(content.image.alt) || 'Illustration'}" 
              class="rounded-lg max-w-full h-auto mx-auto"
              loading="lazy">
-        ${content.image.caption ? `<p class="text-sm text-gray-600 text-center mt-2">${content.image.caption}</p>` : ''}
+        ${content.image.caption ? `<p class="text-sm text-gray-600 text-center mt-2">${getTranslatedText(content.image.caption)}</p>` : ''}
       </div>
     `;
   }
   
+  // Vidéo
   if (content.video) {
     html += `
       <div class="my-3">
@@ -256,44 +366,47 @@ function renderEnrichedContent(content) {
                class="rounded-lg max-w-full h-auto mx-auto"
                ${content.video.poster ? `poster="${content.video.poster}"` : ''}>
           <source src="${content.video.url || content.video}" type="video/mp4">
-          Votre navigateur ne supporte pas la lecture de vidéos.
+          ${interfaceTranslations[currentLanguage]['video_not_supported'] || 'Your browser does not support video playback.'}
         </video>
-        ${content.video.caption ? `<p class="text-sm text-gray-600 text-center mt-2">${content.video.caption}</p>` : ''}
+        ${content.video.caption ? `<p class="text-sm text-gray-600 text-center mt-2">${getTranslatedText(content.video.caption)}</p>` : ''}
       </div>
     `;
   }
   
+  // Code
   if (content.code) {
     html += `
       <div class="my-3">
         <pre class="bg-gray-100 p-3 rounded-lg overflow-x-auto"><code>${content.code}</code></pre>
-        ${content.codeCaption ? `<p class="text-sm text-gray-600 mt-1">${content.codeCaption}</p>` : ''}
+        ${content.codeCaption ? `<p class="text-sm text-gray-600 mt-1">${getTranslatedText(content.codeCaption)}</p>` : ''}
       </div>
     `;
   }
   
+  // Liste
   if (content.list && Array.isArray(content.list)) {
     html += `
       <div class="my-3">
         <ul class="list-disc pl-5 space-y-1">
-          ${content.list.map(item => `<li>${item}</li>`).join('')}
+          ${content.list.map(item => `<li>${getTranslatedText(item)}</li>`).join('')}
         </ul>
       </div>
     `;
   }
   
+  // Tableau
   if (content.table && Array.isArray(content.table)) {
     html += `
       <div class="my-3 overflow-x-auto">
         <table class="min-w-full border border-gray-300">
           <thead>
             <tr class="bg-gray-100">
-              ${content.table[0].map(cell => `<th class="border px-3 py-2 text-left">${cell}</th>`).join('')}
+              ${content.table[0].map(cell => `<th class="border px-3 py-2 text-left">${getTranslatedText(cell)}</th>`).join('')}
             </tr>
           </thead>
           <tbody>
             ${content.table.slice(1).map(row => 
-              `<tr>${row.map(cell => `<td class="border px-3 py-2">${cell}</td>`).join('')}</tr>`
+              `<tr>${row.map(cell => `<td class="border px-3 py-2">${getTranslatedText(cell)}</td>`).join('')}</tr>`
             ).join('')}
           </tbody>
         </table>
@@ -301,6 +414,7 @@ function renderEnrichedContent(content) {
     `;
   }
   
+  // Avertissement
   if (content.warning) {
     html += `
       <div class="my-3 p-3 bg-yellow-50 border-l-4 border-yellow-500 rounded">
@@ -311,13 +425,14 @@ function renderEnrichedContent(content) {
             </svg>
           </div>
           <div class="ml-3">
-            <p class="text-sm text-yellow-700">${content.warning}</p>
+            <p class="text-sm text-yellow-700">${getTranslatedText(content.warning)}</p>
           </div>
         </div>
       </div>
     `;
   }
   
+  // Note
   if (content.note) {
     html += `
       <div class="my-3 p-3 bg-blue-50 border-l-4 border-blue-500 rounded">
@@ -328,7 +443,7 @@ function renderEnrichedContent(content) {
             </svg>
           </div>
           <div class="ml-3">
-            <p class="text-sm text-blue-700">${content.note}</p>
+            <p class="text-sm text-blue-700">${getTranslatedText(content.note)}</p>
           </div>
         </div>
       </div>
@@ -339,17 +454,109 @@ function renderEnrichedContent(content) {
   return html;
 }
 
+// Charger les données multilingues
+function loadMultilingualData() {
+  fetch('data-multilingual.json')
+    .then(response => {
+      if (!response.ok) {
+        throw new Error(`Erreur HTTP: ${response.status}`);
+      }
+      return response.json();
+    })
+    .then(data => {
+      multilingualData = data;
+      initPage();
+    })
+    .catch(error => {
+      console.error('Erreur de chargement des données multilingues:', error);
+      // Fallback sur l'ancien fichier
+      fetch('data.json')
+        .then(response => response.json())
+        .then(data => {
+          multilingualData = data;
+          initPage();
+        })
+        .catch(err => {
+          console.error('Erreur de chargement de fallback:', err);
+          showError(interfaceTranslations[currentLanguage]['error_loading'], 
+                   interfaceTranslations[currentLanguage]['error_loading']);
+        });
+    });
+}
+
+// Initialiser la page
+function initPage() {
+  // Charger la préférence de langue
+  loadLanguagePreference();
+  
+  // Configurer le sélecteur de langue
+  const languageSelector = document.getElementById('language-selector');
+  languageSelector.addEventListener('change', function() {
+    currentLanguage = this.value;
+    saveLanguagePreference(currentLanguage);
+    updateInterfaceLanguage();
+    
+    // Recharger l'article dans la nouvelle langue
+    if (currentCategory && currentArticle) {
+      displayArticle(currentArticle, currentCategory);
+    }
+  });
+  
+  // Mettre à jour l'interface
+  updateInterfaceLanguage();
+  
+  // Récupération des paramètres depuis l'URL
+  const params = new URLSearchParams(window.location.search);
+  const categorySlug = params.get("cat");
+  const articleId = parseInt(params.get("id"));
+
+  if (!categorySlug || !articleId) {
+    showError("Paramètres manquants", "L'URL doit contenir les paramètres 'cat' et 'id'");
+    return;
+  }
+
+  // Trouver la catégorie par son slug
+  const category = multilingualData.categories.find(cat => cat.slug === categorySlug);
+  
+  if (!category) {
+    showError(interfaceTranslations[currentLanguage]['category_not_found'], 
+             `La catégorie "${categorySlug}" n'existe pas.`);
+    return;
+  }
+
+  // Trouver l'article dans la catégorie
+  const article = category.articles.find(art => art.id === articleId);
+
+  if (!article) {
+    showError(interfaceTranslations[currentLanguage]['article_not_found'], 
+             `L'article avec l'ID ${articleId} n'existe pas dans la catégorie ${getTranslatedText(category.name)}.`);
+    return;
+  }
+
+  // Stocker les données pour la navigation
+  currentCategory = category;
+  currentArticle = article;
+  categoryArticles = category.articles;
+
+  // Afficher l'article
+  displayArticle(article, category);
+  
+  // Configurer la navigation
+  setupNavigation(articleId);
+}
+
+// Afficher un article avec la langue courante
 function displayArticle(article, category) {
   // Mettre à jour le titre
-  document.getElementById('article-title').textContent = article.displayTitle;
-  document.title = article.displayTitle + " – TDS CLOUD";
+  document.getElementById('article-title').textContent = getTranslatedText(article.displayTitle);
+  document.title = getTranslatedText(article.displayTitle) + " – TDS CLOUD";
   
   // Mettre à jour la cause
-  document.getElementById('cause-text').textContent = article.cause;
+  document.getElementById('cause-text').textContent = getTranslatedText(article.cause);
   
   // Mettre à jour la catégorie
-  document.getElementById('article-category').textContent = `Catégorie : ${category.name}`;
-  document.getElementById('current-category-name').textContent = category.name;
+  document.getElementById('article-category-name').textContent = getTranslatedText(category.name);
+  document.getElementById('current-category-name').textContent = getTranslatedText(category.name);
   
   // Mettre à jour l'ID de l'article
   document.getElementById('article-id').textContent = `ART-${article.id.toString().padStart(3, '0')}`;
@@ -357,15 +564,14 @@ function displayArticle(article, category) {
   // Configurer le lien de retour à la catégorie
   const backLink = document.getElementById('back-to-category');
   backLink.href = `index.html#${category.slug}`;
-  document.getElementById('category-link-text').textContent = category.name;
   
   // Configurer le lien de contact avec les paramètres
   const contactLink = document.getElementById('contact-support-link');
   const articleParams = new URLSearchParams({
     cat: category.slug,
     id: article.id,
-    title: encodeURIComponent(article.displayTitle),
-    categoryName: encodeURIComponent(category.name)
+    title: encodeURIComponent(getTranslatedText(article.displayTitle)),
+    categoryName: encodeURIComponent(getTranslatedText(category.name))
   });
   contactLink.href = `choix-canal.html?${articleParams.toString()}`;
   
@@ -382,8 +588,7 @@ function displayArticle(article, category) {
       const stepHeader = document.createElement('div');
       stepHeader.className = 'flex items-start mb-3';
       
-      // Vérifier si c'est un objet avec propriété 'text' ou une chaîne simple
-      const stepText = typeof step === 'string' ? step : (step.text || '');
+      const stepText = getTranslatedText(step.text);
       
       stepHeader.innerHTML = `
         <span class="inline-flex items-center justify-center w-7 h-7 bg-blue-100 text-blue-800 rounded-full text-sm font-bold mr-3 flex-shrink-0">
@@ -399,14 +604,11 @@ function displayArticle(article, category) {
       stepContent.className = 'ml-10 mt-2';
       
       // Si c'est un objet avec du contenu enrichi
-      if (typeof step === 'object' && step.content) {
-        stepContent.innerHTML = renderEnrichedContent(step.content);
-      } else if (typeof step === 'object' && step.details) {
-        // Compatibilité avec d'autres formats
-        stepContent.innerHTML = renderEnrichedContent(step.details);
+      if (step.content) {
+        stepContent.innerHTML = renderEnrichedContent(step.content, index);
       }
       
-      // Footer de l'étape (temps estimé, difficulté, etc.)
+      // Footer de l'étape
       let stepFooter = '';
       if (step.time) {
         stepFooter += `
@@ -414,18 +616,24 @@ function displayArticle(article, category) {
             <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
-            Temps estimé : ${step.time}
+            ${currentLanguage === 'fr' ? 'Temps estimé :' : 'Estimated time:'} ${step.time}
           </div>
         `;
       }
       
       if (step.difficulty) {
+        const difficultyTranslations = {
+          'Facile': currentLanguage === 'fr' ? 'Facile' : 'Easy',
+          'Moyen': currentLanguage === 'fr' ? 'Moyen' : 'Medium',
+          'Difficile': currentLanguage === 'fr' ? 'Difficile' : 'Hard'
+        };
+        
         stepFooter += `
           <div class="flex items-center mt-1 text-sm text-gray-600">
             <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
             </svg>
-            Difficulté : ${step.difficulty}
+            ${currentLanguage === 'fr' ? 'Difficulté :' : 'Difficulty:'} ${difficultyTranslations[step.difficulty] || step.difficulty}
           </div>
         `;
       }
@@ -452,21 +660,20 @@ function displayArticle(article, category) {
         <svg class="w-12 h-12 mx-auto text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
         </svg>
-        <p class="mt-2">Aucune procédure disponible pour cet article.</p>
+        <p class="mt-2">${interfaceTranslations[currentLanguage]['no_procedure']}</p>
       </div>
     `;
   }
 }
 
+// Configuration de la navigation (identique mais avec traduction des titres)
 function setupNavigation(currentArticleId) {
-  // Trouver l'index de l'article actuel
   const currentIndex = categoryArticles.findIndex(art => art.id === currentArticleId);
   
-  // Afficher la navigation si on a au moins 2 articles
   if (categoryArticles.length > 1) {
     document.getElementById('article-navigation').classList.remove('hidden');
     
-    // Configuration de l'article précédent
+    // Article précédent
     if (currentIndex > 0) {
       const prevArticle = categoryArticles[currentIndex - 1];
       document.getElementById('prev-article').href = 
@@ -475,19 +682,19 @@ function setupNavigation(currentArticleId) {
         <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
         </svg>
-        ${prevArticle.displayTitle.substring(0, 25)}${prevArticle.displayTitle.length > 25 ? '...' : ''}
+        ${getTranslatedText(prevArticle.displayTitle).substring(0, 25)}${getTranslatedText(prevArticle.displayTitle).length > 25 ? '...' : ''}
       `;
     } else {
       document.getElementById('prev-article').classList.add('hidden');
     }
     
-    // Configuration de l'article suivant
+    // Article suivant
     if (currentIndex < categoryArticles.length - 1) {
       const nextArticle = categoryArticles[currentIndex + 1];
       document.getElementById('next-article').href = 
         `article.html?cat=${currentCategory.slug}&id=${nextArticle.id}`;
       document.getElementById('next-article').innerHTML = `
-        ${nextArticle.displayTitle.substring(0, 25)}${nextArticle.displayTitle.length > 25 ? '...' : ''}
+        ${getTranslatedText(nextArticle.displayTitle).substring(0, 25)}${getTranslatedText(nextArticle.displayTitle).length > 25 ? '...' : ''}
         <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
         </svg>
@@ -513,18 +720,20 @@ function showError(title, message) {
         <div>
           <p class="font-medium text-red-800">${message}</p>
           <div class="mt-3 space-y-2">
-            <a href="index.html" class="block text-blue-600 hover:underline">← Retour à l'accueil</a>
-            <a href="category.html" class="block text-blue-600 hover:underline">📚 Parcourir toutes les catégories</a>
-            <a href="choix-canal.html" class="block text-blue-600 hover:underline">📞 Contacter le support technique</a>
+            <a href="index.html" class="block text-blue-600 hover:underline">← ${interfaceTranslations[currentLanguage]['home']}</a>
+            <a href="category.html" class="block text-blue-600 hover:underline">📚 ${currentLanguage === 'fr' ? 'Parcourir toutes les catégories' : 'Browse all categories'}</a>
+            <a href="choix-canal.html" class="block text-blue-600 hover:underline">📞 ${currentLanguage === 'fr' ? 'Contacter le support technique' : 'Contact technical support'}</a>
           </div>
         </div>
       </div>
     </div>
   `;
   
-  // Cacher la navigation entre articles en cas d'erreur
   document.getElementById('article-navigation').classList.add('hidden');
 }
+
+// Démarrer le chargement
+loadMultilingualData();
 </script>
 
 </body>
