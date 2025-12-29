@@ -1,18 +1,18 @@
 const fs = require("fs");
 
 /**
- * Génération intelligente des médias
+ * Génération des médias (chemins simples)
  */
-function generateMedia(categorySlug, articleId, stepIndex) {
+function generateMedia(stepIndex) {
   return {
     image: {
-      url: `images/${categorySlug}/article-${articleId}-step-${stepIndex + 1}.jpg`,
+      url: "images/illustration.png",
       alt: `Illustration étape ${stepIndex + 1}`,
       caption: `Étape ${stepIndex + 1} – Guide visuel`
     },
     video: stepIndex === 0
       ? {
-          url: `videos/${categorySlug}/article-${articleId}.mp4`,
+          url: "videos/presentation.mp4",
           duration: "1:30",
           caption: "Présentation générale de la procédure"
         }
@@ -23,25 +23,42 @@ function generateMedia(categorySlug, articleId, stepIndex) {
 /**
  * Génère des steps enrichis
  */
-function generateSteps(rawSteps, categorySlug, articleId) {
+function generateSteps(rawSteps) {
   return rawSteps.map((step, index) => {
-    const media = generateMedia(categorySlug, articleId, index);
+    const media = generateMedia(index);
+
+    // Création du contenu enrichi
+    const content = {
+      text: "Suivez attentivement cette instruction.",
+      warning: index === 0
+        ? null
+        : "Assurez-vous que l’étape précédente est terminée.",
+      note: "Cette étape est standard pour les services TDS CLOUD.",
+      list: index === 1
+        ? [
+            "Vérifier les informations",
+            "Confirmer les paramètres",
+            "Valider l'action"
+          ]
+        : null
+    };
+
+    // Ajouter les médias seulement s'ils existent
+    if (media.image) {
+      content.image = media.image;
+    }
+    if (media.video) {
+      content.video = media.video;
+    }
 
     return {
-      title: `Étape ${index + 1}`,
-      text: step,
-      content: {
-        text: "Suivez attentivement cette instruction.",
-        warning: index === 0 ? null : "Assurez-vous que l’étape précédente est terminée.",
-        note: "Cette étape est standard pour les services TDS CLOUD.",
-        list: index === 1
-          ? ["Vérifier les informations", "Confirmer les paramètres", "Valider l’action"]
-          : null
-      },
-      image: media.image,
-      video: media.video,
+      text: step, // le texte de l'étape (sans le numéro)
+      content: content,
       time: `${index + 2} minutes`,
-      difficulty: index === 0 ? "Facile" : index === 1 ? "Facile" : "Moyen"
+      difficulty:
+        index === 0 ? "Facile" :
+        index === 1 ? "Facile" :
+        "Moyen"
     };
   });
 }
@@ -64,7 +81,7 @@ const finalData = {
       title: article.title,
       displayTitle: article.displayTitle,
       cause: article.cause,
-      steps: generateSteps(article.steps, category.slug, article.id)
+      steps: generateSteps(article.steps)
     }))
   }))
 };
@@ -73,9 +90,9 @@ const finalData = {
  * Écriture du fichier final
  */
 fs.writeFileSync(
-  "help-center.final.json",
+  "data.json",
   JSON.stringify(finalData, null, 2),
   "utf-8"
 );
 
-console.log("✅ JSON enrichi généré : images, vidéos, contenu avancé inclus");
+console.log("✅ JSON généré avec chemins simples : images/ et videos/");

@@ -7,7 +7,7 @@
   <style>
     body { font-family: "Times New Roman", serif; }
     .step-content img, .step-content video {
-      max-width: 100%;
+      max-width: 50%;
       height: auto;
       border-radius: 8px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -50,7 +50,7 @@
 </head>
 <body class="bg-[#F5F7FA] max-w-3xl mx-auto p-4 md:p-6">
 
-<header class="bg-[#0A3D62] text-white p-4 md:p-6 rounded-lg">
+<header class="bg-[#267BF1] text-white p-4 md:p-6 rounded-lg">
   <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
     <div class="flex items-center space-x-3">
       <!-- Bouton retour à l'accueil -->
@@ -378,31 +378,32 @@ function displayArticle(article, category) {
       const stepDiv = document.createElement('div');
       stepDiv.className = 'bg-gray-50 rounded-lg p-4';
       
-      // En-tête de l'étape
+      // En-tête de l'étape avec le texte principal
       const stepHeader = document.createElement('div');
       stepHeader.className = 'flex items-start mb-3';
+      
+      // Vérifier si c'est un objet avec propriété 'text' ou une chaîne simple
+      const stepText = typeof step === 'string' ? step : (step.text || '');
+      
       stepHeader.innerHTML = `
         <span class="inline-flex items-center justify-center w-7 h-7 bg-blue-100 text-blue-800 rounded-full text-sm font-bold mr-3 flex-shrink-0">
           ${index + 1}
         </span>
         <div class="flex-1">
-          ${step.title ? `<h3 class="font-semibold text-gray-800">${step.title}</h3>` : ''}
+          <h3 class="font-semibold text-gray-800">${stepText}</h3>
         </div>
       `;
       
       // Contenu de l'étape
       const stepContent = document.createElement('div');
-      stepContent.className = 'ml-10';
+      stepContent.className = 'ml-10 mt-2';
       
-      if (typeof step === 'string') {
-        // Cas simple : texte direct
-        stepContent.innerHTML = renderEnrichedContent(step);
-      } else if (step.content) {
-        // Cas enrichi : contenu structuré
-        stepContent.innerHTML = renderEnrichedContent(step);
-      } else if (step.text) {
-        // Cas texte seul
-        stepContent.innerHTML = renderEnrichedContent(step.text);
+      // Si c'est un objet avec du contenu enrichi
+      if (typeof step === 'object' && step.content) {
+        stepContent.innerHTML = renderEnrichedContent(step.content);
+      } else if (typeof step === 'object' && step.details) {
+        // Compatibilité avec d'autres formats
+        stepContent.innerHTML = renderEnrichedContent(step.details);
       }
       
       // Footer de l'étape (temps estimé, difficulté, etc.)
@@ -430,7 +431,11 @@ function displayArticle(article, category) {
       }
       
       stepDiv.appendChild(stepHeader);
-      stepDiv.appendChild(stepContent);
+      
+      // Ajouter le contenu seulement s'il y en a
+      if (stepContent.innerHTML.trim() !== '') {
+        stepDiv.appendChild(stepContent);
+      }
       
       if (stepFooter) {
         const footerDiv = document.createElement('div');

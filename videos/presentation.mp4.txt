@@ -1,0 +1,6 @@
+Placeholder pour: presentation.mp4
+
+À remplacer par la vidéo réelle.
+Format recommandé: MP4
+Résolution: 720p (1280x720)
+Durée max: 2 minutes

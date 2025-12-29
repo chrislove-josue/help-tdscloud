@@ -166,10 +166,10 @@ function initSearch() {
       
       limitedResults.forEach(article => {
         const div = document.createElement("div");
-        div.className = "p-4 hover:bg-[#F5F7FA] cursor-pointer border-b";
+        div.className = "p-4 hover:bg-[#267BF1] hover:text-white cursor-pointer border-b";
         div.innerHTML = `
           <div class="font-medium">${article.displayTitle}</div>
-          <div class="text-sm text-gray-500 mt-1">${article.categoryName}</div>
+          <div class="text-sm text-gray-500 hover:text-gray-100 mt-1">${article.categoryName}</div>
         `;
         div.onclick = () => {
           window.location.href = `article.html?cat=${article.categorySlug}&id=${article.id}`;

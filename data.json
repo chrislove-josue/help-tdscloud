@@ -10,70 +10,650 @@
           "title": "Mot de passe oublié",
           "displayTitle": "Impossible de me connecter à mon espace client",
           "cause": "Le client a perdu ses identifiants.",
-          "steps": ["Réinitialiser le mot de passe via le portail", "Vérifier l'email de réinitialisation", "Se reconnecter"]
+          "steps": [
+            {
+              "text": "Réinitialiser le mot de passe via le portail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier l'email de réinitialisation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Se reconnecter",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 2,
           "title": "Facture non reçue",
           "displayTitle": "Mot de passe oublié : comment le réinitialiser",
           "cause": "Problème d'envoi automatique.",
-          "steps": ["Vérifier l'adresse email", "Consulter le portail client", "Contacter le support si nécessaire"]
+          "steps": [
+            {
+              "text": "Vérifier l'adresse email",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Consulter le portail client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support si nécessaire",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 3,
           "title": "Problème de paiement",
           "displayTitle": "Comment consulter mes factures TDS CLOUD",
           "cause": "Le paiement a été refusé.",
-          "steps": ["Vérifier les informations de la carte", "Vérifier le solde", "Réessayer le paiement"]
+          "steps": [
+            {
+              "text": "Vérifier les informations de la carte",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier le solde",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Réessayer le paiement",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 4,
           "title": "Changement de plan",
           "displayTitle": "Paiement échoué : que faire ?",
           "cause": "L'utilisateur souhaite changer d'abonnement.",
-          "steps": ["Aller dans l'espace client", "Sélectionner le plan souhaité", "Confirmer le changement"]
+          "steps": [
+            {
+              "text": "Aller dans l'espace client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Sélectionner le plan souhaité",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Confirmer le changement",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 5,
           "title": "Suspension du compte",
           "displayTitle": "Moyens de paiement acceptés par TDS CLOUD",
           "cause": "Facture impayée ou violation des CGU.",
-          "steps": ["Vérifier les notifications", "Régulariser la situation", "Contacter le support si nécessaire"]
+          "steps": [
+            {
+              "text": "Vérifier les notifications",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Régulariser la situation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support si nécessaire",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 6,
           "title": "Erreur de facturation",
           "displayTitle": "Comment mettre à jour mes informations de facturation",
           "cause": "Erreur système ou saisie incorrecte.",
-          "steps": ["Vérifier les informations saisies", "Télécharger la facture PDF", "Contacter le support si nécessaire"]
+          "steps": [
+            {
+              "text": "Vérifier les informations saisies",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Télécharger la facture PDF",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support si nécessaire",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 7,
           "title": "Annulation d'abonnement",
           "displayTitle": "Facture payée mais service suspendu",
           "cause": "Le client souhaite arrêter le service.",
-          "steps": ["Aller dans l'espace client", "Cliquer sur 'Annuler le service'", "Confirmer l'annulation"]
+          "steps": [
+            {
+              "text": "Aller dans l'espace client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Cliquer sur 'Annuler le service'",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Confirmer l'annulation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 8,
           "title": "Modification des informations personnelles",
           "displayTitle": "Comprendre une facture TDS CLOUD (détails et taxes)",
           "cause": "Le client a changé d'email ou de nom.",
-          "steps": ["Aller dans profil client", "Modifier les informations", "Sauvegarder les modifications"]
+          "steps": [
+            {
+              "text": "Aller dans profil client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Modifier les informations",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Sauvegarder les modifications",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 9,
           "title": "Historique des transactions",
           "displayTitle": "Renouvellement automatique : fonctionnement",
           "cause": "Le client veut consulter ses paiements.",
-          "steps": ["Se connecter à l'espace client", "Aller à 'Mes transactions'", "Télécharger les reçus"]
+          "steps": [
+            {
+              "text": "Se connecter à l'espace client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Aller à 'Mes transactions'",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Télécharger les reçus",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 10,
           "title": "Problème de remboursement",
           "displayTitle": "Comment résilier un service en toute sécurité",
           "cause": "Demande de remboursement non traitée.",
-          "steps": ["Vérifier l'état du remboursement", "Contacter le support si retard", "Suivre via espace client"]
+          "steps": [
+            {
+              "text": "Vérifier l'état du remboursement",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support si retard",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Suivre via espace client",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     },
@@ -87,70 +667,650 @@
           "title": "Erreur 404 sur le site",
           "displayTitle": "Mon site ne s'affiche pas : premières vérifications",
           "cause": "Page non trouvée.",
-          "steps": ["Vérifier le lien URL", "Vérifier la configuration du site", "Contacter le support"]
+          "steps": [
+            {
+              "text": "Vérifier le lien URL",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier la configuration du site",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 12,
           "title": "Site lent",
           "displayTitle": "Comment accéder à mon espace d'hébergement (cPanel / Plesk)",
           "cause": "Problème de serveur ou plugin.",
-          "steps": ["Vérifier les plugins actifs", "Optimiser les images", "Activer cache serveur"]
+          "steps": [
+            {
+              "text": "Vérifier les plugins actifs",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Optimiser les images",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Activer cache serveur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 13,
           "title": "Problème de sauvegarde",
           "displayTitle": "Erreur 500 : causes et solutions",
           "cause": "Backup automatique échoue.",
-          "steps": ["Vérifier l'espace disque", "Vérifier la configuration de backup", "Contacter le support"]
+          "steps": [
+            {
+              "text": "Vérifier l'espace disque",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier la configuration de backup",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter le support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 14,
           "title": "Migration de site",
           "displayTitle": "Comment créer une base de données MySQL",
           "cause": "Le client veut transférer son site.",
-          "steps": ["Préparer les fichiers", "Configurer le nouveau serveur", "Tester le site sur nouveau serveur"]
+          "steps": [
+            {
+              "text": "Préparer les fichiers",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Configurer le nouveau serveur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester le site sur nouveau serveur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 15,
           "title": "Erreur SSL",
           "displayTitle": "Importer un site via FTP (FileZilla)",
           "cause": "Certificat invalide.",
-          "steps": ["Vérifier certificat SSL", "Renouveler si nécessaire", "Vérifier configuration HTTPS"]
+          "steps": [
+            {
+              "text": "Vérifier certificat SSL",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Renouveler si nécessaire",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier configuration HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 16,
           "title": "Erreur base de données",
           "displayTitle": "Problème de permissions de fichiers",
           "cause": "Connexion à la DB impossible.",
-          "steps": ["Vérifier identifiants DB", "Tester connexion via PhpMyAdmin", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier identifiants DB",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester connexion via PhpMyAdmin",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 17,
           "title": "Problème FTP",
           "displayTitle": "Comment changer la version PHP de mon site",
           "cause": "Accès FTP refusé.",
-          "steps": ["Vérifier identifiants FTP", "Vérifier IP autorisée", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier identifiants FTP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier IP autorisée",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 18,
           "title": "Pages blanches",
           "displayTitle": "Site lent : optimisations de base recommandées",
           "cause": "Erreur PHP ou plugin.",
-          "steps": ["Activer debug PHP", "Désactiver plugins", "Vérifier logs erreurs"]
+          "steps": [
+            {
+              "text": "Activer debug PHP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Désactiver plugins",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier logs erreurs",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 19,
           "title": "Problème de DNS",
           "displayTitle": "Restaurer une sauvegarde de site web",
           "cause": "Le domaine ne pointe pas correctement.",
-          "steps": ["Vérifier zone DNS", "Vérifier propagation", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier zone DNS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier propagation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 20,
           "title": "Erreur de redirection",
           "displayTitle": "Activer HTTPS sur mon site hébergé",
           "cause": "Mauvaise configuration serveur.",
-          "steps": ["Vérifier .htaccess", "Tester redirection", "Corriger configuration"]
+          "steps": [
+            {
+              "text": "Vérifier .htaccess",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester redirection",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Corriger configuration",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     },
@@ -164,70 +1324,650 @@
           "title": "Domaine non actif",
           "displayTitle": "Mon nom de domaine ne fonctionne pas",
           "cause": "Domaine non enregistré ou expiré.",
-          "steps": ["Vérifier état domaine", "Renouveler si expiré", "Vérifier DNS"]
+          "steps": [
+            {
+              "text": "Vérifier état domaine",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Renouveler si expiré",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier DNS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 22,
           "title": "Propagation DNS lente",
           "displayTitle": "Comprendre les enregistrements DNS (A, CNAME, MX, TXT)",
           "cause": "Mise à jour DNS récente.",
-          "steps": ["Vérifier propagation", "Attendre 24-48h", "Contacter support si retard"]
+          "steps": [
+            {
+              "text": "Vérifier propagation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Attendre 24-48h",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support si retard",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 23,
           "title": "Changement de registrar",
           "displayTitle": "Comment modifier les DNS de mon domaine",
           "cause": "Le client change de registrar.",
-          "steps": ["Transférer domaine", "Vérifier DNS", "Tester site"]
+          "steps": [
+            {
+              "text": "Transférer domaine",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier DNS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester site",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 24,
           "title": "Erreur MX",
           "displayTitle": "Délai de propagation DNS : explications",
           "cause": "Problème avec serveur mail.",
-          "steps": ["Vérifier enregistrements MX", "Tester envoi/reception", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier enregistrements MX",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester envoi/reception",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 25,
           "title": "Sous-domaine non actif",
           "displayTitle": "Domaine expiré : que faire ?",
           "cause": "Mauvaise configuration DNS.",
-          "steps": ["Vérifier sous-domaine", "Modifier zone DNS", "Tester sous-domaine"]
+          "steps": [
+            {
+              "text": "Vérifier sous-domaine",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Modifier zone DNS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester sous-domaine",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 26,
           "title": "Redirection de domaine",
           "displayTitle": "Transférer un domaine vers TDS CLOUD",
           "cause": "Besoin de rediriger vers un autre domaine.",
-          "steps": ["Configurer redirection DNS", "Tester redirection", "Vérifier cache navigateur"]
+          "steps": [
+            {
+              "text": "Configurer redirection DNS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester redirection",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier cache navigateur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 27,
           "title": "Problème CNAME",
           "displayTitle": "Ajouter un sous-domaine",
           "cause": "CNAME mal configuré.",
-          "steps": ["Vérifier entrée CNAME", "Corriger enregistrement", "Tester résolution"]
+          "steps": [
+            {
+              "text": "Vérifier entrée CNAME",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Corriger enregistrement",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester résolution",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 28,
           "title": "SPF/DKIM non configuré",
           "displayTitle": "Configurer les DNS pour un hébergement externe",
           "cause": "Problème de délivrabilité mail.",
-          "steps": ["Ajouter SPF/DKIM", "Vérifier propagation", "Tester envoi mail"]
+          "steps": [
+            {
+              "text": "Ajouter SPF/DKIM",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier propagation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester envoi mail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 29,
           "title": "SSL domaine",
           "displayTitle": "Vérifier la configuration DNS de mon domaine",
           "cause": "Certificat non actif pour le domaine.",
-          "steps": ["Installer certificat", "Vérifier HTTPS", "Tester site sécurisé"]
+          "steps": [
+            {
+              "text": "Installer certificat",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester site sécurisé",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 30,
           "title": "Erreur de Whois",
           "displayTitle": "Domaine actif mais site inaccessible",
           "cause": "Informations WHOIS incorrectes.",
-          "steps": ["Vérifier données WHOIS", "Corriger si nécessaire", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier données WHOIS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Corriger si nécessaire",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     },
@@ -241,70 +1981,650 @@
           "title": "Mail bloqué",
           "displayTitle": "Mail bloqué : débloquer un e-mail sortant",
           "cause": "Restriction SMTP ou IP bloquée.",
-          "steps": ["Vérifier quota envoi", "Contrôler identifiants SMTP", "Tester via Webmail"]
+          "steps": [
+            {
+              "text": "Vérifier quota envoi",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contrôler identifiants SMTP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester via Webmail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 32,
           "title": "Mail non reçu",
           "displayTitle": "Mail non reçu : vérifications essentielles",
           "cause": "Problème DNS ou SPAM.",
-          "steps": ["Vérifier MX/SPF/DKIM", "Tester sur Webmail", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier MX/SPF/DKIM",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester sur Webmail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 33,
           "title": "Quota e-mail plein",
           "displayTitle": "Quota e-mail plein : libérer de l'espace",
           "cause": "Boîte mail saturée.",
-          "steps": ["Supprimer mails inutiles", "Augmenter quota", "Tester envoi"]
+          "steps": [
+            {
+              "text": "Supprimer mails inutiles",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Augmenter quota",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester envoi",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 34,
           "title": "Erreur envoi mail",
           "displayTitle": "Paramètres SMTP / IMAP / POP3",
           "cause": "SMTP mal configuré.",
-          "steps": ["Vérifier serveur SMTP", "Tester identifiants", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier serveur SMTP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester identifiants",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 35,
           "title": "Problème réception mail",
           "displayTitle": "Ajouter un compte e-mail professionnel",
           "cause": "Serveur mail indisponible.",
-          "steps": ["Vérifier service mail", "Tester envoi/recep", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier service mail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester envoi/recep",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 36,
           "title": "Configuration Outlook",
           "displayTitle": "Mot de passe e-mail oublié",
           "cause": "Paramètres incorrects.",
-          "steps": ["Vérifier serveur/port", "Vérifier identifiants", "Tester envoi/recep"]
+          "steps": [
+            {
+              "text": "Vérifier serveur/port",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier identifiants",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester envoi/recep",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 37,
           "title": "Mail redirigé",
           "displayTitle": "Configurer un e-mail sur Outlook",
           "cause": "Filtre ou règle mal configurée.",
-          "steps": ["Vérifier règles mail", "Supprimer filtre", "Tester"]
+          "steps": [
+            {
+              "text": "Vérifier règles mail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Supprimer filtre",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 38,
           "title": "Problème IMAP/POP",
           "displayTitle": "Configurer un e-mail sur Android / iPhone",
           "cause": "Paramètres incorrects.",
-          "steps": ["Vérifier serveur IMAP/POP", "Tester connexion", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier serveur IMAP/POP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester connexion",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 39,
           "title": "Erreur spam",
           "displayTitle": "Mes e-mails arrivent en spam : pourquoi ?",
           "cause": "Mail classé SPAM.",
-          "steps": ["Vérifier SPF/DKIM/DMARC", "Vérifier contenu mail", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier SPF/DKIM/DMARC",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier contenu mail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 40,
           "title": "Suppression accidentelle",
           "displayTitle": "Sécuriser mes e-mails contre le piratage",
           "cause": "Mail supprimé par erreur.",
-          "steps": ["Vérifier corbeille", "Restaurer mail", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier corbeille",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Restaurer mail",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     },
@@ -318,70 +2638,650 @@
           "title": "VPS inaccessible",
           "displayTitle": "Accéder à mon VPS (SSH)",
           "cause": "Problème de connexion SSH.",
-          "steps": ["Vérifier IP", "Tester connexion SSH", "Redémarrer VPS"]
+          "steps": [
+            {
+              "text": "Vérifier IP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester connexion SSH",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 42,
           "title": "Erreur installation",
           "displayTitle": "Identifiants VPS perdus : procédure de récupération",
           "cause": "Paquet ou dépendance manquant.",
-          "steps": ["Vérifier logs", "Installer dépendances", "Tester service"]
+          "steps": [
+            {
+              "text": "Vérifier logs",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Installer dépendances",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester service",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 43,
           "title": "Problème CPU/RAM",
           "displayTitle": "VPS inaccessible : premières vérifications",
           "cause": "Ressources saturées.",
-          "steps": ["Vérifier usage serveur", "Redémarrer services", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier usage serveur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer services",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 44,
           "title": "Problème disque plein",
           "displayTitle": "Redémarrer un VPS en toute sécurité",
           "cause": "Espace disque saturé.",
-          "steps": ["Vérifier partition", "Supprimer fichiers inutiles", "Redémarrer VPS"]
+          "steps": [
+            {
+              "text": "Vérifier partition",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Supprimer fichiers inutiles",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 45,
           "title": "Erreur réseau",
           "displayTitle": "Utilisation CPU / RAM élevée : que faire ?",
           "cause": "VPS isolé ou IP bloquée.",
-          "steps": ["Tester ping", "Vérifier firewall", "Redémarrer VPS"]
+          "steps": [
+            {
+              "text": "Tester ping",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier firewall",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 46,
           "title": "Backup échoué",
           "displayTitle": "Sauvegarde VPS : fonctionnement",
           "cause": "Erreur de script ou espace disque.",
-          "steps": ["Vérifier logs backup", "Libérer espace", "Relancer backup"]
+          "steps": [
+            {
+              "text": "Vérifier logs backup",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Libérer espace",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Relancer backup",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 47,
           "title": "Snapshot impossible",
           "displayTitle": "Installer un service sur mon VPS",
           "cause": "Erreur serveur ou permissions.",
-          "steps": ["Vérifier espace VPS", "Vérifier permissions", "Reprendre snapshot"]
+          "steps": [
+            {
+              "text": "Vérifier espace VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier permissions",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Reprendre snapshot",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 48,
           "title": "Migration VPS",
           "displayTitle": "Mettre à jour mon système Linux",
           "cause": "Transfert d'un VPS vers un autre.",
-          "steps": ["Préparer VPS source", "Configurer VPS destination", "Tester migration"]
+          "steps": [
+            {
+              "text": "Préparer VPS source",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Configurer VPS destination",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester migration",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 49,
           "title": "Erreur certificat SSL VPS",
           "displayTitle": "Sécuriser un VPS fraîchement installé",
           "cause": "SSL non actif.",
-          "steps": ["Installer certificat", "Vérifier HTTPS", "Tester VPS"]
+          "steps": [
+            {
+              "text": "Installer certificat",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 50,
           "title": "Problème IP publique",
           "displayTitle": "Quand upgrader mon VPS ?",
           "cause": "IP bloquée ou mal configurée.",
-          "steps": ["Vérifier configuration IP", "Redémarrer VPS", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier configuration IP",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer VPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     },
@@ -395,70 +3295,650 @@
           "title": "SSL non valide",
           "displayTitle": "Activer un certificat SSL sur mon domaine",
           "cause": "Certificat expiré ou absent.",
-          "steps": ["Vérifier certificat", "Renouveler", "Tester HTTPS"]
+          "steps": [
+            {
+              "text": "Vérifier certificat",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Renouveler",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 52,
           "title": "Problème HTTPS",
           "displayTitle": "Site non sécurisé : résoudre l'erreur HTTPS",
           "cause": "Redirection incorrecte.",
-          "steps": ["Vérifier configuration serveur", "Tester site HTTPS", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier configuration serveur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester site HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 53,
           "title": "Erreur firewall",
           "displayTitle": "Comprendre les certificats SSL",
           "cause": "Règles bloquantes.",
-          "steps": ["Vérifier firewall", "Modifier règles", "Tester accès"]
+          "steps": [
+            {
+              "text": "Vérifier firewall",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Modifier règles",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester accès",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 54,
           "title": "Problème antivirus",
           "displayTitle": "Forcer HTTPS sur mon site",
           "cause": "Logiciel bloque le site.",
-          "steps": ["Vérifier antivirus", "Ajouter exception", "Tester site"]
+          "steps": [
+            {
+              "text": "Vérifier antivirus",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Ajouter exception",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester site",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 55,
           "title": "Injection SQL",
           "displayTitle": "Protéger mon site contre les attaques courantes",
           "cause": "Tentative d'attaque bloquée.",
-          "steps": ["Vérifier logs", "Sécuriser DB", "Contacter support"]
+          "steps": [
+            {
+              "text": "Vérifier logs",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Sécuriser DB",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 56,
           "title": "Problème DDoS",
           "displayTitle": "Sécuriser l'accès à mon espace client",
           "cause": "Attaque détectée.",
-          "steps": ["Activer mitigation", "Vérifier logs", "Contacter support"]
+          "steps": [
+            {
+              "text": "Activer mitigation",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Vérifier logs",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 57,
           "title": "Certificat intermédiaire manquant",
           "displayTitle": "Mon site est piraté : que faire immédiatement",
           "cause": "Chaîne SSL incomplète.",
-          "steps": ["Installer certificat complet", "Tester HTTPS", "Contacter support"]
+          "steps": [
+            {
+              "text": "Installer certificat complet",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester HTTPS",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 58,
           "title": "Erreur TLS",
           "displayTitle": "Bonnes pratiques de sécurité web",
           "cause": "Configuration TLS incorrecte.",
-          "steps": ["Vérifier configuration", "Redémarrer services", "Tester site"]
+          "steps": [
+            {
+              "text": "Vérifier configuration",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Redémarrer services",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester site",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 59,
           "title": "Problème sécurité email",
           "displayTitle": "Problème de certificat SSL expiré",
           "cause": "SPF/DKIM/DMARC manquant.",
-          "steps": ["Configurer SPF/DKIM/DMARC", "Tester email", "Contacter support"]
+          "steps": [
+            {
+              "text": "Configurer SPF/DKIM/DMARC",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester email",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Contacter support",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         },
         {
           "id": 60,
           "title": "Problème authentification forte",
           "displayTitle": "Sécurité e-mail : SPF, DKIM, DMARC expliqués",
           "cause": "2FA non configurée.",
-          "steps": ["Activer 2FA", "Tester connexion", "Informer utilisateur"]
+          "steps": [
+            {
+              "text": "Activer 2FA",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": null,
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 1",
+                  "caption": "Étape 1 – Guide visuel"
+                },
+                "video": {
+                  "url": "videos/presentation.mp4",
+                  "duration": "1:30",
+                  "caption": "Présentation générale de la procédure"
+                }
+              },
+              "time": "2 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Tester connexion",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": [
+                  "Vérifier les informations",
+                  "Confirmer les paramètres",
+                  "Valider l'action"
+                ],
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 2",
+                  "caption": "Étape 2 – Guide visuel"
+                }
+              },
+              "time": "3 minutes",
+              "difficulty": "Facile"
+            },
+            {
+              "text": "Informer utilisateur",
+              "content": {
+                "text": "Suivez attentivement cette instruction.",
+                "warning": "Assurez-vous que l’étape précédente est terminée.",
+                "note": "Cette étape est standard pour les services TDS CLOUD.",
+                "list": null,
+                "image": {
+                  "url": "images/illustration.png",
+                  "alt": "Illustration étape 3",
+                  "caption": "Étape 3 – Guide visuel"
+                }
+              },
+              "time": "4 minutes",
+              "difficulty": "Moyen"
+            }
+          ]
         }
       ]
     }

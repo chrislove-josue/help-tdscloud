@@ -3383,7 +3383,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/vps/article-48-step-3.jpg",
+                "url": "images",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3409,12 +3409,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/vps/article-49-step-1.jpg",
+                "url": "images",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/vps/article-49.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3435,7 +3435,7 @@
                 ]
               },
               "image": {
-                "url": "images/vps/article-49-step-2.jpg",
+                "url": "images",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3556,12 +3556,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-51-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-51.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3582,7 +3582,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-51-step-2.jpg",
+                "url": "images",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3600,7 +3600,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-51-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3626,12 +3626,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-52-step-1.jpg",
+                "url": "images",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-52.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3652,7 +3652,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-52-step-2.jpg",
+                "url": "images",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3670,7 +3670,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-52-step-3.jpg",
+                "url": "images",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3696,12 +3696,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-53-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-53.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3722,7 +3722,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-53-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3740,7 +3740,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-53-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3766,12 +3766,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-54-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-54.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3792,7 +3792,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-54-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3810,7 +3810,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-54-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3836,12 +3836,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-55-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-55.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3862,7 +3862,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-55-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3880,7 +3880,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-55-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3906,12 +3906,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-56-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-56.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -3932,7 +3932,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-56-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -3950,7 +3950,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-56-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -3976,12 +3976,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-57-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-57.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -4002,7 +4002,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-57-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -4020,7 +4020,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-57-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -4046,12 +4046,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-58-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-58.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -4072,7 +4072,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-58-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -4090,7 +4090,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-58-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -4116,12 +4116,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-59-step-1.jpg",
+                "url": "imagesp-1.jpg",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-59.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -4142,7 +4142,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-59-step-2.jpg",
+                "url": "imagesp-2.jpg",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -4160,7 +4160,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-59-step-3.jpg",
+                "url": "imagesp-3.jpg",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
@@ -4186,12 +4186,12 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-60-step-1.jpg",
+                "url": "images",
                 "alt": "Illustration étape 1",
                 "caption": "Étape 1 – Guide visuel"
               },
               "video": {
-                "url": "videos/security/article-60.mp4",
+                "url": "videos",
                 "duration": "1:30",
                 "caption": "Présentation générale de la procédure"
               },
@@ -4212,7 +4212,7 @@
                 ]
               },
               "image": {
-                "url": "images/security/article-60-step-2.jpg",
+                "url": "images",
                 "alt": "Illustration étape 2",
                 "caption": "Étape 2 – Guide visuel"
               },
@@ -4230,7 +4230,7 @@
                 "list": null
               },
               "image": {
-                "url": "images/security/article-60-step-3.jpg",
+                "url": "images",
                 "alt": "Illustration étape 3",
                 "caption": "Étape 3 – Guide visuel"
               },
