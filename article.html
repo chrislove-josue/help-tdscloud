@@ -522,9 +522,10 @@
         document.getElementById("article-id-large").textContent = articleIdFormatted;
 
         // Configurer le lien de retour à la catégorie
-        const backLink = document.getElementById("back-to-category");
-        backLink.href = `category.html#${category.slug}`;
-        document.getElementById("category-link-text").textContent = category.name;
+       const backLink = document.getElementById("back-to-category");
+backLink.href = `category.html?cat=${category.slug}`;
+document.getElementById("category-link-text").textContent = category.name;
+
 
         // Configurer le lien de contact avec les paramètres
         const contactLink = document.getElementById("contact-support-link");

@@ -7,8 +7,6 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
     <link rel="stylesheet" href="style.css">
-
-
   <script type="text/javascript">
   function googleTranslateElementInit() {
     new google.translate.TranslateElement(
@@ -145,329 +143,214 @@
   </main>
 
   <script>
-  // Variables globales
-  let allData = null;
-  let currentSearchQuery = '';
+/* ================================
+   VARIABLES GLOBALES
+================================ */
+let allData = null;
+let currentSearchQuery = '';
 
-  // Charger les données depuis data.json
-  fetch('data.json')
-    .then(response => {
-      if (!response.ok) {
-        throw new Error(`Erreur HTTP: ${response.status}`);
-      }
-      return response.json();
-    })
-    .then(data => {
-      allData = data;
-      document.getElementById('loading-indicator').style.display = 'none';
-      generateCategorySections();
-      setupSearch();
-      setupBackToTop();
-      
-      // Vérifier si on a un paramètre de recherche dans l'URL
-      const urlParams = new URLSearchParams(window.location.search);
-      const searchParam = urlParams.get('search');
-      if (searchParam) {
-        document.getElementById('search').value = searchParam;
-        filterArticles(searchParam);
-      }
-    })
-    .catch(error => {
-      console.error('Erreur de chargement des données:', error);
-      document.getElementById('loading-indicator').innerHTML = `
-        <div class="text-center p-8 rounded-xl bg-red-50 border border-red-200">
-          <svg class="w-12 h-12 text-red-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-          </svg>
-          <p class="text-red-600 font-medium text-lg mb-2">Erreur de chargement des données</p>
-          <p class="text-red-500 mb-6">Impossible de charger le centre d'aide.</p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="index.html" class="bg-[#0A3D62] text-white px-6 py-3 rounded-lg hover:bg-[#0A4D7A] transition-colors duration-200 font-medium inline-flex items-center justify-center">
-              <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
-              </svg>
-              Retour à l'accueil
-            </a>
-            <button onclick="window.location.reload()" class="bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors duration-200 font-medium">
-              Réessayer
-            </button>
-          </div>
-        </div>
-      `;
-    });
+/* ================================
+   CHARGEMENT DES DONNÉES
+================================ */
+fetch('data.json')
+  .then(response => {
+    if (!response.ok) {
+      throw new Error(`Erreur HTTP: ${response.status}`);
+    }
+    return response.json();
+  })
+  .then(data => {
+    allData = data;
+    document.getElementById('loading-indicator').style.display = 'none';
+    generateCategorySections();
+    setupSearch();
+    setupBackToTop();
 
-  // Générer les sections de catégories avec design amélioré
-  function generateCategorySections() {
-    const container = document.getElementById('articles-container');
-    container.innerHTML = '';
-    
-    // Indice pour les ancres de navigation
-    let categoryIndex = 0;
-    
-    allData.categories.forEach(category => {
-      const section = document.createElement('section');
-      section.className = 'category-section fade-in bg-white rounded-2xl shadow-sm border border-gray-100 p-5 sm:p-6 md:p-8';
-      section.id = `category-${category.slug}`;
-      section.setAttribute('data-category', category.slug);
-      section.setAttribute('data-category-name', category.name);
-      
-      // Créer les articles pour cette catégorie
-      let articlesHTML = '';
-      category.articles.forEach((article, index) => {
-        const articleId = `article-${category.slug}-${article.id}`;
-        articlesHTML += `
-          <a href="article.html?cat=${category.slug}&id=${article.id}" 
-             id="${articleId}"
-             class="article-link block bg-gray-50 hover:bg-blue-50 p-5 rounded-xl border-2 border-gray-200 hover:border-blue-300 transition-all duration-300 mb-4 group"
-             aria-label="Lire l'article: ${article.displayTitle}">
-            <div class="flex items-start">
-              <div class="flex-grow">
-                <div class="flex items-center mb-2">
-                  <span class="text-xs font-medium text-blue-600 bg-blue-100 px-3 py-1 rounded-full mr-3">
-                    Article #${article.id}
-                  </span>
-                  <span class="text-xs text-gray-500">
-                    ${index + 1}/${category.articles.length}
-                  </span>
-                </div>
-                <h3 class="font-bold text-gray-800 text-lg mb-2 group-hover:text-blue-700 transition-colors duration-200">
-                  ${article.displayTitle}
-                </h3>
-                <p class="text-gray-600 text-sm sm:text-base">
-                  ${article.cause.substring(0, 150)}${article.cause.length > 150 ? '...' : ''}
-                </p>
-              </div>
-              <svg class="w-5 h-5 text-blue-500 ml-4 flex-shrink-0 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-              </svg>
-            </div>
-          </a>
-        `;
-      });
-      
-      // Créer le HTML de la section avec design amélioré
-      section.innerHTML = `
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 pb-4 border-b border-gray-200">
-          <div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-2">
-              ${category.name}
-            </h2>
-            <p class="text-gray-600">
-              ${category.articles.length} article${category.articles.length > 1 ? 's' : ''} disponible${category.articles.length > 1 ? 's' : ''}
+    const params = new URLSearchParams(window.location.search);
+    const searchParam = params.get('search');
+    if (searchParam) {
+      document.getElementById('search').value = searchParam;
+      filterArticles(searchParam);
+    }
+  })
+  .catch(error => {
+    console.error(error);
+    document.getElementById('loading-indicator').innerHTML = `
+      <p class="text-red-600 font-semibold">
+        Erreur de chargement des données
+      </p>
+    `;
+  });
+
+/* ================================
+   CIBLAGE DES CATÉGORIES
+================================ */
+function getTargetCategory(data) {
+  const params = new URLSearchParams(window.location.search);
+  const slug = params.get('cat');
+
+  if (!slug) return data.categories;
+
+  return data.categories.filter(
+    cat => cat.slug.toLowerCase().trim() === slug.toLowerCase().trim()
+  );
+}
+
+/* ================================
+   GÉNÉRATION DU DOM
+================================ */
+function generateCategorySections() {
+  const container = document.getElementById('articles-container');
+  container.innerHTML = '';
+
+  const categories = getTargetCategory(allData);
+
+  if (!categories.length) {
+    container.innerHTML = `
+      <div class="text-center py-20">
+        <h2 class="text-2xl font-bold">Catégorie introuvable</h2>
+      </div>
+    `;
+    return;
+  }
+
+  categories.forEach(category => {
+    const section = document.createElement('section');
+    section.className = 'category-section space-y-6';
+    section.setAttribute('data-category-name', category.name);
+    section.id = `category-${category.slug}`;
+
+    section.innerHTML = `
+      <header class="border-b pb-4">
+        <h2 class="text-3xl font-bold text-gray-800">${category.name}</h2>
+        <p class="text-sm text-gray-500">
+          ${category.articles.length} article(s)
+        </p>
+      </header>
+
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        ${category.articles.map(article => `
+          <a
+            href="article.html?cat=${category.slug}&id=${article.id}"
+            id="${article.id}"
+            class="article-link group bg-white p-6 rounded-xl border hover:shadow-lg transition-all"
+          >
+            <h3 class="font-semibold text-gray-800 mb-2">
+              ${article.displayTitle}
+            </h3>
+            <p class="text-sm text-gray-600 line-clamp-3">
+              ${article.cause}
             </p>
-          </div>
-          <a href="#category-${category.slug}" 
-             class="text-sm text-blue-600 hover:text-blue-800 font-medium inline-flex items-center mt-2 sm:mt-0"
-             onclick="event.preventDefault(); scrollToCategory('${category.slug}')">
-            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
-            </svg>
-            Lien direct
           </a>
-        </div>
-        <div class="space-y-4">
-          ${articlesHTML}
-        </div>
-      `;
-      
-      container.appendChild(section);
-      categoryIndex++;
-    });
-  }
+        `).join('')}
+      </div>
+    `;
 
-  // Configurer la recherche
-  function setupSearch() {
-    const searchInput = document.getElementById('search');
-    const resultsCounter = document.getElementById('results-counter');
-    const resultsCount = document.getElementById('results-count');
-    
-    // Recherche avec debounce pour performance
-    let debounceTimer;
-    searchInput.addEventListener('input', () => {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => {
-        const query = searchInput.value.trim();
-        filterArticles(query);
-      }, 300);
-    });
-    
-    // Recherche avec la touche Entrée
-    searchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
-        filterArticles(searchInput.value.trim());
-      }
-    });
-  }
+    container.appendChild(section);
+  });
+}
 
-  // Filtrer les articles
-  function filterArticles(query) {
-    currentSearchQuery = query.toLowerCase().trim();
-    const sections = document.querySelectorAll('.category-section');
-    const noResultsDiv = document.getElementById('no-results');
-    const resultsCounter = document.getElementById('results-counter');
-    const resultsCount = document.getElementById('results-count');
-    
-    let totalVisibleArticles = 0;
-    let totalVisibleCategories = 0;
-    
-    if (query === '') {
-      // Afficher tout si la recherche est vide
-      sections.forEach(section => {
-        section.style.display = 'block';
-        section.classList.add('fade-in');
-        const articles = section.querySelectorAll('.article-link');
-        articles.forEach(article => {
-          article.style.display = 'flex';
-          article.classList.remove('hidden');
-        });
-        totalVisibleCategories++;
-        totalVisibleArticles += articles.length;
-      });
-      
-      resultsCounter.classList.add('hidden');
-      noResultsDiv.classList.add('hidden');
-      
-      // Faire défiler vers le haut si on efface la recherche
-      if (window.scrollY > 300) {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-      
-      return;
-    }
-    
-    // Rechercher dans tous les articles
-    sections.forEach(section => {
-      const categoryName = section.getAttribute('data-category-name').toLowerCase();
-      const articles = section.querySelectorAll('.article-link');
-      let visibleInCategory = 0;
-      
-      articles.forEach(article => {
-        const articleTitle = article.querySelector('h3').textContent.toLowerCase();
-        const articleText = article.querySelector('p').textContent.toLowerCase();
-        const articleId = article.id.toLowerCase();
-        
-        if (articleTitle.includes(query) || 
-            articleText.includes(query) || 
-            articleId.includes(query) ||
-            categoryName.includes(query)) {
-          
-          // Mettre en évidence les termes de recherche
-          if (articleTitle.includes(query)) {
-            const highlightedTitle = article.querySelector('h3');
-            highlightedTitle.innerHTML = highlightedTitle.textContent.replace(
-              new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'),
-              match => `<span class="bg-yellow-200 px-1 rounded">${match}</span>`
-            );
-          }
-          
-          article.style.display = 'flex';
-          article.classList.remove('hidden');
-          visibleInCategory++;
-        } else {
-          article.style.display = 'none';
-          article.classList.add('hidden');
-        }
-      });
-      
-      // Afficher/masquer la catégorie
-      if (visibleInCategory > 0) {
-        section.style.display = 'block';
-        section.classList.add('fade-in');
-        totalVisibleCategories++;
-        totalVisibleArticles += visibleInCategory;
-      } else {
-        section.style.display = 'none';
-        section.classList.remove('fade-in');
-      }
-    });
-    
-    // Mettre à jour le compteur de résultats
-    resultsCount.textContent = totalVisibleArticles;
-    if (totalVisibleArticles > 0) {
-      resultsCounter.classList.remove('hidden');
-      noResultsDiv.classList.add('hidden');
-    } else {
-      resultsCounter.classList.add('hidden');
-      noResultsDiv.classList.remove('hidden');
-    }
-    
-    // Faire défiler vers le premier résultat
-    if (totalVisibleArticles > 0) {
-      const firstVisibleSection = document.querySelector('.category-section[style*="display: block"]');
-      if (firstVisibleSection && window.scrollY > 300) {
-        setTimeout(() => {
-          firstVisibleSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 100);
-      }
-    }
-  }
+/* ================================
+   RECHERCHE
+================================ */
+function setupSearch() {
+  const searchInput = document.getElementById('search');
+  let debounce;
 
-  // Effacer la recherche
-  function clearSearch() {
-    const searchInput = document.getElementById('search');
-    searchInput.value = '';
-    searchInput.focus();
-    filterArticles('');
-  }
+  searchInput.addEventListener('input', () => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => {
+      filterArticles(searchInput.value.trim());
+    }, 300);
+  });
 
-  // Faire défiler vers une catégorie
-  function scrollToCategory(categorySlug) {
-    const categoryElement = document.getElementById(`category-${categorySlug}`);
-    if (categoryElement) {
-      const headerOffset = 100;
-      const elementPosition = categoryElement.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-      
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-      
-      // Effet visuel temporaire
-      categoryElement.classList.add('ring-2', 'ring-blue-500', 'ring-opacity-50');
-      setTimeout(() => {
-        categoryElement.classList.remove('ring-2', 'ring-blue-500', 'ring-opacity-50');
-      }, 2000);
-    }
-  }
-
-  // Configurer le bouton retour en haut
-  function setupBackToTop() {
-    const backToTopButton = document.getElementById('back-to-top');
-    
-    // Afficher/masquer le bouton
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 300) {
-        backToTopButton.classList.remove('opacity-0', 'translate-y-10');
-        backToTopButton.classList.add('opacity-100', 'translate-y-0');
-      } else {
-        backToTopButton.classList.remove('opacity-100', 'translate-y-0');
-        backToTopButton.classList.add('opacity-0', 'translate-y-10');
-      }
-    });
-    
-    // Cliquer sur le bouton
-    backToTopButton.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
-
-  // Gérer les raccourcis clavier
-  document.addEventListener('keydown', (e) => {
-    // Ctrl+F ou Cmd+F pour focus la recherche
-    if ((e.ctrlKey || e.metaKey) && e.key === 'f') {
-      e.preventDefault();
-      document.getElementById('search').focus();
-    }
-    
-    // Échap pour effacer la recherche
-    if (e.key === 'Escape') {
-      if (document.getElementById('search').value) {
-        clearSearch();
-      }
+  searchInput.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      filterArticles(searchInput.value.trim());
     }
   });
-  </script>
+}
 
+function filterArticles(query) {
+  query = query.toLowerCase().trim();
+  const sections = document.querySelectorAll('.category-section');
+  const noResults = document.getElementById('no-results');
+  const counter = document.getElementById('results-counter');
+  const count = document.getElementById('results-count');
+
+  let visibleArticles = 0;
+
+  if (!query) {
+    sections.forEach(section => {
+      section.style.display = 'block';
+      section.querySelectorAll('.article-link').forEach(a => {
+        a.style.display = 'block';
+      });
+    });
+    counter.classList.add('hidden');
+    noResults.classList.add('hidden');
+    return;
+  }
+
+  sections.forEach(section => {
+    let visibleInSection = 0;
+    const categoryName = section.dataset.categoryName.toLowerCase();
+
+    section.querySelectorAll('.article-link').forEach(article => {
+      const title = article.querySelector('h3').textContent.toLowerCase();
+      const text = article.querySelector('p').textContent.toLowerCase();
+      const id = article.id.toLowerCase();
+
+      const match =
+        title.includes(query) ||
+        text.includes(query) ||
+        id.includes(query) ||
+        categoryName.includes(query);
+
+      article.style.display = match ? 'block' : 'none';
+      if (match) visibleInSection++;
+    });
+
+    section.style.display = visibleInSection ? 'block' : 'none';
+    visibleArticles += visibleInSection;
+  });
+
+  count.textContent = visibleArticles;
+  visibleArticles ? counter.classList.remove('hidden') : counter.classList.add('hidden');
+  visibleArticles ? noResults.classList.add('hidden') : noResults.classList.remove('hidden');
+}
+
+/* ================================
+   BOUTON RETOUR HAUT
+================================ */
+function setupBackToTop() {
+  const btn = document.getElementById('back-to-top');
+
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('opacity-0', window.scrollY < 300);
+    btn.classList.toggle('translate-y-10', window.scrollY < 300);
+  });
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+/* ================================
+   RACCOURCIS CLAVIER
+================================ */
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'f') {
+    e.preventDefault();
+    document.getElementById('search').focus();
+  }
+  if (e.key === 'Escape') {
+    document.getElementById('search').value = '';
+    filterArticles('');
+  }
+});
+</script>
+
+  
 </body>
 </html>
