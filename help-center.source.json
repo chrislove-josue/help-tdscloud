@@ -1,77 +1,187 @@
 {
   "categories": [
     {
+      "id": 0,
+      "name": "Guide Démarrage",
+      "slug": "getting-started",
+      "description": "Bienvenue chez TDS CLOUD ! Vous venez de souscrire à un nom de domaine et un hébergement ? Ce guide est conçu pour vous accompagner pas à pas, afin que vous puissiez profiter pleinement de vos services.",
+      "articles": [
+        {
+          "id": 70,
+          "title": "Bienvenue TDS CLOUD - Guide complet",
+          "displayTitle": "Bienvenue chez TDS CLOUD - Guide complet d'utilisation",
+          "time": "5 minutes",
+          "difficulty": "Facile",
+          "cause": "Nouveau client TDS CLOUD avec nom de domaine et hébergement",
+          "steps": [
+            "Lire ce guide pour comprendre les services TDS CLOUD",
+            "Suivre les 3 étapes principales ci-dessous",
+            "Contacter le support si besoin d'assistance"
+          ],
+          "introduction": "Bienvenue chez TDS CLOUD ! Vous venez de souscrire à un nom de domaine et un hébergement ? Ce guide est conçu pour vous accompagner pas à pas, afin que vous puissiez profiter pleinement de vos services. Nous allons répondre ensemble aux questions les plus importantes :\n\n1. Comment accéder à votre panneau de contrôle d'hébergement web ?\n2. Comment créer et consulter vos adresses e-mails ?\n3. Comment ajouter votre adresse mail TDS dans Outlook ?"
+        },
+        {
+          "id": 71,
+          "title": "Accès panneau Plesk TDS",
+          "displayTitle": "Comment accéder à votre panneau de contrôle d'hébergement web ?",
+          "time": "2 minutes",
+          "difficulty": "Facile",
+          "cause": "Première connexion à l'hébergement TDS CLOUD",
+          "steps": [
+            "Ouvrez votre navigateur (Chrome, Firefox, Edge)",
+            "Dans la barre d'adresse, tapez : https://hosting1.tdshosting.bj:8443",
+            "Entrez vos identifiants (envoyés par TDS) : Nom d'utilisateur et Mot de passe",
+            "Cliquez sur Log in",
+            "Vous arrivez sur le tableau de bord Plesk"
+          ],
+          "introduction": "Lorsque vous prenez un hébergement chez TDS CLOUD, vous recevez vos identifiants de connexion à Plesk, le tableau de bord qui vous permet de gérer :\n• Votre site internet\n• Vos adresses e-mails\n• Vos certificats SSL\n• Vos bases de données"
+        },
+        {
+          "id": 72,
+          "title": "Création adresse email Plesk",
+          "displayTitle": "Comment créer et consulter vos adresses e-mails ?",
+          "time": "5 minutes",
+          "difficulty": "Facile",
+          "cause": "Besoin de créer une adresse email professionnelle personnalisée",
+          "steps": [
+            "Dans Plesk, cliquez sur Mail > Mail Accounts",
+            "Cliquez sur Create Email Address",
+            "Choisissez : Nom d'adresse (ex : contact) et Mot de passe sécurisé",
+            "Validez. Votre adresse est créée 😊",
+            "Pour consulter vos e-mails, cliquez sur votre compte > Webmail",
+            "Vous êtes redirigé vers Roundcube. Connectez-vous avec votre adresse email complète et mot de passe"
+          ],
+          "introduction": "Votre abonnement inclut la possibilité de créer vos propres adresses e-mail personnalisées (ex : contact@mondomaine.bj). Vous pourrez ensuite consulter vos messages directement depuis Roundcube (Webmail) ou les configurer dans un logiciel comme Outlook."
+        },
+        {
+          "id": 73,
+          "title": "Configuration Outlook TDS",
+          "displayTitle": "Comment ajouter votre adresse mail TDS dans Outlook (PC) ?",
+          "time": "10 minutes",
+          "difficulty": "Moyen",
+          "cause": "Préférer consulter les e-mails directement dans Outlook",
+          "steps": [
+            "Ouvrez Outlook > Fichier > Ajouter un compte",
+            "Entrez votre adresse e-mail complète et mot de passe (ex : exemple@mondomaine.bj)",
+            "Choisissez Configuration manuelle > IMAP",
+            "Saisissez les paramètres serveur entrant (IMAP) :\n   • Nom : mail.votredomaine.bj\n   • Port : 993\n   • Sécurité : SSL/TLS\n   • Identifiant : votre adresse e-mail complète\n   • Mot de passe : votre mot de passe",
+            "Saisissez les paramètres serveur sortant (SMTP) :\n   • Nom : mail.votredomaine.bj\n   • Port : 465\n   • Sécurité : SSL/TLS\n   • Identifiant : votre adresse e-mail complète\n   • Mot de passe : votre mot de passe",
+            "Outlook teste automatiquement la connexion",
+            "Cliquez sur Terminer. Votre boîte est prête"
+          ],
+          "introduction": "Beaucoup de clients préfèrent consulter leurs e-mails directement dans Outlook, pour plus de confort. Voyons comment configurer votre compte en quelques clics."
+        },
+        {
+          "id": 74,
+          "title": "Roundcube Webmail TDS",
+          "displayTitle": "Comment utiliser Roundcube Webmail TDS ?",
+          "time": "3 minutes",
+          "difficulty": "Facile",
+          "cause": "Vérifier ses emails sans logiciel via navigateur web",
+          "steps": [
+            "Accédez à Roundcube via Plesk (Mail > Mail Accounts > Webmail)",
+            "Connectez-vous avec votre adresse email complète et mot de passe",
+            "Naviguez dans l'interface : Boîte de réception, Brouillons, Envoyés, Favoris, Corbeille",
+            "Composez de nouveaux emails avec l'interface intuitive",
+            "Gérez vos contacts et paramètres"
+          ],
+          "introduction": "Roundcube est le webmail intégré à TDS CLOUD. Il vous permet de consulter vos emails directement depuis votre navigateur, sans installer de logiciel."
+        }
+      ]
+    },
+    {
       "id": 1,
       "name": "Compte & Facturation",
       "slug": "account",
+      "description": "Gestion de votre compte client TDS CLOUD, facturation, paiements et informations personnelles",
       "articles": [
         {
           "id": 1,
           "title": "Mot de passe oublié",
-          "displayTitle": "Impossible de me connecter à mon espace client",
+          "displayTitle": "Mot de passe oublié : comment le réinitialiser",
+          "time": "5 minutes",
+          "difficulty": "Facile",
           "cause": "Le client a perdu ses identifiants.",
           "steps": ["Réinitialiser le mot de passe via le portail", "Vérifier l'email de réinitialisation", "Se reconnecter"]
         },
         {
           "id": 2,
           "title": "Facture non reçue",
-          "displayTitle": "Mot de passe oublié : comment le réinitialiser",
+          "displayTitle": "Facture non reçue : comment la récupérer",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Problème d'envoi automatique.",
           "steps": ["Vérifier l'adresse email", "Consulter le portail client", "Contacter le support si nécessaire"]
         },
         {
           "id": 3,
           "title": "Problème de paiement",
-          "displayTitle": "Comment consulter mes factures TDS CLOUD",
+          "displayTitle": "Paiement échoué : que faire ?",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Le paiement a été refusé.",
           "steps": ["Vérifier les informations de la carte", "Vérifier le solde", "Réessayer le paiement"]
         },
         {
           "id": 4,
           "title": "Changement de plan",
-          "displayTitle": "Paiement échoué : que faire ?",
+          "displayTitle": "Comment changer mon plan d'abonnement",
+          "time": "10 minutes",
+          "difficulty": "Moyen",
           "cause": "L'utilisateur souhaite changer d'abonnement.",
           "steps": ["Aller dans l'espace client", "Sélectionner le plan souhaité", "Confirmer le changement"]
         },
         {
           "id": 5,
           "title": "Suspension du compte",
-          "displayTitle": "Moyens de paiement acceptés par TDS CLOUD",
+          "displayTitle": "Mon compte est suspendu : que faire ?",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Facture impayée ou violation des CGU.",
           "steps": ["Vérifier les notifications", "Régulariser la situation", "Contacter le support si nécessaire"]
         },
         {
           "id": 6,
           "title": "Erreur de facturation",
-          "displayTitle": "Comment mettre à jour mes informations de facturation",
+          "displayTitle": "Erreur sur ma facture : comment la corriger",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Erreur système ou saisie incorrecte.",
           "steps": ["Vérifier les informations saisies", "Télécharger la facture PDF", "Contacter le support si nécessaire"]
         },
         {
           "id": 7,
           "title": "Annulation d'abonnement",
-          "displayTitle": "Facture payée mais service suspendu",
+          "displayTitle": "Comment annuler mon abonnement",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Le client souhaite arrêter le service.",
           "steps": ["Aller dans l'espace client", "Cliquer sur 'Annuler le service'", "Confirmer l'annulation"]
         },
         {
           "id": 8,
           "title": "Modification des informations personnelles",
-          "displayTitle": "Comprendre une facture TDS CLOUD (détails et taxes)",
+          "displayTitle": "Mettre à jour mes informations personnelles",
+          "time": "5 minutes",
+          "difficulty": "Facile",
           "cause": "Le client a changé d'email ou de nom.",
           "steps": ["Aller dans profil client", "Modifier les informations", "Sauvegarder les modifications"]
         },
         {
           "id": 9,
           "title": "Historique des transactions",
-          "displayTitle": "Renouvellement automatique : fonctionnement",
+          "displayTitle": "Consulter mon historique de paiements",
+          "time": "5 minutes",
+          "difficulty": "Facile",
           "cause": "Le client veut consulter ses paiements.",
           "steps": ["Se connecter à l'espace client", "Aller à 'Mes transactions'", "Télécharger les reçus"]
         },
         {
           "id": 10,
           "title": "Problème de remboursement",
-          "displayTitle": "Comment résilier un service en toute sécurité",
+          "displayTitle": "Demander un remboursement",
+          "time": "30 minutes",
+          "difficulty": "Difficile",
           "cause": "Demande de remboursement non traitée.",
           "steps": ["Vérifier l'état du remboursement", "Contacter le support si retard", "Suivre via espace client"]
         }
@@ -81,25 +191,37 @@
       "id": 2,
       "name": "Hébergement & Site Web",
       "slug": "hosting",
+      "description": "Gestion de votre hébergement web, sites, bases de données et serveurs TDS CLOUD",
       "articles": [
         {
           "id": 11,
           "title": "Erreur 404 sur le site",
           "displayTitle": "Mon site ne s'affiche pas : premières vérifications",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Page non trouvée.",
           "steps": ["Vérifier le lien URL", "Vérifier la configuration du site", "Contacter le support"]
         },
         {
           "id": 12,
-          "title": "Site lent",
-          "displayTitle": "Comment accéder à mon espace d'hébergement (cPanel / Plesk)",
-          "cause": "Problème de serveur ou plugin.",
-          "steps": ["Vérifier les plugins actifs", "Optimiser les images", "Activer cache serveur"]
+          "title": "Accès à Plesk",
+          "displayTitle": "Comment accéder à mon espace d'hébergement (Plesk)",
+          "time": "2 minutes",
+          "difficulty": "Facile",
+          "cause": "Première connexion à l'interface d'administration",
+          "steps": [
+            "Ouvrir votre navigateur web",
+            "Accéder à https://hosting1.tdshosting.bj:8443",
+            "Saisir vos identifiants TDS",
+            "Cliquer sur 'Log in' pour accéder au tableau de bord"
+          ]
         },
         {
           "id": 13,
           "title": "Problème de sauvegarde",
           "displayTitle": "Erreur 500 : causes et solutions",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Backup automatique échoue.",
           "steps": ["Vérifier l'espace disque", "Vérifier la configuration de backup", "Contacter le support"]
         },
@@ -107,6 +229,8 @@
           "id": 14,
           "title": "Migration de site",
           "displayTitle": "Comment créer une base de données MySQL",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Le client veut transférer son site.",
           "steps": ["Préparer les fichiers", "Configurer le nouveau serveur", "Tester le site sur nouveau serveur"]
         },
@@ -114,6 +238,8 @@
           "id": 15,
           "title": "Erreur SSL",
           "displayTitle": "Importer un site via FTP (FileZilla)",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Certificat invalide.",
           "steps": ["Vérifier certificat SSL", "Renouveler si nécessaire", "Vérifier configuration HTTPS"]
         },
@@ -121,6 +247,8 @@
           "id": 16,
           "title": "Erreur base de données",
           "displayTitle": "Problème de permissions de fichiers",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Connexion à la DB impossible.",
           "steps": ["Vérifier identifiants DB", "Tester connexion via PhpMyAdmin", "Contacter support"]
         },
@@ -128,6 +256,8 @@
           "id": 17,
           "title": "Problème FTP",
           "displayTitle": "Comment changer la version PHP de mon site",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Accès FTP refusé.",
           "steps": ["Vérifier identifiants FTP", "Vérifier IP autorisée", "Contacter support"]
         },
@@ -135,6 +265,8 @@
           "id": 18,
           "title": "Pages blanches",
           "displayTitle": "Site lent : optimisations de base recommandées",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Erreur PHP ou plugin.",
           "steps": ["Activer debug PHP", "Désactiver plugins", "Vérifier logs erreurs"]
         },
@@ -142,6 +274,8 @@
           "id": 19,
           "title": "Problème de DNS",
           "displayTitle": "Restaurer une sauvegarde de site web",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Le domaine ne pointe pas correctement.",
           "steps": ["Vérifier zone DNS", "Vérifier propagation", "Contacter support"]
         },
@@ -149,6 +283,8 @@
           "id": 20,
           "title": "Erreur de redirection",
           "displayTitle": "Activer HTTPS sur mon site hébergé",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Mauvaise configuration serveur.",
           "steps": ["Vérifier .htaccess", "Tester redirection", "Corriger configuration"]
         }
@@ -158,11 +294,14 @@
       "id": 3,
       "name": "Domaine & DNS",
       "slug": "dns",
+      "description": "Gestion des noms de domaine, configuration DNS et services associés TDS CLOUD",
       "articles": [
         {
           "id": 21,
           "title": "Domaine non actif",
           "displayTitle": "Mon nom de domaine ne fonctionne pas",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Domaine non enregistré ou expiré.",
           "steps": ["Vérifier état domaine", "Renouveler si expiré", "Vérifier DNS"]
         },
@@ -170,6 +309,8 @@
           "id": 22,
           "title": "Propagation DNS lente",
           "displayTitle": "Comprendre les enregistrements DNS (A, CNAME, MX, TXT)",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Mise à jour DNS récente.",
           "steps": ["Vérifier propagation", "Attendre 24-48h", "Contacter support si retard"]
         },
@@ -177,6 +318,8 @@
           "id": 23,
           "title": "Changement de registrar",
           "displayTitle": "Comment modifier les DNS de mon domaine",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Le client change de registrar.",
           "steps": ["Transférer domaine", "Vérifier DNS", "Tester site"]
         },
@@ -184,6 +327,8 @@
           "id": 24,
           "title": "Erreur MX",
           "displayTitle": "Délai de propagation DNS : explications",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Problème avec serveur mail.",
           "steps": ["Vérifier enregistrements MX", "Tester envoi/reception", "Contacter support"]
         },
@@ -191,6 +336,8 @@
           "id": 25,
           "title": "Sous-domaine non actif",
           "displayTitle": "Domaine expiré : que faire ?",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Mauvaise configuration DNS.",
           "steps": ["Vérifier sous-domaine", "Modifier zone DNS", "Tester sous-domaine"]
         },
@@ -198,6 +345,8 @@
           "id": 26,
           "title": "Redirection de domaine",
           "displayTitle": "Transférer un domaine vers TDS CLOUD",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Besoin de rediriger vers un autre domaine.",
           "steps": ["Configurer redirection DNS", "Tester redirection", "Vérifier cache navigateur"]
         },
@@ -205,6 +354,8 @@
           "id": 27,
           "title": "Problème CNAME",
           "displayTitle": "Ajouter un sous-domaine",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "CNAME mal configuré.",
           "steps": ["Vérifier entrée CNAME", "Corriger enregistrement", "Tester résolution"]
         },
@@ -212,6 +363,8 @@
           "id": 28,
           "title": "SPF/DKIM non configuré",
           "displayTitle": "Configurer les DNS pour un hébergement externe",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Problème de délivrabilité mail.",
           "steps": ["Ajouter SPF/DKIM", "Vérifier propagation", "Tester envoi mail"]
         },
@@ -219,6 +372,8 @@
           "id": 29,
           "title": "SSL domaine",
           "displayTitle": "Vérifier la configuration DNS de mon domaine",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Certificat non actif pour le domaine.",
           "steps": ["Installer certificat", "Vérifier HTTPS", "Tester site sécurisé"]
         },
@@ -226,6 +381,8 @@
           "id": 30,
           "title": "Erreur de Whois",
           "displayTitle": "Domaine actif mais site inaccessible",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Informations WHOIS incorrectes.",
           "steps": ["Vérifier données WHOIS", "Corriger si nécessaire", "Contacter support"]
         }
@@ -235,11 +392,14 @@
       "id": 4,
       "name": "E-mails professionnels",
       "slug": "email",
+      "description": "Configuration et gestion des emails professionnels, webmail et clients email TDS CLOUD",
       "articles": [
         {
           "id": 31,
           "title": "Mail bloqué",
           "displayTitle": "Mail bloqué : débloquer un e-mail sortant",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Restriction SMTP ou IP bloquée.",
           "steps": ["Vérifier quota envoi", "Contrôler identifiants SMTP", "Tester via Webmail"]
         },
@@ -247,6 +407,8 @@
           "id": 32,
           "title": "Mail non reçu",
           "displayTitle": "Mail non reçu : vérifications essentielles",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Problème DNS ou SPAM.",
           "steps": ["Vérifier MX/SPF/DKIM", "Tester sur Webmail", "Contacter support"]
         },
@@ -254,6 +416,8 @@
           "id": 33,
           "title": "Quota e-mail plein",
           "displayTitle": "Quota e-mail plein : libérer de l'espace",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Boîte mail saturée.",
           "steps": ["Supprimer mails inutiles", "Augmenter quota", "Tester envoi"]
         },
@@ -261,6 +425,8 @@
           "id": 34,
           "title": "Erreur envoi mail",
           "displayTitle": "Paramètres SMTP / IMAP / POP3",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "SMTP mal configuré.",
           "steps": ["Vérifier serveur SMTP", "Tester identifiants", "Contacter support"]
         },
@@ -268,6 +434,8 @@
           "id": 35,
           "title": "Problème réception mail",
           "displayTitle": "Ajouter un compte e-mail professionnel",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Serveur mail indisponible.",
           "steps": ["Vérifier service mail", "Tester envoi/recep", "Contacter support"]
         },
@@ -275,6 +443,8 @@
           "id": 36,
           "title": "Configuration Outlook",
           "displayTitle": "Mot de passe e-mail oublié",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Paramètres incorrects.",
           "steps": ["Vérifier serveur/port", "Vérifier identifiants", "Tester envoi/recep"]
         },
@@ -282,6 +452,8 @@
           "id": 37,
           "title": "Mail redirigé",
           "displayTitle": "Configurer un e-mail sur Outlook",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Filtre ou règle mal configurée.",
           "steps": ["Vérifier règles mail", "Supprimer filtre", "Tester"]
         },
@@ -289,6 +461,8 @@
           "id": 38,
           "title": "Problème IMAP/POP",
           "displayTitle": "Configurer un e-mail sur Android / iPhone",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Paramètres incorrects.",
           "steps": ["Vérifier serveur IMAP/POP", "Tester connexion", "Contacter support"]
         },
@@ -296,6 +470,8 @@
           "id": 39,
           "title": "Erreur spam",
           "displayTitle": "Mes e-mails arrivent en spam : pourquoi ?",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Mail classé SPAM.",
           "steps": ["Vérifier SPF/DKIM/DMARC", "Vérifier contenu mail", "Contacter support"]
         },
@@ -303,6 +479,8 @@
           "id": 40,
           "title": "Suppression accidentelle",
           "displayTitle": "Sécuriser mes e-mails contre le piratage",
+          "time": "10 minutes",
+          "difficulty": "Facile",
           "cause": "Mail supprimé par erreur.",
           "steps": ["Vérifier corbeille", "Restaurer mail", "Contacter support"]
         }
@@ -312,11 +490,14 @@
       "id": 5,
       "name": "VPS & Cloud",
       "slug": "vps",
+      "description": "Gestion des serveurs VPS, Cloud et infrastructures avancées TDS CLOUD",
       "articles": [
         {
           "id": 41,
           "title": "VPS inaccessible",
           "displayTitle": "Accéder à mon VPS (SSH)",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Problème de connexion SSH.",
           "steps": ["Vérifier IP", "Tester connexion SSH", "Redémarrer VPS"]
         },
@@ -324,6 +505,8 @@
           "id": 42,
           "title": "Erreur installation",
           "displayTitle": "Identifiants VPS perdus : procédure de récupération",
+          "time": "30 minutes",
+          "difficulty": "Difficile",
           "cause": "Paquet ou dépendance manquant.",
           "steps": ["Vérifier logs", "Installer dépendances", "Tester service"]
         },
@@ -331,6 +514,8 @@
           "id": 43,
           "title": "Problème CPU/RAM",
           "displayTitle": "VPS inaccessible : premières vérifications",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Ressources saturées.",
           "steps": ["Vérifier usage serveur", "Redémarrer services", "Contacter support"]
         },
@@ -338,6 +523,8 @@
           "id": 44,
           "title": "Problème disque plein",
           "displayTitle": "Redémarrer un VPS en toute sécurité",
+          "time": "15 minutes",
+          "difficulty": "Moyen",
           "cause": "Espace disque saturé.",
           "steps": ["Vérifier partition", "Supprimer fichiers inutiles", "Redémarrer VPS"]
         },
@@ -345,6 +532,8 @@
           "id": 45,
           "title": "Erreur réseau",
           "displayTitle": "Utilisation CPU / RAM élevée : que faire ?",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "VPS isolé ou IP bloquée.",
           "steps": ["Tester ping", "Vérifier firewall", "Redémarrer VPS"]
         },
@@ -352,6 +541,8 @@
           "id": 46,
           "title": "Backup échoué",
           "displayTitle": "Sauvegarde VPS : fonctionnement",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Erreur de script ou espace disque.",
           "steps": ["Vérifier logs backup", "Libérer espace", "Relancer backup"]
         },
@@ -359,6 +550,8 @@
           "id": 47,
           "title": "Snapshot impossible",
           "displayTitle": "Installer un service sur mon VPS",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Erreur serveur ou permissions.",
           "steps": ["Vérifier espace VPS", "Vérifier permissions", "Reprendre snapshot"]
         },
@@ -366,6 +559,8 @@
           "id": 48,
           "title": "Migration VPS",
           "displayTitle": "Mettre à jour mon système Linux",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Transfert d'un VPS vers un autre.",
           "steps": ["Préparer VPS source", "Configurer VPS destination", "Tester migration"]
         },
@@ -373,6 +568,8 @@
           "id": 49,
           "title": "Erreur certificat SSL VPS",
           "displayTitle": "Sécuriser un VPS fraîchement installé",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "SSL non actif.",
           "steps": ["Installer certificat", "Vérifier HTTPS", "Tester VPS"]
         },
@@ -380,6 +577,8 @@
           "id": 50,
           "title": "Problème IP publique",
           "displayTitle": "Quand upgrader mon VPS ?",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "IP bloquée ou mal configurée.",
           "steps": ["Vérifier configuration IP", "Redémarrer VPS", "Contacter support"]
         }
@@ -389,11 +588,14 @@
       "id": 6,
       "name": "Sécurité & SSL",
       "slug": "security",
+      "description": "Sécurité web, certificats SSL, protection et bonnes pratiques TDS CLOUD",
       "articles": [
         {
           "id": 51,
           "title": "SSL non valide",
           "displayTitle": "Activer un certificat SSL sur mon domaine",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Certificat expiré ou absent.",
           "steps": ["Vérifier certificat", "Renouveler", "Tester HTTPS"]
         },
@@ -401,6 +603,8 @@
           "id": 52,
           "title": "Problème HTTPS",
           "displayTitle": "Site non sécurisé : résoudre l'erreur HTTPS",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Redirection incorrecte.",
           "steps": ["Vérifier configuration serveur", "Tester site HTTPS", "Contacter support"]
         },
@@ -408,6 +612,8 @@
           "id": 53,
           "title": "Erreur firewall",
           "displayTitle": "Comprendre les certificats SSL",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Règles bloquantes.",
           "steps": ["Vérifier firewall", "Modifier règles", "Tester accès"]
         },
@@ -415,6 +621,8 @@
           "id": 54,
           "title": "Problème antivirus",
           "displayTitle": "Forcer HTTPS sur mon site",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "Logiciel bloque le site.",
           "steps": ["Vérifier antivirus", "Ajouter exception", "Tester site"]
         },
@@ -422,6 +630,8 @@
           "id": 55,
           "title": "Injection SQL",
           "displayTitle": "Protéger mon site contre les attaques courantes",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Tentative d'attaque bloquée.",
           "steps": ["Vérifier logs", "Sécuriser DB", "Contacter support"]
         },
@@ -429,6 +639,8 @@
           "id": 56,
           "title": "Problème DDoS",
           "displayTitle": "Sécuriser l'accès à mon espace client",
+          "time": "1 heure",
+          "difficulty": "Difficile",
           "cause": "Attaque détectée.",
           "steps": ["Activer mitigation", "Vérifier logs", "Contacter support"]
         },
@@ -436,6 +648,8 @@
           "id": 57,
           "title": "Certificat intermédiaire manquant",
           "displayTitle": "Mon site est piraté : que faire immédiatement",
+          "time": "30 minutes",
+          "difficulty": "Difficile",
           "cause": "Chaîne SSL incomplète.",
           "steps": ["Installer certificat complet", "Tester HTTPS", "Contacter support"]
         },
@@ -443,6 +657,8 @@
           "id": 58,
           "title": "Erreur TLS",
           "displayTitle": "Bonnes pratiques de sécurité web",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "Configuration TLS incorrecte.",
           "steps": ["Vérifier configuration", "Redémarrer services", "Tester site"]
         },
@@ -450,6 +666,8 @@
           "id": 59,
           "title": "Problème sécurité email",
           "displayTitle": "Problème de certificat SSL expiré",
+          "time": "30 minutes",
+          "difficulty": "Moyen",
           "cause": "SPF/DKIM/DMARC manquant.",
           "steps": ["Configurer SPF/DKIM/DMARC", "Tester email", "Contacter support"]
         },
@@ -457,6 +675,8 @@
           "id": 60,
           "title": "Problème authentification forte",
           "displayTitle": "Sécurité e-mail : SPF, DKIM, DMARC expliqués",
+          "time": "15 minutes",
+          "difficulty": "Facile",
           "cause": "2FA non configurée.",
           "steps": ["Activer 2FA", "Tester connexion", "Informer utilisateur"]
         }

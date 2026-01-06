@@ -28,6 +28,7 @@
   </head>
   <body class="min-h-screen">
     
+    
     <!-- En-tête principal -->
     <header class="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4 sm:p-6">
       <div class="max-w-6xl mx-auto">
@@ -111,38 +112,50 @@
                   <h2 class="text-xl font-bold text-gray-800">Informations</h2>
                 </div>
                 
+                <!-- Introduction de l'article (visible pour Guide Démarrage) -->
+                <div id="article-introduction-container" class="mb-6 hidden">
+                  <div class="p-4 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-gray-700 mb-3 flex items-center">
+                      <svg class="w-5 h-5 text-blue-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                      </svg>
+                      Introduction
+                    </p>
+                    <div id="article-introduction" class="text-gray-700 leading-relaxed whitespace-pre-line"></div>
+                  </div>
+                </div>
+                
                 <div id="article-cause" class="p-4 bg-blue-50 rounded-lg border border-blue-100">
                   <p class="font-semibold text-gray-700 mb-2">Cause probable :</p>
                   <p id="cause-text" class="text-gray-600 leading-relaxed">
                     Chargement...
                   </p>
                 </div>
+                
                 <!-- ★ Temps & Difficulté ARTICLE -->
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
-  <div class="flex items-center bg-gray-50 border border-gray-200 rounded-lg p-4">
-    <svg class="w-5 h-5 text-blue-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-    </svg>
-    <div>
-      <p class="text-xs text-gray-500 font-medium">Temps estimé</p>
-      <p id="article-time" class="text-sm font-semibold text-gray-800">—</p>
-    </div>
-  </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+                  <div class="flex items-center bg-gray-50 border border-gray-200 rounded-lg p-4">
+                    <svg class="w-5 h-5 text-blue-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <div>
+                      <p class="text-xs text-gray-500 font-medium">Temps estimé</p>
+                      <p id="article-time" class="text-sm font-semibold text-gray-800">—</p>
+                    </div>
+                  </div>
 
-  <div class="flex items-center bg-gray-50 border border-gray-200 rounded-lg p-4">
-    <svg class="w-5 h-5 text-blue-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1" />
-    </svg>
-    <div>
-      <p class="text-xs text-gray-500 font-medium">Difficulté</p>
-      <p id="article-difficulty" class="text-sm font-semibold text-gray-800">—</p>
-    </div>
-  </div>
-</div>
-
-
+                  <div class="flex items-center bg-gray-50 border border-gray-200 rounded-lg p-4">
+                    <svg class="w-5 h-5 text-blue-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1" />
+                    </svg>
+                    <div>
+                      <p class="text-xs text-gray-500 font-medium">Difficulté</p>
+                      <p id="article-difficulty" class="text-sm font-semibold text-gray-800">—</p>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <!-- Section procédures -->
