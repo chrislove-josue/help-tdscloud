@@ -2,43 +2,28 @@
 $url = "https://docs.plesk.com/fr-FR/obsidian/customer-guide/d%C3%A9marrer-rapidement-avec-plesk.69259/";
 $html = file_get_contents($url);
 
-// Charger le HTML
 libxml_use_internal_errors(true);
 $dom = new DOMDocument();
-$dom->loadHTML($html);
+$dom->loadHTML($html, LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
 $xpath = new DOMXPath($dom);
 
-// Supprimer le header
-$headers = $xpath->query('//header');
-foreach ($headers as $header) {
-    $header->parentNode->removeChild($header);
-}
-
-// Supprimer le footer
-$footers = $xpath->query('//footer');
-foreach ($footers as $footer) {
-    $footer->parentNode->removeChild($footer);
-}
-
-// Extraire le <body> du contenu nettoyé
-$body = $dom->getElementsByTagName('body')->item(0);
+// Récupérer uniquement le contenu principal
+$mainContent = $xpath->query('//div[contains(@class,"doc-content")]'); // adapter la classe exacte
 $cleanContent = '';
-foreach ($body->childNodes as $child) {
-    $cleanContent .= $dom->saveHTML($child);
+if($mainContent->length > 0){
+    $cleanContent = $dom->saveHTML($mainContent->item(0));
 }
-
-// Affichage final avec Tailwind CSS
 ?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Documentation Plesk Nettoyée</title>
-    <!-- CDN Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+<meta charset="UTF-8">
+<title>Documentation Plesk Nettoyée</title>
+<script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans p-6">
-    <div class="max-w-4xl mx-auto bg-white shadow-md rounded-lg p-6">
+    <div class="max-w-4xl mx-auto bg-white shadow-md rounded-lg p-6 space-y-4">
         <?php echo $cleanContent; ?>
     </div>
 </body>
