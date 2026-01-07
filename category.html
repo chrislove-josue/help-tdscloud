@@ -29,39 +29,38 @@
 <body class="text-black bg-gray-50 min-h-screen">
 
   <!-- Header avec navigation responsive -->
-  <header class="bg-[#F5F7FA] text-gray-700 px-4 py-6 md:py-8">
+  <header class="w-full px-4 py-4 md:py-6">
     <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mb-8">
+      <div class="flex flex-col bg-[#267bf1] text-white p-3 sm:flex-row justify-between items-center gap-4">
         <!-- Logo adaptatif -->
         <div class="w-full sm:w-auto flex justify-center sm:justify-start">
           <img src="./images/logo.png" class="w-32 sm:w-36 lg:w-40" alt="Logo TDS CLOUD">
         </div>
         
-        <!-- Navigation avec menu adaptatif -->
+        <!-- Navigation avec menu burger sur mobile -->
         <nav class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <div class="flex items-center gap-4 sm:gap-6">
-            <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200 text-sm sm:text-base flex items-center">
-              Accueil
-            </a>
+            <a href="index.html" class="hover:text-blue-600 font-medium transition-colors duration-200 text-sm sm:text-base">Accueil</a>
             <a href="category.html" class="text-blue-600 font-semibold border-b-2 border-blue-600 text-sm sm:text-base">FAQ</a>
           </div>
           
-          <!-- Sélecteur de langue -->
+          <!-- Sélecteur de langue avec espacement adaptatif -->
           <div id="google_translate_element" class="mt-2 sm:mt-0"></div>
         </nav>
       </div>
-      
+
       <!-- Titre principal avec espacement adaptatif -->
-      <div class="text-center px-2">
-        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800 mb-3 md:mb-4 leading-tight">
-          FAQ Complète TDS CLOUD
+      <div class="mt-6 md:mt-8 lg:mt-10 text-center px-2">
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">
+          Centre d'aide TDS CLOUD
         </h1>
-        <p class="text-sm sm:text-base md:text-lg text-gray-600 max-w-3xl mx-auto">
-          Tous les articles organisés par catégorie
+        <p class="text-sm sm:text-base md:text-lg text-gray-600 mt-2 md:mt-3 max-w-2xl mx-auto">
+          Trouvez une solution avant de contacter le support
         </p>
       </div>
     </div>
   </header>
+
 
   <!-- Contenu principal -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
@@ -131,9 +130,9 @@
           </svg>
           Retour à l'accueil
         </a>
-        <button onclick="clearSearch()" class="bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors duration-200 font-medium">
+        <a href="category.html" class="bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors duration-200 font-medium">
           Effacer la recherche
-        </button>
+        </a>
       </div>
     </div>
 
@@ -276,6 +275,36 @@ function setupSearch() {
   });
 }
 
+/* ================================
+   RECHERCHE AVEC SYNONYMES
+================================ */
+const synonymDict = {
+  // --- Gestion du compte et Paiement ---
+  "paiement": ["facture", "facturation", "payer", "argent", "abonnement", "achat", "renouvellement", "règlement", "cb", "carte", "virement", "reçu", "moyen", "transaction", "mode de paiement", "tarif", "prix", "coût", "montant", "remboursement", "annulation", "résiliation", "souscription", "abonner", "subscription" ,"billing"],
+  "facture": ["paiement", "reçu", "historique", "comptabilité", "tva", "imposition", "document", "archive", "pdf", "édition", "émission", "détail", "montant"],
+  
+  // --- Interfaces technique ---
+  "cpanel": ["panel", "gestion", "interface", "administration", "hébergement", "outils", "whm", "dashboard", "tableau de bord", "console"],
+  "tableau de bord": ["dashboard", "console", "espace client", "accueil", "interface", "gestion", "panel", "administration", "outils", "hébergement", "whm", "cpanel", "espace"],
+  
+  // --- Services Cloud & Serveurs ---
+  "vps": ["serveur", "machine", "virtuel", "dédié", "hosting", "instance", "cloud", "vm", "root", "ssh", "kvm", "projet", "performance", "ressources", "scalabilité", "scalable", "serveurs", "serveur dédié", "serveur virtuel", "cloud vps", "vps cloud", "virtual private server"],
+  "hébergement": ["site", "web", "ftp", "fichiers", "hébergeur", "hosting", "espace", "stockage", "données", "pages", "internet", "site web", "héberger", "hébergement web", "hébergement cloud", "hosting web", "hosting cloud" ,"web hosting"],
+  
+  // --- Domaines et Sécurité ---
+  "domaine": ["ndd", "nom de domaine", "dns", "extension", "url", "adresse", "transfert", "enregistrement", "sous-domaine", "sous domaine", "domain name", "domain transfer", "domain registration"],
+  "sécurité": ["https", "ssl", "certificat", "protection", "password", "mot de passe", "hacking", "sécuriser", "firewall"],
+  "ssl": ["https", "certificat", "cadenas", "sécurité"],
+  
+  // --- Messagerie ---
+  "mail": ["email", "courriel", "messagerie", "outlook", "boite", "webmail", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail", "webmail"],
+  "webmail": ["mail", "email", "courriel", "messagerie", "outlook", "boite", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail"],
+
+  // --- Support et Problèmes ---
+  "problème": ["erreur", "panne", "dysfonctionnement", "bug", "souci", "aide", "bloqué", "marche pas", "assistance"],
+  "connexion": ["connecter", "log", "accès", "login", "identifiant", "entrer", "perdu", "identifiants"]
+};
+
 function filterArticles(query) {
   query = query.toLowerCase().trim();
   const sections = document.querySelectorAll('.category-section');
@@ -285,18 +314,20 @@ function filterArticles(query) {
 
   let visibleArticles = 0;
 
+  // Si la recherche est vide, on affiche tout
   if (!query) {
     sections.forEach(section => {
       section.style.display = 'block';
-      section.querySelectorAll('.article-link').forEach(a => {
-        a.style.display = 'block';
-      });
+      section.querySelectorAll('.article-link').forEach(a => a.style.display = 'block');
     });
     counter.classList.add('hidden');
     noResults.classList.add('hidden');
     return;
   }
 
+  // Préparation des mots de recherche et de leurs synonymes
+  const searchWords = query.split(/\s+/); // Sépare par espaces
+  
   sections.forEach(section => {
     let visibleInSection = 0;
     const categoryName = section.dataset.categoryName.toLowerCase();
@@ -305,24 +336,48 @@ function filterArticles(query) {
       const title = article.querySelector('h3').textContent.toLowerCase();
       const text = article.querySelector('p').textContent.toLowerCase();
       const id = article.id.toLowerCase();
+      
+      const contentToSearch = `${title} ${text} ${id} ${categoryName}`;
 
-      const match =
-        title.includes(query) ||
-        text.includes(query) ||
-        id.includes(query) ||
-        categoryName.includes(query);
+      // Un article match si TOUS les mots tapés (ou leurs synonymes) sont présents
+      const isMatch = searchWords.every(word => {
+        if (word.length < 2) return true;
 
-      article.style.display = match ? 'block' : 'none';
-      if (match) visibleInSection++;
+        // 1. Test direct
+        if (contentToSearch.includes(word)) return true;
+
+        // 2. Test des synonymes
+        for (let key in synonymDict) {
+          const group = [key, ...synonymDict[key]];
+          // Si le mot tapé appartient à ce groupe de synonymes
+          if (group.includes(word)) {
+            // On vérifie si n'importe quel autre mot du groupe est dans le contenu
+            if (group.some(synonyme => contentToSearch.includes(synonyme))) {
+              return true;
+            }
+          }
+        }
+        return false;
+      });
+
+      article.style.display = isMatch ? 'block' : 'none';
+      if (isMatch) visibleInSection++;
     });
 
+    // Afficher la section de catégorie seulement si elle contient des articles visibles
     section.style.display = visibleInSection ? 'block' : 'none';
     visibleArticles += visibleInSection;
   });
 
+  // Mise à jour des compteurs et messages "aucun résultat"
   count.textContent = visibleArticles;
-  visibleArticles ? counter.classList.remove('hidden') : counter.classList.add('hidden');
-  visibleArticles ? noResults.classList.add('hidden') : noResults.classList.remove('hidden');
+  if (visibleArticles > 0) {
+    counter.classList.remove('hidden');
+    noResults.classList.add('hidden');
+  } else {
+    counter.classList.add('hidden');
+    noResults.classList.remove('hidden');
+  }
 }
 
 /* ================================
