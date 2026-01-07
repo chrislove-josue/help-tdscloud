@@ -137,108 +137,14 @@
   </main>
 
 <script>
-// Variables globales (inchangées)
+// Variables globales
 let allData = null;
 let currentCategory = null;
 
-// Charger les données depuis data.json
-fetch('data.json')
-  .then(response => {
-    if (!response.ok) {
-      throw new Error(`Erreur HTTP: ${response.status}`);
-    }
-    return response.json();
-  })
-  .then(data => {
-    allData = data;
-    initCategoriesView();
-    initSearch();
-  })
-  .catch(error => {
-    console.error('Erreur de chargement des données:', error);
-    const container = document.getElementById('categories-container') || document.querySelector('section');
-    if (container) {
-      container.innerHTML = `
-        <div class="col-span-full text-center p-8 md:p-12 rounded-xl bg-red-50 border border-red-200">
-          <svg class="w-12 h-12 text-red-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-          </svg>
-          <p class="text-red-600 font-medium text-lg mb-2">Erreur de chargement des données</p>
-          <p class="text-red-500 mb-4">Veuillez recharger la page ou contacter le support.</p>
-          <button onclick="window.location.reload()" 
-                  class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors duration-200 font-medium">
-            Recharger la page
-          </button>
-        </div>
-      `;
-    }
-  });
-
-// Initialiser la vue des catégories avec design amélioré
-function initCategoriesView() {
-  const container = document.getElementById('categories-view').querySelector('section') || 
-                    document.getElementById('categories-container') ||
-                    document.querySelector('section');
-  
-  if (!container) return;
-  
-  container.innerHTML = '';
-  
-  allData.categories.forEach(category => {
-    const categoryCard = document.createElement('div');
-    categoryCard.className = 'category-card bg-white p-5 sm:p-6 md:p-8 border-2 border-gray-100 rounded-xl hover:shadow-xl cursor-pointer flex flex-col h-full';
-    categoryCard.setAttribute('role', 'button');
-    categoryCard.setAttribute('tabindex', '0');
-    categoryCard.setAttribute('aria-label', `Voir les articles de la catégorie ${category.name}`);
-    
-    categoryCard.innerHTML = `
-      <div class="text-center flex-grow flex flex-col">
-        <div class="mb-4 sm:mb-6">
-          <div class="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 mx-auto mb-4 flex items-center justify-center bg-blue-50 rounded-full">
-            <span class="text-xl sm:text-2xl md:text-3xl font-bold text-blue-600">${category.articles.length}</span>
-          </div>
-          <h3 class="text-lg sm:text-xl md:text-2xl font-bold text-gray-800 mb-2 sm:mb-3 line-clamp-2">${category.name}</h3>
-        </div>
-        
-        <div class="mt-auto">
-          <p class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6">${category.articles.length} article${category.articles.length > 1 ? 's' : ''} disponible${category.articles.length > 1 ? 's' : ''}</p>
-          <button class="w-full bg-[#267bf1] text-white px-4 py-3 sm:py-4 rounded-lg hover:bg-[#0A4D7A] transition-colors duration-200 font-medium text-sm sm:text-base"
-                  onclick="event.stopPropagation(); showCategoryArticles('${category.slug}')"
-                  aria-label="Explorer les articles de ${category.name}">
-            Voir les articles
-          </button>
-        </div>
-      </div>
-    `;
-    
-    // Ajouter le clic sur toute la carte
-    categoryCard.onclick = () => showCategoryArticles(category.slug);
-    
-    // Ajouter la prise en charge du clavier
-    categoryCard.onkeydown = (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        showCategoryArticles(category.slug);
-      }
-    };
-    
-    container.appendChild(categoryCard);
-  });
-}
-
-// Initialiser la recherche avec améliorations UX
-function initSearch() {
-  const input = document.getElementById("search");
-  const suggestions = document.getElementById("suggestions");
-
-  if (!input || !suggestions) return;
-
-/* ================================
-   RECHERCHE AVEC SYNONYMES
-================================ */  
+// 1. LE DICTIONNAIRE MAÎTRE (Synonymes liés à toutes les catégories)
 const synonymDict = {
   // --- Gestion du compte et Paiement ---
-  "paiement": ["facture", "facturation", "payer", "argent", "abonnement", "achat", "renouvellement", "règlement", "cb", "carte", "virement", "reçu", "moyen", "transaction", "mode de paiement", "tarif", "prix", "coût", "montant", "remboursement", "annulation", "résiliation", "souscription", "abonner", "subscription" ,"billing", "payment", "invoice", "renewal", "refund", "cancellation", "subscription", "pricing", "cost", "amount", "MoMo", "Mobile Money"],
+  "paiement": ["facture", "facturation", "payer", "argent", "abonnement", "achat", "renouvellement", "règlement", "cb", "carte", "virement", "reçu", "moyen", "transaction", "mode de paiement", "tarif", "prix", "coût", "montant", "remboursement", "annulation", "résiliation", "souscription", "abonner", "subscription" ,"billing", "payment", "invoice", "renewal", "refund", "cancellation", "subscription", "pricing", "cost", "amount", "momo", "mobile money"],
   "facture": ["paiement", "reçu", "historique", "comptabilité", "tva", "imposition", "document", "archive", "pdf", "édition", "émission", "détail", "montant"],
   
   // --- Interfaces technique ---
@@ -255,8 +161,8 @@ const synonymDict = {
   "ssl": ["https", "certificat", "cadenas", "sécurité", "tls", "chiffrement", "secure", "https secure", "ssl certificate", "ssl certificat", "secure socket layer"],
   
   // --- Messagerie ---
-  "mail": ["email", "courriel", "messagerie", "outlook", "boite", "webmail", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail", "webmail"],
-  "webmail": ["mail", "email", "courriel", "messagerie", "outlook", "boite", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail"],
+  "mail": ["email", "courriel", "messagerie", "outlook", "boite", "webmail", "smtp", "imap", "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail", "webmail"],
+  "webmail": ["mail", "email", "courriel", "messagerie", "outlook", "boite", "smtp", "imap", "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail"],
 
   // --- Support et Problèmes ---
   "problème": ["erreur", "panne", "dysfonctionnement", "bug", "souci", "aide", "bloqué", "marche pas", "assistance"],
@@ -269,14 +175,50 @@ const synonymDict = {
   "changer": ["modifier", "remplacer", "editer", "basculer", "actualiser", "rectifier", "mise à jour", "personnaliser", "paramétrer", "update", "edit", "change", "modify" ],
 };
 
+// Charger les données depuis data.json
+fetch('data.json')
+  .then(response => response.json())
+  .then(data => {
+    allData = data;
+    initCategoriesView();
+    initSearch();
+  });
+
+function initCategoriesView() {
+  const container = document.getElementById('categories-view').querySelector('section');
+  if (!container) return;
+  container.innerHTML = '';
+  
+  allData.categories.forEach(category => {
+    const categoryCard = document.createElement('div');
+    categoryCard.className = 'category-card bg-white p-5 border-2 border-gray-100 rounded-xl hover:shadow-xl cursor-pointer flex flex-col h-full';
+    categoryCard.innerHTML = `
+      <div class="text-center flex-grow flex flex-col">
+        <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center bg-blue-50 rounded-full">
+          <span class="text-xl font-bold text-blue-600">${category.articles.length}</span>
+        </div>
+        <h3 class="text-lg font-bold text-gray-800 mb-2">${category.name}</h3>
+        <div class="mt-auto">
+          <p class="text-sm text-gray-600 mb-4">${category.articles.length} article(s)</p>
+          <button class="w-full bg-[#267bf1] text-white py-3 rounded-lg hover:bg-[#0A4D7A] transition-colors font-medium">Voir les articles</button>
+        </div>
+      </div>
+    `;
+    categoryCard.onclick = () => showCategoryArticles(category.slug);
+    container.appendChild(categoryCard);
+  });
+}
+
+function initSearch() {
+  const input = document.getElementById("search");
+  const suggestions = document.getElementById("suggestions");
+  if (!input || !suggestions) return;
 
   const allArticles = [];
   allData.categories.forEach(category => {
     category.articles.forEach(article => {
       allArticles.push({
-        displayTitle: article.displayTitle,
-        id: article.id,
-        cause: article.cause || "", // Ajout de la cause pour plus de pertinence
+        ...article,
         categorySlug: category.slug,
         categoryName: category.name
       });
@@ -286,207 +228,88 @@ const synonymDict = {
   input.addEventListener("input", () => {
     const value = input.value.trim().toLowerCase();
     suggestions.innerHTML = "";
-    
-    if (value.length < 2) {
-      suggestions.classList.add("hidden");
-      return;
-    }
+    if (value.length < 2) { suggestions.classList.add("hidden"); return; }
 
-    // 2. Logique de recherche avec synonymes
+    const searchWords = value.split(/\s+/);
+
     const results = allArticles.filter(article => {
-      const textToSearch = (article.displayTitle + " " + article.categoryName + " " + article.cause).toLowerCase();
+      const textToSearch = `${article.displayTitle} ${article.categoryName} ${article.cause} ${article.id}`.toLowerCase();
       
-      // Séparer la recherche de l'utilisateur en mots (pour gérer "changer mail")
-      const searchWords = value.split(' ');
-
-      // Un article correspond si TOUS les mots recherchés (ou leurs synonymes) sont trouvés
+      // L'article match si CHAQUE mot de la recherche (ou un de ses synonymes) est trouvé
       return searchWords.every(word => {
         if (word.length < 2) return true;
-
-        // Vérification directe
+        
+        // 1. Match direct
         if (textToSearch.includes(word)) return true;
 
-        // Vérification des synonymes
-        // On cherche si un groupe de synonymes contient le mot tapé
+        // 2. Match via Dictionnaire Maître
         for (let key in synonymDict) {
-          if (key === word || synonymDict[key].includes(word)) {
-            // Si le mot est trouvé dans un groupe, on vérifie si un des autres mots du groupe est dans l'article
-            const fullGroup = [key, ...synonymDict[key]];
-            if (fullGroup.some(syn => textToSearch.includes(syn))) {
-              return true;
-            }
+          const group = [key, ...synonymDict[key]];
+          // Si le mot tapé appartient à ce groupe
+          if (group.includes(word)) {
+            // Est-ce qu'un seul mot de ce groupe est présent dans l'article ?
+            if (group.some(member => textToSearch.includes(member))) return true;
           }
         }
         return false;
       });
     });
     
-    // ... (Le reste du code pour afficher les suggestions reste identique)
-    renderSuggestions(results, value); 
+    renderSuggestions(results, value);
   });
 
-  // --- Fonction utilitaire pour le rendu (pour garder le code propre) ---
   function renderSuggestions(results, value) {
     if (results.length === 0) {
-      suggestions.innerHTML = `
-        <div class="p-6 text-center">
-          <p class="text-gray-500">Aucun résultat pour "${value}"</p>
-        </div>`;
+      suggestions.innerHTML = `<div class="p-6 text-center text-gray-500">Aucun résultat pour "${value}"</div>`;
     } else {
-      const maxResults = window.innerWidth < 640 ? 6 : 10;
-      const limitedResults = results.slice(0, maxResults);
-      
-      // Header
-      const header = document.createElement("div");
-      header.className = "p-4 border-b bg-gray-50 rounded-t-xl text-xs font-medium text-gray-500";
-      header.innerHTML = `${results.length} résultat(s) trouvé(s)`;
-      suggestions.appendChild(header);
-
-      limitedResults.forEach(article => {
+      results.slice(0, 8).forEach(article => {
         const div = document.createElement("div");
         div.className = "p-4 hover:bg-blue-50 cursor-pointer border-b last:border-b-0 transition-colors";
         div.innerHTML = `
           <div class="font-medium text-gray-800">${article.displayTitle}</div>
           <div class="text-xs text-blue-600">${article.categoryName}</div>
         `;
-        div.onclick = () => {
-          window.location.href = `article.html?cat=${article.categorySlug}&id=${article.id}`;
-        };
+        div.onclick = () => window.location.href = `article.html?cat=${article.categorySlug}&id=${article.id}`;
         suggestions.appendChild(div);
       });
     }
     suggestions.classList.remove("hidden");
   }
 
-  // Fermeture des suggestions au clic extérieur
   document.addEventListener('click', (e) => {
-    if (!input.contains(e.target) && !suggestions.contains(e.target)) {
-      suggestions.classList.add("hidden");
-    }
+    if (!input.contains(e.target) && !suggestions.contains(e.target)) suggestions.classList.add("hidden");
   });
 }
-// Afficher les articles d'une catégorie spécifique avec design amélioré
+
+// Fonctions de navigation (showCategoryArticles, showCategories, etc.)
 function showCategoryArticles(categorySlug) {
-  // Trouver la catégorie
   const category = allData.categories.find(cat => cat.slug === categorySlug);
   if (!category) return;
-  
-  currentCategory = category;
-  
-  // Mettre à jour l'interface
   document.getElementById('categories-view').classList.add('hidden');
   document.getElementById('articles-view').classList.remove('hidden');
   document.getElementById('back-to-categories').classList.remove('hidden');
   document.getElementById('category-title').classList.remove('hidden');
-  
-  // Mettre à jour le titre de la catégorie
   document.getElementById('selected-category-name').textContent = category.name;
   
-  // Charger les articles de cette catégorie
-  const articlesList = document.getElementById('articles-list');
-  articlesList.innerHTML = '';
-  
-  if (category.articles.length === 0) {
-    document.getElementById('no-articles').classList.remove('hidden');
-    return;
-  }
-  
-  document.getElementById('no-articles').classList.add('hidden');
-  
-  // Ajouter chaque article
+  const list = document.getElementById('articles-list');
+  list.innerHTML = '';
   category.articles.forEach(article => {
-    const articleCard = document.createElement('a');
-    articleCard.href = `article.html?cat=${category.slug}&id=${article.id}`;
-    articleCard.className = 'article-card block bg-white p-5 sm:p-6 border-2 border-gray-100 rounded-xl hover:shadow-xl hover:border-blue-300 transition-all duration-300 h-full';
-    articleCard.setAttribute('aria-label', `Lire l'article: ${article.displayTitle}`);
-    
-    articleCard.innerHTML = `
-      <div class="flex flex-col h-full">
-        <div class="flex-grow">
-          <div class="flex items-start justify-between mb-3">
-            <h3 class="font-bold text-lg sm:text-xl text-gray-800 line-clamp-2">${article.displayTitle}</h3>
-            <svg class="w-5 h-5 text-blue-500 ml-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-            </svg>
-          </div>
-          <p class="text-sm sm:text-base text-gray-600 line-clamp-3 mb-4">${article.cause}</p>
-        </div>
-        
-        <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
-          <span class="text-blue-600 font-medium text-sm sm:text-base flex items-center">
-            Voir la solution
-            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-            </svg>
-          </span>
-          <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">
-            Article #${article.id}
-          </span>
-        </div>
-      </div>
-    `;
-    
-    articlesList.appendChild(articleCard);
+    const card = document.createElement('a');
+    card.href = `article.html?cat=${category.slug}&id=${article.id}`;
+    card.className = 'block bg-white p-6 border-2 border-gray-100 rounded-xl hover:border-blue-300 transition-all';
+    card.innerHTML = `<h3 class="font-bold text-gray-800 mb-2">${article.displayTitle}</h3><p class="text-sm text-gray-600 line-clamp-2">${article.cause}</p>`;
+    list.appendChild(card);
   });
-  
-  // Faire défiler vers le haut avec animation douce
   window.scrollTo({ top: 0, behavior: 'smooth' });
-  
-  // Donner le focus au bouton retour pour l'accessibilité
-  setTimeout(() => {
-    const backButton = document.querySelector('#back-to-categories button');
-    if (backButton) backButton.focus();
-  }, 300);
 }
 
-// Revenir à la vue des catégories
 function showCategories() {
   document.getElementById('categories-view').classList.remove('hidden');
   document.getElementById('articles-view').classList.add('hidden');
   document.getElementById('back-to-categories').classList.add('hidden');
   document.getElementById('category-title').classList.add('hidden');
-  
-  // Effacer le champ de recherche
-  const searchInput = document.getElementById('search');
-  if (searchInput) {
-    searchInput.value = '';
-    searchInput.focus();
-  }
-  document.getElementById('suggestions').classList.add('hidden');
-  
-  // Faire défiler vers le haut
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
-// Gestion du défilement vers une catégorie spécifique via hash
-window.addEventListener('DOMContentLoaded', () => {
-  const hash = window.location.hash.substring(1);
-  if (hash && allData) {
-    setTimeout(() => {
-      showCategoryArticles(hash);
-    }, 100);
-  }
-  
-  // Optimisation pour mobile: fermer suggestions au scroll
-  window.addEventListener('scroll', () => {
-    const suggestions = document.getElementById('suggestions');
-    if (suggestions && !suggestions.classList.contains('hidden')) {
-      suggestions.classList.add('hidden');
-    }
-  });
-});
-
-// Gestion du redimensionnement de la fenêtre
-window.addEventListener('resize', () => {
-  // Recréer les suggestions si elles sont visibles
-  const suggestions = document.getElementById('suggestions');
-  const searchInput = document.getElementById('search');
-  
-  if (suggestions && !suggestions.classList.contains('hidden') && searchInput && searchInput.value.length >= 2) {
-    searchInput.dispatchEvent(new Event('input'));
-  }
-});
 </script>
-
 </body>
 </html>

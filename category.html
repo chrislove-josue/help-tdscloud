@@ -147,22 +147,45 @@
   </main>
 
   <script>
-/* ================================
-   VARIABLES GLOBALES
-================================ */
-let allData = null;
-let currentSearchQuery = '';
 
 /* ================================
-   CHARGEMENT DES DONNÉES
+   VARIABLES GLOBALES & DONNÉES
+================================ */
+let allData = null;
+
+// 1. Dictionnaire Maître : Un mot clé lié à ses synonymes
+const synonymDict = {
+  // --- Paiement & Facturation ---
+  "paiement": ["facture", "facturation", "payer", "argent", "abonnement", "achat", "renouvellement", "règlement", "cb", "carte", "virement", "reçu", "moyen", "transaction", "momo", "mobile money", "billing", "payment", "invoice", "prix", "coût", "tarif"],
+  "facture": ["paiement", "reçu", "historique", "comptabilité", "tva", "pdf", "justificatif"],
+
+  // --- Interfaces & Administration ---
+  "cpanel": ["panel", "gestion", "interface", "administration", "hébergement", "outils", "whm", "dashboard", "tableau de bord", "console", "héberger"],
+  "tableau de bord": ["dashboard", "console", "espace client", "accueil", "interface", "gestion", "panel", "cpanel"],
+
+  // --- Technique & Serveurs ---
+  "vps": ["serveur", "machine", "virtuel", "dédié", "hosting", "instance", "cloud", "vm", "root", "ssh", "kvm", "performance"],
+  "hébergement": ["site", "web", "ftp", "fichiers", "hébergeur", "hosting", "stockage", "internet", "cpanel"],
+  
+  // --- Domaines & Sécurité ---
+  "domaine": ["ndd", "nom de domaine", "dns", "extension", "url", "adresse", "transfert", "enregistrement", "zone dns"],
+  "sécurité": ["https", "ssl", "certificat", "protection", "password", "mot de passe", "hacking", "firewall", "tls", "cadenas"],
+  "ssl": ["https", "certificat", "cadenas", "sécurité", "tls"],
+
+  // --- E-mail ---
+  "mail": ["email", "courriel", "messagerie", "outlook", "boite", "webmail", "smtp", "imap", "pop3", "adresse"],
+  "webmail": ["mail", "email", "accès messagerie", "roundcube", "horde"],
+
+  // --- Actions ---
+  "modifier": ["changer", "editer", "éditer", "actualiser", "rectifier", "mise à jour", "paramétrer", "update", "configurer"],
+  "problème": ["erreur", "panne", "dysfonctionnement", "bug", "souci", "aide", "bloqué", "assistance", "marche pas"]
+};
+
+/* ================================
+   CHARGEMENT & INITIALISATION
 ================================ */
 fetch('data.json')
-  .then(response => {
-    if (!response.ok) {
-      throw new Error(`Erreur HTTP: ${response.status}`);
-    }
-    return response.json();
-  })
+  .then(response => response.json())
   .then(data => {
     allData = data;
     document.getElementById('loading-indicator').style.display = 'none';
@@ -170,6 +193,7 @@ fetch('data.json')
     setupSearch();
     setupBackToTop();
 
+    // Gestion du paramètre de recherche URL
     const params = new URLSearchParams(window.location.search);
     const searchParam = params.get('search');
     if (searchParam) {
@@ -177,191 +201,87 @@ fetch('data.json')
       filterArticles(searchParam);
     }
   })
-  .catch(error => {
-    console.error(error);
-    document.getElementById('loading-indicator').innerHTML = `
-      <p class="text-red-600 font-semibold">
-        Erreur de chargement des données
-      </p>
-    `;
+  .catch(err => {
+    console.error(err);
+    document.getElementById('loading-indicator').innerHTML = '<p class="text-red-500">Erreur de chargement.</p>';
   });
 
 /* ================================
-   CIBLAGE DES CATÉGORIES
-================================ */
-function getTargetCategory(data) {
-  const params = new URLSearchParams(window.location.search);
-  const slug = params.get('cat');
-
-  if (!slug) return data.categories;
-
-  return data.categories.filter(
-    cat => cat.slug.toLowerCase().trim() === slug.toLowerCase().trim()
-  );
-}
-
-/* ================================
-   GÉNÉRATION DU DOM
+   FONCTIONS DE GÉNÉRATION
 ================================ */
 function generateCategorySections() {
   const container = document.getElementById('articles-container');
-  container.innerHTML = '';
-
-  const categories = getTargetCategory(allData);
-
-  if (!categories.length) {
-    container.innerHTML = `
-      <div class="text-center py-20">
-        <h2 class="text-2xl font-bold">Catégorie introuvable</h2>
-      </div>
-    `;
-    return;
+  const params = new URLSearchParams(window.location.search);
+  const slug = params.get('cat');
+  
+  let categories = allData.categories;
+  if (slug) {
+    categories = categories.filter(c => c.slug.toLowerCase() === slug.toLowerCase());
   }
 
-  categories.forEach(category => {
-    const section = document.createElement('section');
-    section.className = 'category-section space-y-6';
-    section.setAttribute('data-category-name', category.name);
-    section.id = `category-${category.slug}`;
-
-    section.innerHTML = `
+  container.innerHTML = categories.map(category => `
+    <section class="category-section space-y-6" id="category-${category.slug}" data-category-name="${category.name}">
       <header class="border-b pb-4">
         <h2 class="text-3xl font-bold text-gray-800">${category.name}</h2>
-        <p class="text-sm text-gray-500">
-          ${category.articles.length} article(s)
-        </p>
+        <p class="text-sm text-gray-500">${category.articles.length} article(s)</p>
       </header>
-
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         ${category.articles.map(article => `
-          <a
-            href="article.html?cat=${category.slug}&id=${article.id}"
-            id="${article.id}"
-            class="article-link group bg-white p-6 rounded-xl border hover:shadow-lg transition-all"
-          >
-            <h3 class="font-semibold text-gray-800 mb-2">
-              ${article.displayTitle}
-            </h3>
-            <p class="text-sm text-gray-600 line-clamp-3">
-              ${article.cause}
-            </p>
+          <a href="article.html?cat=${category.slug}&id=${article.id}" id="${article.id}" class="article-link group bg-white p-6 rounded-xl border hover:shadow-lg transition-all">
+            <h3 class="font-semibold text-gray-800 mb-2">${article.displayTitle}</h3>
+            <p class="text-sm text-gray-600 line-clamp-3">${article.cause}</p>
           </a>
         `).join('')}
       </div>
-    `;
-
-    container.appendChild(section);
-  });
+    </section>
+  `).join('');
 }
 
 /* ================================
-   RECHERCHE
+   LOGIQUE DE RECHERCHE UNIFIÉE
 ================================ */
-function setupSearch() {
-  const searchInput = document.getElementById('search');
-  let debounce;
-
-  searchInput.addEventListener('input', () => {
-    clearTimeout(debounce);
-    debounce = setTimeout(() => {
-      filterArticles(searchInput.value.trim());
-    }, 300);
-  });
-
-  searchInput.addEventListener('keydown', e => {
-    if (e.key === 'Enter') {
-      filterArticles(searchInput.value.trim());
-    }
-  });
-}
-
-/* ================================
-   RECHERCHE AVEC SYNONYMES
-================================ */
-const synonymDict = {
-  // --- Gestion du compte et Paiement ---
-  "paiement": ["facture", "facturation", "payer", "argent", "abonnement", "achat", "renouvellement", "règlement", "cb", "carte", "virement", "reçu", "moyen", "transaction", "mode de paiement", "tarif", "prix", "coût", "montant", "remboursement", "annulation", "résiliation", "souscription", "abonner", "subscription" ,"billing", "payment", "invoice", "renewal", "refund", "cancellation", "subscription", "pricing", "cost", "amount", "MoMo", "Mobile Money"],
-  "facture": ["paiement", "reçu", "historique", "comptabilité", "tva", "imposition", "document", "archive", "pdf", "édition", "émission", "détail", "montant"],
-  
-  // --- Interfaces technique ---
-  "cpanel": ["panel", "gestion", "interface", "administration", "hébergement", "outils", "whm", "dashboard", "tableau de bord", "console"],
-  "tableau de bord": ["dashboard", "console", "espace client", "accueil", "interface", "gestion", "panel", "administration", "outils", "hébergement", "whm", "cpanel", "espace"],
-  
-  // --- Services Cloud & Serveurs ---
-  "vps": ["serveur", "machine", "virtuel", "dédié", "hosting", "instance", "cloud", "vm", "root", "ssh", "kvm", "projet", "performance", "ressources", "scalabilité", "scalable", "serveurs", "serveur dédié", "serveur virtuel", "cloud vps", "vps cloud", "virtual private server"],
-  "hébergement": ["site", "web", "ftp", "fichiers", "hébergeur", "hosting", "espace", "stockage", "données", "pages", "internet", "site web", "héberger", "hébergement web", "hébergement cloud", "hosting web", "hosting cloud" ,"web hosting"],
-  
-  // --- Domaines et Sécurité ---
-  "domaine": ["ndd", "nom de domaine", "dns", "extension", "url", "adresse", "transfert", "enregistrement", "sous-domaine", "sous domaine", "domain name", "domain transfer", "domain registration", "domaines", "transferer un domaine", "enregistrer un domaine", "sousdomaines"],
-  "sécurité": ["https", "ssl", "certificat", "protection", "password", "mot de passe", "hacking", "sécuriser", "firewall"],
-  "ssl": ["https", "certificat", "cadenas", "sécurité", "tls", "chiffrement", "secure", "https secure", "ssl certificate", "ssl certificat", "secure socket layer"],
-  
-  // --- Messagerie ---
-  "mail": ["email", "courriel", "messagerie", "outlook", "boite", "webmail", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail", "webmail"],
-  "webmail": ["mail", "email", "courriel", "messagerie", "outlook", "boite", "smtp", "imap",  "pop3", "envoyer", "recevoir", "adresse", "compte", "messager", "messagerie professionnelle", "e-mail", "e-mails", "e mail", "e mails", "professional email", "business email", "web mail"],
-
-  // --- Support et Problèmes ---
-  "problème": ["erreur", "panne", "dysfonctionnement", "bug", "souci", "aide", "bloqué", "marche pas", "assistance"],
-  "connexion": ["connecter", "log", "accès", "login", "identifiant", "entrer", "perdu", "identifiants"],
-
-  // --- Divers ---
-  "configuration": ["paramètres", "réglages", "setup", "installation", "configurer", "personnalisation", "customisation", "options" ,"settings", "preferences", "setup", "installation"],
-  "performance": ["vitesse", "rapidité", "optimisation", "lenteur", "accélérer", "améliorer", "speed", "optimization", "slowdown" ],
-  "modifier": ["changer", "editer", "éditer", "actualiser", "rectifier", "mise à jour", "personnaliser", "paramétrer", "update", "edit", "change", "modify"],
-  "changer": ["modifier", "remplacer", "editer", "basculer", "actualiser", "rectifier", "mise à jour", "personnaliser", "paramétrer", "update", "edit", "change", "modify" ],
-};
-
-
 function filterArticles(query) {
   query = query.toLowerCase().trim();
   const sections = document.querySelectorAll('.category-section');
   const noResults = document.getElementById('no-results');
   const counter = document.getElementById('results-counter');
-  const count = document.getElementById('results-count');
+  const countSpan = document.getElementById('results-count');
 
-  let visibleArticles = 0;
-
-  // Si la recherche est vide, on affiche tout
   if (!query) {
-    sections.forEach(section => {
-      section.style.display = 'block';
-      section.querySelectorAll('.article-link').forEach(a => a.style.display = 'block');
+    sections.forEach(s => {
+      s.style.display = 'block';
+      s.querySelectorAll('.article-link').forEach(a => a.style.display = 'block');
     });
     counter.classList.add('hidden');
-    noResults.classList.add('hidden');
     return;
   }
 
-  // Préparation des mots de recherche et de leurs synonymes
-  const searchWords = query.split(/\s+/); // Sépare par espaces
-  
+  const searchWords = query.split(/\s+/);
+  let totalVisible = 0;
+
   sections.forEach(section => {
     let visibleInSection = 0;
-    const categoryName = section.dataset.categoryName.toLowerCase();
+    const catName = section.dataset.categoryName.toLowerCase();
 
     section.querySelectorAll('.article-link').forEach(article => {
       const title = article.querySelector('h3').textContent.toLowerCase();
-      const text = article.querySelector('p').textContent.toLowerCase();
-      const id = article.id.toLowerCase();
-      
-      const contentToSearch = `${title} ${text} ${id} ${categoryName}`;
+      const desc = article.querySelector('p').textContent.toLowerCase();
+      const fullText = `${title} ${desc} ${catName}`;
 
-      // Un article match si TOUS les mots tapés (ou leurs synonymes) sont présents
+      // L'article est affiché si CHAQUE mot de la recherche trouve une correspondance
       const isMatch = searchWords.every(word => {
         if (word.length < 2) return true;
 
-        // 1. Test direct
-        if (contentToSearch.includes(word)) return true;
+        // 1. Recherche directe
+        if (fullText.includes(word)) return true;
 
-        // 2. Test des synonymes
+        // 2. Recherche par synonymes (liaison globale)
         for (let key in synonymDict) {
           const group = [key, ...synonymDict[key]];
-          // Si le mot tapé appartient à ce groupe de synonymes
+          // Si le mot tapé appartient au groupe de synonymes
           if (group.includes(word)) {
-            // On vérifie si n'importe quel autre mot du groupe est dans le contenu
-            if (group.some(synonyme => contentToSearch.includes(synonyme))) {
-              return true;
-            }
+            // On vérifie si n'importe quel membre du groupe est présent dans l'article
+            if (group.some(member => fullText.includes(member))) return true;
           }
         }
         return false;
@@ -371,53 +291,28 @@ function filterArticles(query) {
       if (isMatch) visibleInSection++;
     });
 
-    // Afficher la section de catégorie seulement si elle contient des articles visibles
-    section.style.display = visibleInSection ? 'block' : 'none';
-    visibleArticles += visibleInSection;
+    section.style.display = visibleInSection > 0 ? 'block' : 'none';
+    totalVisible += visibleInSection;
   });
 
-  // Mise à jour des compteurs et messages "aucun résultat"
-  count.textContent = visibleArticles;
-  if (visibleArticles > 0) {
-    counter.classList.remove('hidden');
-    noResults.classList.add('hidden');
-  } else {
-    counter.classList.add('hidden');
-    noResults.classList.remove('hidden');
-  }
+  countSpan.textContent = totalVisible;
+  counter.classList.toggle('hidden', totalVisible === 0);
+  noResults.classList.toggle('hidden', totalVisible > 0);
 }
 
-/* ================================
-   BOUTON RETOUR HAUT
-================================ */
+function setupSearch() {
+  const input = document.getElementById('search');
+  input.addEventListener('input', (e) => filterArticles(e.target.value));
+}
+
 function setupBackToTop() {
   const btn = document.getElementById('back-to-top');
-
   window.addEventListener('scroll', () => {
     btn.classList.toggle('opacity-0', window.scrollY < 300);
     btn.classList.toggle('translate-y-10', window.scrollY < 300);
   });
-
-  btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
-
-/* ================================
-   RACCOURCIS CLAVIER
-================================ */
-document.addEventListener('keydown', e => {
-  if ((e.ctrlKey || e.metaKey) && e.key === 'f') {
-    e.preventDefault();
-    document.getElementById('search').focus();
-  }
-  if (e.key === 'Escape') {
-    document.getElementById('search').value = '';
-    filterArticles('');
-  }
-});
 </script>
-
-  
 </body>
 </html>
