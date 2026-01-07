@@ -8,50 +8,114 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css">
-  <script type="text/javascript">
+
+<script type="text/javascript">
   function googleTranslateElementInit() {
-    new google.translate.TranslateElement(
-      {
-        pageLanguage: 'fr',
-        includedLanguages: 'fr,en,fon',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
-      },
-      'google_translate_element'
-    );
+    new google.translate.TranslateElement({
+      pageLanguage: 'fr',
+      includedLanguages: 'fr,en,fon',
+      autoDisplay: false
+    }, 'google_translate_element');
   }
-  </script>
+
+  function changeLanguage(langCode) {
+    const selectEl = document.querySelector('#google_translate_element select');
+    if (selectEl) {
+      selectEl.value = langCode;
+      selectEl.dispatchEvent(new Event('change'));
+    }
+  }
+
+  // --- LE BLOQUEUR AGRESSIF ---
+  const observer = new MutationObserver(() => {
+    // 1. Supprime l'iframe de la barre
+    const frame = document.querySelector('.goog-te-banner-frame');
+    if (frame) frame.remove();
+
+    // 2. Réinitialise le body à chaque changement
+    if (document.body.style.top !== "0px") {
+      document.body.style.top = "0px";
+    }
+  });
+
+  // Lance la surveillance sur tout le document
+  observer.observe(document.documentElement, {
+    attributes: true,
+    childList: true,
+    subtree: true
+  });
+</script>
 
     <script
       type="text/javascript"
       src="element.js"
     ></script>
   
+    <style>
+  /* Masquage forcé de l'iframe Google */
+  iframe[id=":1.container"], 
+  .goog-te-banner-frame, 
+  #goog-gt-tt {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+  }
+
+  /* Empêche Google de créer un décalage blanc en haut */
+  html, body {
+    top: 0 !important;
+    position: relative !important;
+    margin-top: 0 !important;
+  }
+
+  /* Cache le texte "Original" qui apparait au survol */
+  .goog-tooltip, .goog-tooltip:hover {
+    display: none !important;
+  }
+</style>
   </head>
-<body class="text-black bg-gray-50 min-h-screen">
+<body class="text-black bg-gray-50 min-h-screen pb-16">
 
   <!-- Header avec navigation responsive -->
-  <header class="w-full px-4 py-4 md:py-6">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col bg-[#267bf1] text-white p-3 sm:flex-row justify-between items-center gap-4">
-        <!-- Logo adaptatif -->
-        <div class="w-full sm:w-auto flex justify-center sm:justify-start">
-          <img src="./images/logo.png" class="w-32 sm:w-36 lg:w-40" alt="Logo TDS CLOUD">
+<header class="w-full sticky top-0 z-50 shadow-md">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex flex-col bg-[#267bf1] text-white p-3 sm:flex-row justify-between items-center gap-4">
+      
+      <div class="w-full sm:w-auto flex justify-center sm:justify-start">
+        <img 
+          src="./images/03.png" 
+          class="w-32 sm:w-36 lg:w-40 brightness-0 invert" 
+          alt="Logo TDS CLOUD"
+          style="filter: brightness(0) invert(1);"
+        >
+        </div>
+      
+      <nav class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center sm:justify-end gap-4 sm:gap-6">
+        <div class="flex items-center gap-4 sm:gap-6">
+          <a href="index.html" class="text-white font-semibold border-b-2 border-white text-sm sm:text-base">Accueil</a>
+          <a href="category.html" class="hover:text-blue-200 font-medium transition-colors duration-200 text-sm sm:text-base text-white">FAQ</a>
         </div>
         
-        <!-- Navigation avec menu burger sur mobile -->
-        <nav class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center sm:justify-end gap-4 sm:gap-6">
-          <div class="flex items-center gap-4 sm:gap-6">
-            <a href="index.html" class="text-blue-600 font-semibold border-b-2 border-blue-600 text-sm sm:text-base">Accueil</a>
-            <a href="category.html" class=" hover:text-blue-600 font-medium transition-colors duration-200 text-sm sm:text-base">FAQ</a>
+        <div class="relative inline-block text-gray-800">
+          <select onchange="changeLanguage(this.value)" class="appearance-none bg-white border border-gray-300 rounded-lg px-4 py-4 pr-8 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm font-medium">
+            <option value="fr">🇫🇷 Français</option>
+            <option value="en">🇺🇸 English</option>
+            <option value="fon">🇧🇯 Fon</option>
+          </select>
+          <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-600">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
           </div>
-          
-          <!-- Sélecteur de langue avec espacement adaptatif -->
-          <div id="google_translate_element" class="mt-2 sm:mt-0"></div>
-        </nav>
-      </div>
+        </div>
 
-      <!-- Titre principal avec espacement adaptatif -->
-      <div class="mt-6 md:mt-8 lg:mt-10 text-center px-2">
+        <div id="google_translate_element" style="display:none"></div>
+      </nav>
+    </div>
+  </div>
+</header>
+  <!-- Contenu principal avec padding adaptatif -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <!-- Titre principal avec espacement adaptatif -->
+      <div class="mt-6 md:mt-8 lg:mt-10 text-center px-2 py-6">
         <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">
           Centre d'aide TDS CLOUD
         </h1>
@@ -59,11 +123,6 @@
           Trouvez une solution avant de contacter le support
         </p>
       </div>
-    </div>
-  </header>
-
-  <!-- Contenu principal avec padding adaptatif -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
     <!-- Barre de recherche améliorée -->
     <div class="relative max-w-3xl mx-auto mb-8 sm:mb-10 lg:mb-12">
       <input
@@ -258,23 +317,33 @@ function initSearch() {
     renderSuggestions(results, value);
   });
 
-  function renderSuggestions(results, value) {
-    if (results.length === 0) {
-      suggestions.innerHTML = `<div class="p-6 text-center text-gray-500">Aucun résultat pour "${value}"</div>`;
-    } else {
-      results.slice(0, 8).forEach(article => {
-        const div = document.createElement("div");
-        div.className = "p-4 hover:bg-blue-50 cursor-pointer border-b last:border-b-0 transition-colors";
-        div.innerHTML = `
-          <div class="font-medium text-gray-800">${article.displayTitle}</div>
-          <div class="text-xs text-blue-600">${article.categoryName}</div>
-        `;
-        div.onclick = () => window.location.href = `article.html?cat=${article.categorySlug}&id=${article.id}`;
-        suggestions.appendChild(div);
-      });
-    }
-    suggestions.classList.remove("hidden");
+function renderSuggestions(results, value) {
+  // On vide d'abord les suggestions
+  suggestions.innerHTML = "";
+
+  if (results.length === 0) {
+    suggestions.innerHTML = `<div class="p-6 text-center text-gray-500">Aucun résultat pour "${value}"</div>`;
+  } else {
+    // 1. AJOUT DU COMPTEUR DE RÉSULTATS
+    const headerCount = document.createElement("div");
+    headerCount.className = "p-3 border-b bg-gray-50 text-xs font-bold text-blue-600 uppercase tracking-wider";
+    headerCount.innerHTML = `${results.length} résultat${results.length > 1 ? 's' : ''} trouvé${results.length > 1 ? 's' : ''}`;
+    suggestions.appendChild(headerCount);
+
+    // 2. LISTE DES ARTICLES (limité à 8 pour l'affichage)
+    results.slice(0, 8).forEach(article => {
+      const div = document.createElement("div");
+      div.className = "p-4 hover:bg-blue-50 cursor-pointer border-b last:border-b-0 transition-colors";
+      div.innerHTML = `
+        <div class="font-medium text-gray-800">${article.displayTitle}</div>
+        <div class="text-xs text-blue-600">${article.categoryName}</div>
+      `;
+      div.onclick = () => window.location.href = `article.html?cat=${article.categorySlug}&id=${article.id}`;
+      suggestions.appendChild(div);
+    });
   }
+  suggestions.classList.remove("hidden");
+}
 
   document.addEventListener('click', (e) => {
     if (!input.contains(e.target) && !suggestions.contains(e.target)) suggestions.classList.add("hidden");

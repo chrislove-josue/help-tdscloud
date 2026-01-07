@@ -5,38 +5,28 @@ body {
   background-color: #f8fafc;
 }
 
-/* Style unifié pour le traducteur Google */
-#google_translate_element select {
-  border: 2px solid #e5e7eb;
-  padding: 0.4rem 1rem;
-  border-radius: 0.5rem;
-  background-color: white;
-  cursor: pointer;
-  font-weight: 500;
-  font-size: 0.875rem;
-  min-width: 120px;
-  transition: all 0.2s ease;
+/* Cache l'iframe et toute trace de la barre de traduction */
+.goog-te-banner-frame,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-te-menu-frame {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
 }
 
-#google_translate_element select:hover {
-  border-color: #3b82f6;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+/* Empêche le décalage forcé du body */
+body {
+    top: 0 !important;
+    position: static !important;
 }
 
-#google_translate_element option {
-  color: #1f2937;
-}
-
-/* Variante pour header sombre */
-.dark-header #google_translate_element select {
-  border-color: rgba(255, 255, 255, 0.3);
-  background-color: rgba(255, 255, 255, 0.2);
-  color: white;
-}
-
-.dark-header #google_translate_element select:hover {
-  border-color: rgba(255, 255, 255, 0.6);
-  background-color: rgba(255, 255, 255, 0.3);
+/* Supprime la barre d'outils Google si elle s'injecte en haut de l'HTML */
+html {
+    margin-top: 0 !important;
 }
 
 /* Style pour le contenu des étapes */
