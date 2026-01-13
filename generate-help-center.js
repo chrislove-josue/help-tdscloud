@@ -8,7 +8,7 @@ function generateMedia(stepIndex, articleTitle) {
   
   return {
     image: {
-      url: `images/${articleSlug}-step-${stepIndex + 1}.png`,
+      url: `_images/${articleSlug}-step-${stepIndex + 1}.png`,
       alt: `${articleTitle} - Étape ${stepIndex + 1}`,
       caption: `Étape ${stepIndex + 1}`
     }
