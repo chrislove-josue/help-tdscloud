@@ -293,3 +293,98 @@ html {
     color: #333 !important;
   }
 }
+
+/* --- LECTURE ET ESPACEMENT --- */
+.plesk-content-wrapper {
+    line-height: 1.8 !important;
+    color: #374151; /* Un gris foncé plus doux que le noir pur */
+    font-size: 16px;
+}
+
+.document p {
+    margin-bottom: 1.5rem !important;
+}
+
+/* --- RÉPARATION DES LISTES (PUCES ET NUMÉROS) --- */
+.document ul {
+    list-style-type: disc !important;
+    margin: 1.5rem 0 1.5rem 1.5rem !important;
+    padding-left: 1rem !important;
+}
+
+.document ol {
+    list-style-type: decimal !important;
+    margin: 1.5rem 0 1.5rem 1.5rem !important;
+    padding-left: 1rem !important;
+}
+
+.document li {
+    margin-bottom: 0.75rem !important;
+    display: list-item !important; /* Force l'affichage du point/numéro */
+}
+
+/* Listes imbriquées (listes dans des listes) */
+.document li > ul, .document li > ol {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* --- STYLE DES BLOCS DE NOTES / ADMONITIONS --- */
+.admonition, .note, .tip, .important, .warning, .remark {
+    margin: 2rem 0 !important;
+    padding: 1.25rem 1.5rem !important;
+    border-radius: 12px !important;
+    border-left: 6px solid !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Note standard (Bleu TDS) */
+.admonition.note, .note, .remark {
+    background-color: #eff6ff !important;
+    border-left-color: #267bf1 !important;
+}
+
+/* Astuces (Vert) */
+.admonition.tip, .tip {
+    background-color: #f0fdf4 !important;
+    border-left-color: #22c55e !important;
+}
+
+/* Attention / Important (Orange) */
+.admonition.warning, .warning, .important {
+    background-color: #fffbeb !important;
+    border-left-color: #f59e0b !important;
+}
+
+/* Style des titres à l'intérieur des notes */
+.admonition-title, .title {
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    font-size: 0.85rem !important;
+    letter-spacing: 0.05em !important;
+    margin-bottom: 0.5rem !important;
+    display: block !important;
+}
+
+/* --- LIENS ET ÉLÉMENTS REMARQUABLES --- */
+.document a {
+    color: #267bf1 !important;
+    text-decoration: underline !important;
+    font-weight: 600 !important;
+    text-underline-offset: 3px;
+}
+
+.document a:hover {
+    color: #1e40af !important;
+    text-decoration-thickness: 2px;
+}
+
+/* Mise en évidence des touches de clavier ou boutons cités */
+.document .guilabel, .document .menuselection {
+    background: #f3f4f6;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #d1d5db;
+    font-weight: 600;
+    font-size: 0.9em;
+}
