@@ -13,7 +13,6 @@
       font-family: "Times New Roman", Georgia, serif;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       min-height: 100vh;
     }
     
@@ -149,7 +148,7 @@
       <div class="p-6 sm:p-8">
         <!-- Informations sur l'article -->
         <div id="article-info" class="hidden mb-6 sm:mb-8 bg-gradient-to-r from-blue-50 to-blue-100 rounded-xl p-5 sm:p-6 border border-blue-200 fade-in-up">
-          <div class="flex items-start">
+          <div class="flex items-start hidden">
             <svg class="w-6 h-6 text-blue-600 mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
@@ -241,7 +240,7 @@
           
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <!-- Portail client -->
-            <a href="https://tdscloud.cloud" 
+            <a href="https://tdscloud.cloud/tds_sys/billing/index.php?rp=/login" 
                target="_blank"
                class="contact-card portal rounded-xl p-6 shadow-lg fade-in-up delay-200">
               <div class="flex flex-col h-full">
@@ -396,7 +395,7 @@
                 Toutes les conversations sont sécurisées et confidentielles
               </p>
             </div>
-            <a href="index.html" 
+            <a href="index.php" 
                class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center transition-colors duration-200">
               <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
@@ -409,225 +408,116 @@
     </div>
   </div>
 
-<script>
-// Récupérer les paramètres de l'URL
-const urlParams = new URLSearchParams(window.location.search);
-const categorySlug = urlParams.get('cat');
-const articleId = urlParams.get('id');
-const articleTitle = urlParams.get('title') ? decodeURIComponent(urlParams.get('title')) : null;
-const categoryName = urlParams.get('categoryName') ? decodeURIComponent(urlParams.get('categoryName')) : null;
+  <script>
+/**
+ * TDS CLOUD - SCRIPT DE GESTION DU CANAL DE SUPPORT
+ * Version : 2.0 - URL Complète de l'article incluse
+ */
 
-// Fonction pour formater le message WhatsApp
-function getWhatsAppMessage() {
-  let message = "Bonjour, j'ai besoin d'assistance technique.\n\n";
-  
-  // Ajouter les détails de l'article si disponibles
-  if (articleTitle && categoryName) {
-    message += `📋 *Article concerné* : ${articleTitle}\n`;
-    message += `📂 *Catégorie* : ${categoryName}\n`;
-    message += `🔢 *Référence* : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
-    
-    // Construire l'URL de l'article
-    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?cat=${categorySlug}&id=${articleId}`;
-    message += `🔗 *URL de l'article* : ${articleUrl}\n\n`;
-  } else {
-    message += "\n";
-  }
-  
-  message += "Le problème persiste après avoir suivi les étapes de résolution.\n\n";
-  message += "Pouvez-vous m'aider s'il vous plaît ?";
-  
-  return encodeURIComponent(message);
-}
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. RÉCUPÉRATION DES PARAMÈTRES DE L'URL ACTUELLE
+    const urlParams = new URLSearchParams(window.location.search);
+    const categorySlug = urlParams.get('cat');
+    const articleId = urlParams.get('id');
+    const articleTitle = urlParams.get('title') ? decodeURIComponent(urlParams.get('title')) : null;
+    const categoryName = urlParams.get('categoryName') ? decodeURIComponent(urlParams.get('categoryName')) : null;
 
-// Fonction pour formater le sujet et le corps de l'email
-function getEmailContent() {
-  const subject = `Support TDS CLOUD - Article ${articleId ? `ART-${articleId.padStart(3, '0')}` : 'N/A'}`;
-  
-  let body = "Bonjour,\n\n";
-  body += "J'ai besoin d'assistance technique concernant l'article suivant :\n\n";
-  
-  if (articleTitle && categoryName) {
-    body += `📋 Article : ${articleTitle}\n`;
-    body += `📂 Catégorie : ${categoryName}\n`;
-    body += `🔢 Référence : ART-${articleId ? articleId.padStart(3, '0') : '000'}\n`;
-    
-    // Construire l'URL de l'article
-    const articleUrl = `${window.location.origin}${window.location.pathname.replace('choix-canal.html', '')}article.html?category=${categorySlug}&id=${articleId}`;
-    body += `🔗 URL : ${articleUrl}\n\n`;
-  }
-  
-  body += "Le problème persiste après avoir suivi les étapes de résolution.\n\n";
-  body += "Voici plus de détails sur mon problème : \n\n";
-  body += "[Décrivez votre problème ici]\n\n";
-  body += "Cordialement,\n";
-  body += "[Votre nom]\n";
-  body += "[Votre numéro client]\n";
-  
-  return {
-    subject: encodeURIComponent(subject),
-    body: encodeURIComponent(body)
-  };
-}
-
-// Mettre à jour l'interface si on a des informations sur l'article
-if (articleTitle && categoryName) {
-  document.getElementById('article-info').classList.remove('hidden');
-  document.getElementById('article-badge').classList.remove('hidden');
-  document.getElementById('article-title').textContent = articleTitle;
-  document.getElementById('article-category').textContent = categoryName;
-  
-  // Formater la référence
-  const articleIdFormatted = `ART-${articleId.padStart(3, '0')}`;
-  document.getElementById('article-reference').textContent = articleIdFormatted;
-  document.getElementById('reference-text').textContent = articleIdFormatted;
-  
-  // Ajouter l'animation
-  document.getElementById('article-info').classList.add('fade-in-up');
-} else {
-  document.getElementById('no-params-info').classList.remove('hidden');
-  document.getElementById('no-params-info').classList.add('fade-in-up');
-}
-
-// Configurer le lien WhatsApp
-const whatsappLink = document.getElementById('whatsapp-link');
-const whatsappNumber = "22991435555";
-const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${getWhatsAppMessage()}`;
-whatsappLink.href = whatsappUrl;
-
-// Ajouter un événement pour suivre les clics sur WhatsApp
-whatsappLink.addEventListener('click', function() {
-  console.log('WhatsApp contact initiated', {
-    category: categorySlug,
-    articleId: articleId,
-    articleTitle: articleTitle
-  });
-  
-  // Animation au clic
-  this.style.transform = 'scale(0.98)';
-  setTimeout(() => {
-    this.style.transform = '';
-  }, 150);
-});
-
-// Ajouter un événement pour suivre les clics sur le portail client
-const portalLink = document.querySelector('a[href="https://tdscloud.cloud"]');
-portalLink.addEventListener('click', function() {
-  console.log('Portal contact initiated', {
-    category: categorySlug,
-    articleId: articleId,
-    articleTitle: articleTitle
-  });
-  
-  // Animation au clic
-  this.style.transform = 'scale(0.98)';
-  setTimeout(() => {
-    this.style.transform = '';
-  }, 150);
-});
-
-// Gestion de l'animation au survol des cartes
-const contactCards = document.querySelectorAll('.contact-card');
-contactCards.forEach(card => {
-  card.addEventListener('mouseenter', function() {
-    this.style.transform = 'translateY(-5px)';
-  });
-  
-  card.addEventListener('mouseleave', function() {
-    this.style.transform = '';
-  });
-});
-
-// Animation pour le bouton retour
-const backButton = document.getElementById('back-button');
-backButton.addEventListener('mouseenter', function() {
-  this.style.transform = 'translateX(-4px)';
-});
-
-backButton.addEventListener('mouseleave', function() {
-  this.style.transform = '';
-});
-
-// Gestion du clic sur le bouton retour
-backButton.addEventListener('click', function(e) {
-  e.preventDefault();
-  
-  // Animation de clic
-  this.style.transform = 'translateX(-4px) scale(0.95)';
-  setTimeout(() => {
-    this.style.transform = '';
-  }, 150);
-  
-  // Retour en arrière
-  setTimeout(() => {
-    if (window.history.length > 1) {
-      window.history.back();
-    } else {
-      window.location.href = 'index.html';
-    }
-  }, 200);
-});
-
-// Ajouter la gestion du responsive pour le badge
-window.addEventListener('resize', function() {
-  const articleBadge = document.getElementById('article-badge');
-  const referenceText = document.getElementById('reference-text');
-  
-  if (window.innerWidth < 640) {
-    articleBadge.classList.add('hidden');
-  } else if (articleTitle && categoryName) {
-    articleBadge.classList.remove('hidden');
-  }
-});
-
-// Initialiser le responsive au chargement
-window.addEventListener('DOMContentLoaded', function() {
-  if (window.innerWidth < 640) {
+    // 2. ÉLÉMENTS DE L'INTERFACE
+    const articleInfo = document.getElementById('article-info');
     const articleBadge = document.getElementById('article-badge');
-    articleBadge.classList.add('hidden');
-  }
+    const noParamsInfo = document.getElementById('no-params-info');
+    const whatsappLink = document.getElementById('whatsapp-link');
+    const backButton = document.getElementById('back-button');
+
+    // 3. FONCTION DE FORMATAGE DU MESSAGE WHATSAPP
+    function getWhatsAppMessage() {
+        let message = "*DEMANDE D'ASSISTANCE TECHNIQUE*\n\n";
+        
+        if (articleTitle && categoryName) {
+            // Nettoyage de l'ID pour la référence (ex: plesk.65154 -> 65154)
+            const cleanId = articleId.includes('.') ? articleId.split('.').pop() : articleId;
+            const articleIdFormatted = `ART-${cleanId.padStart(3, '0')}`;
+            message += `📂 *Catégorie* : ${categoryName}\n`;
+            message += `🔢 *Référence* : ${articleIdFormatted}\n`;
+            
+            // CONSTRUCTION DE L'URL COMPLÈTE (Format demandé)
+            // On reconstruit l'adresse vers article.php avec tous les paramètres d'origine
+            const baseUrl = window.location.origin + window.location.pathname.replace('choix-canal.html', 'article.php');
+            const fullArticleUrl = `${baseUrl}?category=${encodeURIComponent(categoryName)}&slug=${encodeURIComponent(categorySlug)}&page=${articleId}`;
+            
+            message += `🔗 *Lien* : ${fullArticleUrl}\n\n`;
+        }
+        
+        message += "Le problème persiste après avoir suivi les étapes de résolution. Pouvez-vous m'aider ?";
+        return encodeURIComponent(message);
+    }
+
+    // 4. MISE À JOUR DE L'INTERFACE VISUELLE
+    if (articleTitle && categoryName) {
+        articleInfo.classList.remove('hidden');
+        articleBadge.classList.remove('hidden');
+        
+        document.getElementById('article-title').textContent = articleTitle;
+        document.getElementById('article-category').textContent = categoryName;
+        
+        const cleanIdDisplay = articleId.includes('.') ? articleId.split('.').pop() : articleId;
+        const refText = `ART-${cleanIdDisplay.padStart(3, '0')}`;
+        
+        document.getElementById('article-reference').textContent = refText;
+        document.getElementById('reference-text').textContent = refText;
+        
+        articleInfo.classList.add('fade-in-up');
+    } else {
+        if(noParamsInfo) noParamsInfo.classList.remove('hidden');
+    }
+
+    // 5. CONFIGURATION DU LIEN WHATSAPP
+    const whatsappNumber = "22991435555";
+    whatsappLink.href = `https://wa.me/${whatsappNumber}?text=${getWhatsAppMessage()}`;
+
+    // 6. GESTION DU BOUTON RETOUR
+    if (backButton) {
+        backButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            this.style.transform = 'translateX(-4px) scale(0.95)';
+            setTimeout(() => {
+                if (window.history.length > 1) { window.history.back(); } 
+                else { window.location.href = 'index.php'; }
+            }, 150);
+        });
+    }
+
+    // 7. EFFET CONFETTI AU CLIC
+    const contactCards = document.querySelectorAll('.contact-card');
+    contactCards.forEach(card => {
+        card.addEventListener('click', function() {
+            for (let i = 0; i < 8; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'absolute w-2 h-2 rounded-full pointer-events-none';
+                confetti.style.backgroundColor = this.classList.contains('whatsapp') ? '#25D366' : '#267bf1';
+                confetti.style.left = `${Math.random() * 100}%`;
+                confetti.style.top = `${Math.random() * 100}%`;
+                confetti.style.zIndex = '50';
+                confetti.style.animation = 'confettiFall 0.6s ease-out forwards';
+                
+                this.appendChild(confetti);
+                setTimeout(() => confetti.remove(), 600);
+            }
+        });
+    });
 });
 
-// Ajouter une touche de confetti visuel au clic sur les cartes
-contactCards.forEach(card => {
-  card.addEventListener('click', function(e) {
-    // Créer des éléments de confetti
-    for (let i = 0; i < 5; i++) {
-      setTimeout(() => {
-        const confetti = document.createElement('div');
-        confetti.className = 'absolute w-2 h-2 rounded-full';
-        confetti.style.backgroundColor = this.classList.contains('whatsapp') ? '#25D366' : '#0A3D62';
-        confetti.style.left = `${Math.random() * 100}%`;
-        confetti.style.top = `${Math.random() * 100}%`;
-        confetti.style.animation = 'confettiFall 0.5s ease-out forwards';
-        
-        this.appendChild(confetti);
-        
-        // Supprimer après l'animation
-        setTimeout(() => {
-          confetti.remove();
-        }, 500);
-      }, i * 50);
+// STYLES POUR L'ANIMATION
+const styleSheet = document.createElement('style');
+styleSheet.textContent = `
+    @keyframes confettiFall {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(40px) rotate(360deg); opacity: 0; }
     }
-  });
-});
-
-// Ajouter le style pour l'animation de confetti
-const style = document.createElement('style');
-style.textContent = `
-  @keyframes confettiFall {
-    0% {
-      transform: translateY(0) rotate(0deg);
-      opacity: 1;
-    }
-    100% {
-      transform: translateY(50px) rotate(360deg);
-      opacity: 0;
-    }
-  }
+    .contact-card { position: relative; overflow: hidden; }
 `;
-document.head.appendChild(style);
+document.head.appendChild(styleSheet);
 </script>
-
+  
 </body>
 </html>

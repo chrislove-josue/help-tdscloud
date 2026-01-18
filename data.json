@@ -1,859 +1,433 @@
 [
     {
-        "name": "Démarrer rapidement avec Plesk",
-        "slug": "about",
+        "name": "Guide Démarrage",
+        "slug": "guide-demarrage",
         "articles": [
+            {
+                "id": "about",
+                "displayTitle": "Démarrer rapidement avec Plesk",
+                "cause": "Aide Technique"
+            },
             {
                 "id": "77963",
                 "displayTitle": "Se connecter à Plesk",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74282",
                 "displayTitle": "Présentation de l’interface de Plesk",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "64639",
-                "displayTitle": "Configurer votre premier site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65159",
-                "displayTitle": "1. Create Your Site",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74103",
-                "displayTitle": "Systèmes de gestion de contenu",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70312",
-                "displayTitle": "Envoyer le contenu",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65156",
-                "displayTitle": "2. Preview Your Site",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65174",
-                "displayTitle": "3. Submit Your Sites to Search Engines",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69276",
-                "displayTitle": "Configurer des comptes mail",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69277",
-                "displayTitle": "1. Create Mail Account",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65691",
-                "displayTitle": "2. Access Your Mailbox",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69294",
-                "displayTitle": "Accéder à la messagerie Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65697",
-                "displayTitle": "Accéder depuis Microsoft Office Outlook 2019",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65692",
-                "displayTitle": "Accéder depuis Microsoft Office Outlook 2016",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74209",
-                "displayTitle": "Accéder à votre boîte mail depuis Windows Live Mail",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65694",
-                "displayTitle": "Accéder depuis Mozilla Thunderbird",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65695",
-                "displayTitle": "Accéder depuis l’application Mail (Apple)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "75203",
-                "displayTitle": "Accéder à votre boîte mail depuis un iPhone",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "75211",
-                "displayTitle": "Accéder à Gmail depuis Android",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69283",
-                "displayTitle": "Afficher les statistiques du nombre de visites de votre site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Administrer un compte client",
-        "slug": "69297",
-        "articles": [
-            {
-                "id": "65141",
-                "displayTitle": "Modifier votre mot de passe et vos coordonnées",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70313",
-                "displayTitle": "Voir le récapitulatif de l’abonnement",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70314",
-                "displayTitle": "Ressources allouées et utilisées",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70315",
-                "displayTitle": "Fonctions d’hébergement disponibles pour vos sites Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74878",
-                "displayTitle": "Droits disponibles pour le site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65154",
-                "displayTitle": "Consulter les statistiques",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65210",
-                "displayTitle": "Fichiers de log",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74484",
-                "displayTitle": "Suivi des demandes ayant échoué (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69329",
-                "displayTitle": "Gérer les comptes utilisateur supplémentaires",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65822",
-                "displayTitle": "Créer des boutons personnalisés",
-                "cause": "Guide Technique",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Sites Web et Domaines",
-        "slug": "69349",
-        "articles": [
-            {
-                "id": "69429",
-                "displayTitle": "Domaines et DNS",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65150",
-                "displayTitle": "Ajouter et supprimer des domaines",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65180",
-                "displayTitle": "Ajouter des sous-domaines",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65286",
-                "displayTitle": "Ajouter un alias de domaine",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70111",
-                "displayTitle": "Ajouter un sous-domaine Wildcard (Linux)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72057",
-                "displayTitle": "Ajouter un nouvel outil de redirection de domaine",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69433",
-                "displayTitle": "Configurer le DNS pour un domaine",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65185",
                 "displayTitle": "Plesk en tant que serveur DNS principal",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65192",
                 "displayTitle": "Plesk en tant que serveur DNS secondaire",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74741",
                 "displayTitle": "Désactiver le service DNS de Plesk",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65628",
                 "displayTitle": "Paramètres DNS du registrar dans Plesk",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "79634",
-                "displayTitle": "Configurer le DNS via Domain Connect",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "76433",
-                "displayTitle": "Configurer DNSSEC pour un domaine",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69455",
-                "displayTitle": "Paramètres d’hébergement",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72050",
-                "displayTitle": "Paramètres généraux",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72051",
-                "displayTitle": "Types d’hébergements",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72339",
-                "displayTitle": "État d’un site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69457",
-                "displayTitle": "Paramètres de script Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70742",
-                "displayTitle": "Paramètres PHP",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "79189",
-                "displayTitle": "Types de gestionnaires PHP",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65283",
-                "displayTitle": "Paramètres ASP.NET (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "71929",
-                "displayTitle": "Paramètres du serveur Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72320",
-                "displayTitle": "Paramètres d’Apache et Nginx",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72082",
-                "displayTitle": "Paramètres du serveur Web IIS",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69462",
-                "displayTitle": "Contenu du site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "#",
-                "displayTitle": "Sitejet Builder",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74103_1",
-                "displayTitle": "Systèmes de gestion de contenu",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74104",
-                "displayTitle": "Envoyer du contenu via FTP",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74105",
-                "displayTitle": "Envoyer du contenu avec le Gestionnaire de fichiers",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "70738",
-                "displayTitle": "Modifier les droits d’accès au fichier et au répertoire dans le Gestionnaire de fichiers",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "75877",
-                "displayTitle": "Déployer du contenu avec Git",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65152",
-                "displayTitle": "Restreindre l’accès au contenu",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "73573",
-                "displayTitle": "Descriptions de sites",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69679",
-                "displayTitle": "Prévisualiser des sites Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "68973",
-                "displayTitle": "Applications Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "73938",
-                "displayTitle": "Afficher le log d’erreurs du site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65158",
-                "displayTitle": "Sécuriser les connexions avec des certificats SSL\/TLS",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65160",
-                "displayTitle": "Sécuriser les connexions avec l’extension SSL It!",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "76531",
-                "displayTitle": "Sécuriser la messagerie Web et les messages avec des certificats SSL\/TLS",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74681",
-                "displayTitle": "Protéger votre site Web avec un certificat SSL\/TLS",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "77233",
-                "displayTitle": "Obtenir un certificat SSL\/TLS gratuit de Let’s Encrypt",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74686",
                 "displayTitle": "Acheter un certificat SSL\/TLS via Plesk",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74685",
-                "displayTitle": "Acheter un certificat SSL\/TLS auprès d’une autorité de certification",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74682",
-                "displayTitle": "Protéger votre site Web avec un certificat SSL\/TLS auto-signé",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65212",
                 "displayTitle": "(Plesk pour Windows) Protéger les sites web contre le hotlinking",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69479",
-                "displayTitle": "(Avancé) Gestion étendue du site Web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65246",
-                "displayTitle": "Configurer les documents d’erreurs personnalisés",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65652",
-                "displayTitle": "Configurer les pages d’erreur personnalisées sur les serveurs Windows",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65653",
-                "displayTitle": "Configurer les documents d’erreur personnalisés sur les serveurs Linux",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65284",
-                "displayTitle": "Héberger des Pages Web personnelles sous vos domaines",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65276",
                 "displayTitle": "(Plesk pour Windows) Limiter la bande passante et le nombre de connexions à un site web",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65213",
-                "displayTitle": "Utiliser des répertoires virtuels (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65214",
-                "displayTitle": "Créer des répertoires virtuels",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65219",
-                "displayTitle": "Configurer ASP.NET pour les répertoires virtuels",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65220",
-                "displayTitle": "Configurer les paramètres PHP pour les répertoires virtuels",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65221",
-                "displayTitle": "Configurer l’accès aux répertoires virtuels",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65215",
-                "displayTitle": "Modifier les paramètres du répertoire virtuel",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65216",
-                "displayTitle": "Ajouter et supprimer des types MIME",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69654",
-                "displayTitle": "Publication Web avec Web Deploy (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             }
         ]
     },
     {
-        "name": "Prise en charge Git",
-        "slug": "75824",
+        "name": "Compte & Facturation",
+        "slug": "facturation",
         "articles": [
             {
-                "id": "75825",
-                "displayTitle": "Utiliser un répertoire local",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "69283",
+                "displayTitle": "Afficher les statistiques du nombre de visites de votre site Web",
+                "cause": "Aide Technique"
             },
             {
-                "id": "75848",
-                "displayTitle": "Utiliser l’hébergement Git distant",
-                "cause": "Guide Technique",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Prise en charge Ruby",
-        "slug": "76489",
-        "articles": [
-            {
-                "id": "76554",
-                "displayTitle": "Gérer des applications Ruby",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "69297",
+                "displayTitle": "Administrer un compte client",
+                "cause": "Aide Technique"
             },
             {
-                "id": "76555",
-                "displayTitle": "Gérer les versions de Ruby via l’interface de ligne de commande",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "70313",
+                "displayTitle": "Voir le récapitulatif de l’abonnement",
+                "cause": "Aide Technique"
             },
             {
-                "id": "76553",
-                "displayTitle": "Exécuter des tâches Rake",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "65154",
+                "displayTitle": "Consulter les statistiques",
+                "cause": "Aide Technique"
             }
         ]
     },
     {
-        "name": "WP Toolkit",
-        "slug": "79128",
+        "name": "Hébergement & Site Web",
+        "slug": "hebergement",
         "articles": [
             {
-                "id": "79128",
-                "displayTitle": "WP Toolkit",
-                "cause": "Sommaire",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Prise en charge Node.js",
-        "slug": "76652",
-        "articles": [
+                "id": "74103",
+                "displayTitle": "Systèmes de gestion de contenu",
+                "cause": "Aide Technique"
+            },
             {
-                "id": "76652",
-                "displayTitle": "Prise en charge Node.js",
-                "cause": "Sommaire",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Accéder via FTP à vos sites Web",
-        "slug": "69544",
-        "articles": [
+                "id": "70312",
+                "displayTitle": "Envoyer le contenu",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69349",
+                "displayTitle": "Sites Web et Domaines",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69462",
+                "displayTitle": "Contenu du site Web",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "#",
+                "displayTitle": "Sitejet Builder",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "74103_1",
+                "displayTitle": "Systèmes de gestion de contenu",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "74104",
+                "displayTitle": "Envoyer du contenu via FTP",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "74105",
+                "displayTitle": "Envoyer du contenu avec le Gestionnaire de fichiers",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "75877",
+                "displayTitle": "Déployer du contenu avec Git",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65152",
+                "displayTitle": "Restreindre l’accès au contenu",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69544",
+                "displayTitle": "Accéder via FTP à vos sites Web",
+                "cause": "Aide Technique"
+            },
             {
                 "id": "65186",
                 "displayTitle": "Changer les identifiants d’accès FTP",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65153",
                 "displayTitle": "Ajouter des comptes FTP",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65194",
                 "displayTitle": "Configurer l’accès FTP anonyme",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             }
         ]
     },
     {
-        "name": "Configurer les paramètres de la messagerie",
-        "slug": "69551",
+        "name": "Domaine & DNS",
+        "slug": "domaine-dns",
         "articles": [
+            {
+                "id": "69429",
+                "displayTitle": "Domaines et DNS",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65150",
+                "displayTitle": "Ajouter et supprimer des domaines",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65180",
+                "displayTitle": "Ajouter des sous-domaines",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65286",
+                "displayTitle": "Ajouter un alias de domaine",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "70111",
+                "displayTitle": "Ajouter un sous-domaine Wildcard (Linux)",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "72057",
+                "displayTitle": "Ajouter un nouvel outil de redirection de domaine",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69433",
+                "displayTitle": "Configurer le DNS pour un domaine",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "79634",
+                "displayTitle": "Configurer le DNS via Domain Connect",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76433",
+                "displayTitle": "Configurer DNSSEC pour un domaine",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65284",
+                "displayTitle": "Héberger des Pages Web personnelles sous vos domaines",
+                "cause": "Aide Technique"
+            },
             {
                 "id": "73389",
                 "displayTitle": "Paramètres de messagerie des domaines",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
+            }
+        ]
+    },
+    {
+        "name": "E-mails professionnels",
+        "slug": "emails",
+        "articles": [
+            {
+                "id": "69276",
+                "displayTitle": "Configurer des comptes mail",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69277",
+                "displayTitle": "1. Create Mail Account",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65691",
+                "displayTitle": "2. Access Your Mailbox",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69294",
+                "displayTitle": "Accéder à la messagerie Web",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "74209",
+                "displayTitle": "Accéder à votre boîte mail depuis Windows Live Mail",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65695",
+                "displayTitle": "Accéder depuis l’application Mail (Apple)",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "75203",
+                "displayTitle": "Accéder à votre boîte mail depuis un iPhone",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "75211",
+                "displayTitle": "Accéder à Gmail depuis Android",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76531",
+                "displayTitle": "Sécuriser la messagerie Web et les messages avec des certificats SSL\/TLS",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "69551",
+                "displayTitle": "Configurer les paramètres de la messagerie",
+                "cause": "Aide Technique"
             },
             {
                 "id": "65700",
                 "displayTitle": "Ajouter des comptes mail",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65144",
                 "displayTitle": "Changer le mot de passe du compte mail",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65702",
                 "displayTitle": "Configurer la redirection de mails",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65701",
                 "displayTitle": "Créer un alias de messagerie",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65703",
-                "displayTitle": "Configurer une réponse automatique",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65690",
                 "displayTitle": "Protéger les boîtes mail contre les spams",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "65689",
                 "displayTitle": "Protéger les boîtes mail contre les virus",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74718",
                 "displayTitle": "Activer la signature DKIM des mails",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74084",
                 "displayTitle": "Vérifier l’utilisation du disque par les boîtes mail",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74085",
                 "displayTitle": "Modifier la taille de la boîte mail",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "72412",
-                "displayTitle": "Autres services",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "73362",
                 "displayTitle": "Limiter les mails sortants",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             },
             {
                 "id": "74086",
                 "displayTitle": "Utiliser des serveurs de messagerie externes (comme Gmail)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65696",
-                "displayTitle": "Utiliser les listes de diffusion (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "cause": "Aide Technique"
             }
         ]
     },
     {
-        "name": "Planifier des tâches",
-        "slug": "65207",
+        "name": "VPS & Cloud",
+        "slug": "vps-cloud",
         "articles": [
             {
-                "id": "65207",
-                "displayTitle": "Planifier des tâches",
-                "cause": "Sommaire",
-                "keywords": ""
+                "id": "65213",
+                "displayTitle": "Utiliser des répertoires virtuels (Windows)",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65214",
+                "displayTitle": "Créer des répertoires virtuels",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65219",
+                "displayTitle": "Configurer ASP.NET pour les répertoires virtuels",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65220",
+                "displayTitle": "Configurer les paramètres PHP pour les répertoires virtuels",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65221",
+                "displayTitle": "Configurer l’accès aux répertoires virtuels",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "65215",
+                "displayTitle": "Modifier les paramètres du répertoire virtuel",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "75824",
+                "displayTitle": "Prise en charge Git",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "75848",
+                "displayTitle": "Utiliser l’hébergement Git distant",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76489",
+                "displayTitle": "Prise en charge Ruby",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76554",
+                "displayTitle": "Gérer des applications Ruby",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76555",
+                "displayTitle": "Gérer les versions de Ruby via l’interface de ligne de commande",
+                "cause": "Aide Technique"
+            },
+            {
+                "id": "76652",
+                "displayTitle": "Prise en charge Node.js",
+                "cause": "Aide Technique"
             }
         ]
     },
     {
-        "name": "Bases de données du site Web",
-        "slug": "69535",
+        "name": "Sécurité & SSL",
+        "slug": "securite-ssl",
         "articles": [
             {
-                "id": "65157",
-                "displayTitle": "Créer des bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "65158",
+                "displayTitle": "Sécuriser les connexions avec des certificats SSL\/TLS",
+                "cause": "Aide Technique"
             },
             {
-                "id": "71841",
-                "displayTitle": "Accéder aux bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "65160",
+                "displayTitle": "Sécuriser les connexions avec l’extension SSL It!",
+                "cause": "Aide Technique"
             },
             {
-                "id": "74497",
-                "displayTitle": "Afficher les informations de connexion",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "74681",
+                "displayTitle": "Protéger votre site Web avec un certificat SSL\/TLS",
+                "cause": "Aide Technique"
             },
             {
-                "id": "71563",
-                "displayTitle": "Copier les bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "77233",
+                "displayTitle": "Obtenir un certificat SSL\/TLS gratuit de Let’s Encrypt",
+                "cause": "Aide Technique"
             },
             {
-                "id": "74647",
-                "displayTitle": "Sauvegarder et restaurer les bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "74685",
+                "displayTitle": "Acheter un certificat SSL\/TLS auprès d’une autorité de certification",
+                "cause": "Aide Technique"
             },
             {
-                "id": "69538",
-                "displayTitle": "Exporter et importer les dumps de bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "69539",
-                "displayTitle": "Gérer les comptes utilisateur de la base de données",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "73491",
-                "displayTitle": "Définir des règles d’accès personnalisées",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74498",
-                "displayTitle": "Vérifier et réparer des bases de données",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65206",
-                "displayTitle": "Réparer la base de données après la restauration (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65285",
-                "displayTitle": "Accéder aux bases de données avec ODBC (Windows)",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "74201",
-                "displayTitle": "Accéder aux bases de données avec les chaînes de connexion",
-                "cause": "Guide Technique",
-                "keywords": ""
-            }
-        ]
-    },
-    {
-        "name": "Sauvegarder et restaurer les sites Web",
-        "slug": "69566",
-        "articles": [
-            {
-                "id": "78954",
-                "displayTitle": "Créer des sauvegardes",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65200",
-                "displayTitle": "Restaurer des sauvegardes",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "78922",
-                "displayTitle": "Configurer le stockage distant",
-                "cause": "Guide Technique",
-                "keywords": ""
-            },
-            {
-                "id": "65201",
-                "displayTitle": "Envoyer, télécharger et supprimer des sauvegardes",
-                "cause": "Guide Technique",
-                "keywords": ""
+                "id": "74682",
+                "displayTitle": "Protéger votre site Web avec un certificat SSL\/TLS auto-signé",
+                "cause": "Aide Technique"
             }
         ]
     }
